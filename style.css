@@ -1,0 +1,2015 @@
+:root{--bg:#041225;--panel:#071b33;--panel2:#0b2442;--cyan:#12d9f2;--blue:#087cff;--text:#f4f8ff;--muted:#a8bad0;--line:rgba(34,205,255,.24);--shadow:0 20px 60px rgba(0,0,0,.35)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 40px));margin:auto}.site-header{height:82px;position:sticky;top:0;z-index:30;background:rgba(3,14,29,.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{width:205px;height:64px;object-fit:contain}.main-nav{display:flex;align-items:center;gap:25px}.main-nav a,.nav-actions select{font-size:13px;font-weight:700;color:#dce9f8}.main-nav a:hover{color:var(--cyan)}.nav-actions{display:flex;align-items:center;gap:12px}.nav-actions select{background:#0b2340;border:1px solid var(--line);border-radius:9px;padding:10px;color:white}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 21px;border:0;border-radius:12px;background:linear-gradient(110deg,#09c9ee,#0876ff);color:white;font-weight:800;font-size:14px;box-shadow:0 8px 25px rgba(0,151,255,.22);cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-small{padding:11px 16px;font-size:12px}.btn-outline{background:rgba(3,20,39,.55);border:1px solid #20c9ef;box-shadow:none}.menu-toggle{display:none;background:none;color:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:20px}.hero{min-height:660px;position:relative;overflow:hidden;display:flex;align-items:center;background:#031327}.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,14,29,.97) 0%,rgba(2,14,29,.85) 31%,rgba(2,14,29,.14) 66%,rgba(2,14,29,.08) 100%),linear-gradient(0deg,#041225 0%,transparent 30%),url('assets/orttrack-fleet-hero.webp') center 48%/cover no-repeat;opacity:.98}.hero-content{position:relative;z-index:1;display:grid;grid-template-columns:.82fr 1.18fr;align-items:center;min-height:660px}.hero-copy{max-width:510px;padding:55px 0}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:900;margin:0 0 14px}.hero h1{font-size:clamp(44px,5vw,68px);line-height:1.02;letter-spacing:-2.8px;margin:0 0 20px;font-weight:900}.hero h1 em{font-style:normal;color:var(--cyan)}.hero-lead{color:#d6e3f2;font-size:16px;max-width:460px}.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin:27px 0}.hero-contact{display:flex;align-items:center;gap:11px;color:#a9bfd5;font-size:12px}.hero-contact a{color:white;font-weight:800}.hero-visual{height:450px;position:relative}.visual-glow{position:absolute;inset:8% 0 0 0;background:radial-gradient(ellipse,rgba(0,190,255,.14),transparent 65%)}.floating-tag{position:absolute;right:0;bottom:4%;border:1px solid var(--line);background:rgba(4,22,42,.8);padding:12px 18px;border-radius:30px;font-size:12px;font-weight:800;box-shadow:var(--shadow)}.pulse{display:inline-block;width:8px;height:8px;background:#25f3bd;border-radius:50%;margin-right:8px;box-shadow:0 0 14px #25f3bd}.trust-strip{background:#061a30;border-block:1px solid var(--line);padding:18px 0;overflow:hidden}.trust-inner{display:flex;gap:28px;align-items:center;justify-content:space-between;min-width:0}.trust-inner>span{color:var(--muted);font-size:10px;font-weight:900;letter-spacing:1.7px;white-space:nowrap;flex:0 0 auto}.brands-marquee{flex:1;min-width:0;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%)}.brands-track{display:flex;width:max-content;animation:brands-scroll 27s linear infinite}.brands-track:hover{animation-play-state:paused}.brands{display:flex;align-items:center;flex:0 0 auto;white-space:nowrap;font-size:11px;font-weight:800;letter-spacing:1px;color:#b8cce0;padding-right:0}.brands i{color:var(--cyan);font-style:normal;padding:0 13px}@keyframes brands-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.brands-track{animation:none}}.section{padding:92px 0}.section-heading{text-align:center;max-width:760px;margin:0 auto 42px}.section-heading h2,.feature-copy h2,.app-copy h2,.faq-grid h2,.quote-grid h2,.warranty-inner h2{font-size:clamp(30px,3.5vw,43px);line-height:1.12;letter-spacing:-1.3px;margin:0 0 15px}.section-heading>p:last-child,.feature-copy>p,.app-copy>p,.faq-grid>div>p,.quote-grid>div>p{color:var(--muted)}.solution-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.solution-card{background:linear-gradient(145deg,#0a2544,#06172b);border:1px solid var(--line);border-radius:18px;padding:28px;min-height:260px;box-shadow:var(--shadow)}.icon{width:48px;height:48px;border-radius:14px;background:rgba(14,213,245,.1);color:var(--cyan);display:grid;place-items:center;font-size:28px;margin-bottom:18px}.solution-card h3{font-size:18px;margin:0 0 10px}.solution-card p{font-size:14px;color:var(--muted)}.solution-card>a,.text-link{color:var(--cyan);font-size:13px;font-weight:800}.feature-section{background:linear-gradient(115deg,#061a31,#081f3a);padding:75px 0;border-block:1px solid var(--line)}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.feature-copy>p:not(.eyebrow){color:var(--muted)}.check-list{list-style:none;padding:0;margin:22px 0}.check-list li{margin:10px 0;color:#e6f2ff;font-size:14px}.feature-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;row-gap:3px}.feature-list li{line-height:1.45;margin:7px 0}.dashboard-feature-image{background:transparent;border-color:transparent;overflow:visible;min-height:0}.dashboard-feature-image img{width:100%;height:auto;max-height:440px;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.38))}.dashboard-feature-image .image-caption{display:none}.check-list li:before{content:'✓';color:var(--cyan);font-weight:900;margin-right:11px}.feature-image{position:relative;min-height:330px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at center,rgba(0,158,255,.2),transparent 68%),#06172b;display:grid;place-items:center;overflow:hidden}.feature-image img{width:100%;height:330px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}.image-caption{position:absolute;bottom:14px;left:16px;right:16px;padding:12px 15px;border-radius:12px;background:rgba(3,15,29,.82);display:flex;justify-content:space-between;gap:10px;font-size:11px}.image-caption span{color:var(--muted)}.method-section{background:#041225}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.steps article{padding:25px 20px;border-top:2px solid var(--cyan);background:linear-gradient(180deg,rgba(9,37,66,.9),rgba(5,21,39,.6));border-radius:0 0 15px 15px}.steps article{overflow:hidden;display:flex;flex-direction:column;gap:10px}.steps .step-image{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:11px;border:1px solid rgba(34,205,255,.32);box-shadow:0 10px 28px rgba(0,0,0,.28)}.steps h3{margin:2px 0 0}.steps p{margin:0 0 4px}.steps h3{font-size:16px}.steps p{color:var(--muted);font-size:13px}.app-section{padding:85px 0;background:linear-gradient(125deg,#061a31,#09284a);border-block:1px solid var(--line);overflow:hidden}.app-grid{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:45px}.dashboard-wrap{position:relative;min-height:370px;display:flex;align-items:center;justify-content:center;padding-right:70px}.dashboard{width:100%;max-width:600px;background:#071426;border:7px solid #172c42;border-radius:17px;padding:10px;box-shadow:0 30px 70px #0008;transform:perspective(1000px) rotateY(-5deg)}.dash-top{display:flex;justify-content:space-between;color:#dcecff;font-size:11px;padding:7px 10px;border-bottom:1px solid #183754}.dash-top b{color:var(--cyan)}.dash-body{display:grid;grid-template-columns:38px 1fr;min-height:250px}.dash-body aside{display:flex;flex-direction:column;align-items:center;gap:18px;padding:17px 0;color:var(--cyan);background:#091c32}.dash-main{padding:12px}.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.dash-stats div{background:#102944;border-radius:7px;padding:8px}.dash-stats small{display:block;font-size:7px;color:#9cb4cb}.dash-stats b{font-size:17px}.cyan{color:var(--cyan)}.map-panel{height:145px;margin:10px 0;background-color:#0a2941;background-image:linear-gradient(30deg,transparent 47%,#1b4960 48%,#1b4960 49%,transparent 50%),linear-gradient(120deg,transparent 47%,#1b4960 48%,#1b4960 49%,transparent 50%),linear-gradient(90deg,transparent 48%,#163e58 49%,#163e58 50%,transparent 51%);background-size:100px 80px,120px 100px,75px 75px;position:relative;overflow:hidden;border-radius:7px}.road{position:absolute;height:2px;background:#19d8bb;box-shadow:0 0 8px #19d8bb;transform-origin:left}.r1{width:72%;left:8%;top:70%;transform:rotate(-23deg)}.r2{width:60%;left:22%;top:28%;transform:rotate(30deg);background:#2b9eff}.r3{width:55%;left:15%;top:48%;transform:rotate(5deg);background:#2b9eff}.pin{position:absolute;color:#fff;background:#08bfae;border:2px solid #c2fff8;border-radius:50%;width:12px;height:12px;font-size:0;box-shadow:0 0 12px #00e9c2}.p1{left:18%;top:62%}.p2{left:43%;top:28%}.p3{left:67%;top:48%}.p4{left:82%;top:18%}.map-label{position:absolute;bottom:8px;left:9px;color:#9ab5ce;font-size:8px;letter-spacing:1px}.vehicle-list{display:flex;justify-content:space-between;gap:8px;color:#c9d8e8;font-size:8px}.vehicle-list b{color:#27e3b2;margin-left:5px}.phone-mock{position:absolute;right:0;top:50%;transform:translateY(-50%);width:118px;height:245px;background:#020a14;border:5px solid #20384f;border-radius:24px;box-shadow:0 20px 45px #0009;padding:14px 8px;color:white;text-align:center;font-size:9px}.phone-speaker{width:38px;height:5px;background:#28445d;border-radius:9px;margin:0 auto 10px}.phone-map{height:130px;margin:12px 0;background-color:#0a2941;background-image:linear-gradient(35deg,transparent 48%,#1c5670 49%,#1c5670 50%,transparent 51%),linear-gradient(120deg,transparent 48%,#1c5670 49%,#1c5670 50%,transparent 51%);position:relative}.phone-controls{display:flex;justify-content:space-around;color:var(--cyan);font-size:15px}.warranty-section{padding:40px 0;background:#06182d;border-bottom:1px solid var(--line)}.warranty-inner{display:grid;grid-template-columns:80px 1fr auto;gap:25px;align-items:center}.warranty-icon{width:70px;height:70px;border-radius:50%;border:1px solid var(--cyan);display:grid;place-items:center;font-size:44px;color:var(--cyan);box-shadow:0 0 28px #00cfff35}.warranty-inner h2{font-size:25px}.warranty-inner p:not(.eyebrow){color:var(--muted);font-size:13px;margin:0}.vehicle-section{padding-bottom:75px}.vehicle-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}.vehicle-grid div{position:relative;isolation:isolate;border:1px solid var(--line);border-radius:14px;background:#081e37;padding:18px 8px;display:flex;flex-direction:column;align-items:center;gap:9px;font-size:26px;overflow:hidden}.vehicle-grid div::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:26px;height:24px;background:linear-gradient(to bottom,rgba(8,30,55,0),#081e37 88%);pointer-events:none}.vehicle-grid b{font-size:11px}.pricing-section{padding:85px 0;background:#06182d;border-block:1px solid var(--line)}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price-card{position:relative;border:1px solid var(--line);border-radius:18px;padding:28px;background:linear-gradient(145deg,#0a2543,#06172a)}.price-card h3{font-size:19px}.price-card p{color:var(--muted);font-size:13px;min-height:44px}.price-card>strong{font-size:28px;color:var(--cyan)}.price-card ul{padding-left:18px;color:#c7d8e9;font-size:13px;min-height:100px}.price-card li{margin:9px 0}.price-card .btn{width:100%}.price-card.featured{border-color:#0bbfe9;box-shadow:0 0 35px #00cfff1c}.popular{position:absolute;top:-12px;right:18px;background:var(--cyan);color:#00182b;font-size:9px;font-weight:900;padding:5px 10px;border-radius:20px}.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:65px}.faq-list details{border-bottom:1px solid var(--line);padding:18px 0}.faq-list summary{font-weight:800;cursor:pointer;list-style:none}.faq-list summary:after{content:'+';float:right;color:var(--cyan);font-size:20px}.faq-list details[open] summary:after{content:'−'}.faq-list details p{color:var(--muted);font-size:13px}.quote-section{padding:85px 0;background:linear-gradient(120deg,#092441,#061528);border-top:1px solid var(--line)}.quote-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.contact-lines{display:flex;flex-direction:column;gap:12px;margin-top:25px;color:#d9e8f8;font-size:14px}.contact-lines a{font-weight:800}.contact-lines span{color:var(--cyan);font-size:12px}.quote-grid form{background:#071a30;border:1px solid var(--line);border-radius:18px;padding:27px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.quote-grid label{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:700;color:#d8e7f7}.quote-grid label:nth-child(4){grid-column:1/-1}.quote-grid input,.quote-grid textarea{width:100%;border:1px solid #21415f;border-radius:9px;background:#041225;color:white;padding:12px;font:inherit;font-size:13px;outline:none}.quote-grid input:focus,.quote-grid textarea:focus{border-color:var(--cyan)}.quote-grid form button,.quote-grid form small{grid-column:1/-1}.quote-grid form small{color:#8fa6bd;font-size:10px}.footer{background:#020b17;padding:55px 0 20px;border-top:1px solid var(--line)}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px}.footer-logo{width:200px;height:70px;object-fit:contain}.footer-grid p{color:var(--muted);font-size:13px;max-width:300px}.footer-grid>div:not(:first-child){display:flex;flex-direction:column;gap:10px;font-size:13px;color:#b8cce0}.footer-grid b{color:white;margin-bottom:6px}.copyright{border-top:1px solid #16304b;margin-top:35px;padding-top:18px;color:#8098b1;font-size:10px;display:flex;justify-content:space-between;gap:12px}.copyright span:last-child{color:var(--cyan);letter-spacing:1px}.whatsapp-float{position:fixed;right:22px;bottom:22px;width:55px;height:55px;border-radius:50%;background:#11c98b;color:#032018;display:grid;place-items:center;font-size:28px;font-weight:900;box-shadow:0 8px 30px #00c98b55;z-index:25}body[dir=rtl]{font-family:Tahoma,Arial,sans-serif}body[dir=rtl] .hero-copy,body[dir=rtl] .feature-copy,body[dir=rtl] .app-copy{text-align:right}body[dir=rtl] .check-list li:before{margin:0 0 0 11px}body[dir=rtl] .main-nav{direction:rtl}body[dir=rtl] .hero-bg{background-image:linear-gradient(270deg,rgba(2,14,29,.97) 0%,rgba(2,14,29,.85) 31%,rgba(2,14,29,.14) 66%,rgba(2,14,29,.08) 100%),linear-gradient(0deg,#041225 0%,transparent 30%),url('assets/orttrack-fleet-hero.webp')}
+@media(max-width:980px){.main-nav{gap:13px}.main-nav a{font-size:11px}.brand img{width:160px}.hero-content{grid-template-columns:.9fr 1.1fr}.hero h1{font-size:52px}.vehicle-grid{grid-template-columns:repeat(4,1fr)}.dashboard-wrap{transform:scale(.9);transform-origin:center}.trust-inner{flex-direction:column;gap:8px}.brands{text-align:center}}
+@media(max-width:720px){.container{width:min(100% - 28px,560px)}.site-header{height:70px}.brand img{width:155px;height:58px}.menu-toggle{display:block;margin-left:auto}.nav-wrap{gap:10px}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#041326;border-bottom:1px solid var(--line);padding:18px 22px;flex-direction:column;align-items:stretch}.main-nav.open{display:flex}.main-nav a{font-size:14px;padding:7px}.nav-actions{gap:6px}.nav-actions select{padding:8px 5px}.nav-actions .btn{display:none}.hero,.hero-content{min-height:700px}.hero-bg{background-image:linear-gradient(90deg,rgba(2,14,29,.92),rgba(2,14,29,.5)),linear-gradient(0deg,#041225 0%,transparent 50%),url('assets/orttrack-fleet-hero.webp');background-position:58% center}.hero-content{display:block;padding-top:30px}.hero-copy{padding:40px 0 0;max-width:100%}.hero h1{font-size:48px}.hero-lead{font-size:14px;max-width:430px}.hero-visual{height:190px}.floating-tag{bottom:15px;right:8px}.hero-contact{flex-wrap:wrap}.trust-inner>span{white-space:normal;text-align:center}.brands{font-size:9px;line-height:2}.section{padding:65px 0}.section-heading{margin-bottom:30px}.solution-grid,.feature-grid,.app-grid,.price-grid,.faq-grid,.quote-grid{grid-template-columns:1fr;gap:22px}.solution-card{min-height:0}.feature-image,.feature-image img{min-height:220px;height:auto}.dashboard-feature-image img{max-height:none;width:100%}.feature-list{grid-template-columns:1fr;row-gap:0}.image-caption{font-size:9px}.steps{grid-template-columns:1fr 1fr}.steps article{padding:18px 14px}.dashboard-wrap{min-height:300px;padding-right:48px;transform:none}.dashboard{padding:6px;border-width:5px}.dash-body{min-height:210px}.map-panel{height:115px}.phone-mock{width:93px;height:205px;right:-2px;padding:10px 6px}.phone-map{height:100px}.warranty-inner{grid-template-columns:60px 1fr}.warranty-icon{width:55px;height:55px;font-size:35px}.warranty-inner .btn{grid-column:1/-1}.warranty-inner h2{font-size:22px}.vehicle-grid{grid-template-columns:repeat(4,1fr)}.vehicle-grid div{padding:14px 5px}.vehicle-grid b{font-size:9px}.quote-grid form{padding:18px;grid-template-columns:1fr}.quote-grid label:nth-child(4),.quote-grid form button,.quote-grid form small{grid-column:auto}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-grid>div:first-child{grid-column:1/-1}.copyright{flex-direction:column}.hero-buttons .btn{font-size:12px;padding:12px 13px}}
+@media(max-width:390px){.brand img{width:125px}.nav-actions select{font-size:10px}.hero h1{font-size:42px}.steps{grid-template-columns:1fr}.vehicle-grid{grid-template-columns:repeat(2,1fr)}}
+
+@media(max-width:760px){.trust-inner{display:block}.trust-inner>span{display:block;margin-bottom:10px}.brands-marquee{width:100%}.brands-track{animation-duration:22s}}
+
+/* Updated ORTTRACK application visual: transparent desktop + mobile dashboard */
+.app-dashboard-image{position:relative;min-height:370px;display:flex;align-items:center;justify-content:center;background:transparent;overflow:visible}
+.app-dashboard-image img{display:block;width:100%;max-width:790px;height:auto;object-fit:contain;background:transparent;filter:drop-shadow(0 22px 34px rgba(0,0,0,.30))}
+@media(max-width:720px){.app-dashboard-image{min-height:0;margin:0 auto;width:100%}.app-dashboard-image img{width:100%;max-width:620px}}
+
+/* Real vehicle cutouts */
+.vehicle-grid div{min-height:132px;justify-content:center;gap:5px;padding:10px 7px;overflow:hidden}
+.vehicle-grid img{display:block;width:100%;height:82px;object-fit:contain;object-position:center bottom;background:transparent;filter:none;border-radius:0;}
+.vehicle-grid b{font-size:11px;line-height:1.25}
+@media(max-width:720px){.vehicle-grid img{height:65px}.vehicle-grid div{min-height:108px}}
+
+/* ORTTRACK: blend embedded ground shadows into the site background */
+.vehicle-grid div{position:relative;isolation:isolate;overflow:hidden}
+.vehicle-grid div::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:26px;height:24px;background:linear-gradient(to bottom,rgba(8,30,55,0),#081e37 88%);pointer-events:none}
+
+/* ORTTRACK UPDATE 13: clean transparent vehicle cutouts, no baked shadow */
+.vehicle-grid img{background:transparent!important;object-fit:contain;object-position:center bottom;filter:none!important;mix-blend-mode:normal}
+.vehicle-grid div::after{display:none!important;content:none!important}
+
+/* ORTTRACK UPDATE 14 — interactive application screenshot carousel */
+.fleet-showcase-section{padding:76px 0;background:linear-gradient(135deg,#08223d 0%,#061629 58%,#041225 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.fleet-section-heading{text-align:center;margin:0 auto 34px}.fleet-section-heading .eyebrow{font-size:clamp(17px,2vw,23px);font-weight:800;letter-spacing:2px;color:#46e7ff;text-shadow:0 0 18px #00cfff66;margin:0}.fleet-showcase-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(280px,.88fr);gap:58px;align-items:center;direction:ltr}
+.fleet-slider{position:relative;width:100%;max-width:590px;height:560px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.fleet-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:18px 52px}
+.fleet-slide{position:absolute;inset:18px 52px;width:calc(100% - 104px);height:calc(100% - 36px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.fleet-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.fleet-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.fleet-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.fleet-prev{left:12px}.fleet-next{right:12px}
+.fleet-slider-footer{position:absolute;bottom:14px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:12px;z-index:3}
+.fleet-dots{display:flex;gap:8px}
+.fleet-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#66839b;cursor:pointer}
+.fleet-dot.is-active{width:24px;border-radius:9px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.fleet-slide-count{font-size:10px;color:#a8c3d9}
+.fleet-showcase-copy{direction:inherit;text-align:left}
+.fleet-showcase-copy h2{font-size:clamp(28px,3.1vw,42px);line-height:1.18;margin:0 0 18px}
+.fleet-showcase-copy>p:not(.eyebrow){font-size:16px;line-height:1.9;color:#c5d8e9;margin:0 0 20px}
+.fleet-showcase-copy .check-list{margin:18px 0 0}
+body[dir=rtl] .fleet-showcase-copy{text-align:right;direction:rtl}
+@media(max-width:760px){.fleet-showcase-section{padding:52px 0}.fleet-showcase-grid{grid-template-columns:1fr;gap:30px}.fleet-slider{height:min(118vw,540px);max-height:540px;width:100%;border-radius:18px}.fleet-slides{padding:12px 42px}.fleet-slide{inset:12px 42px;width:calc(100% - 84px);height:calc(100% - 24px)}.fleet-arrow{width:36px;height:36px;font-size:25px}.fleet-prev{left:7px}.fleet-next{right:7px}.fleet-showcase-copy h2{font-size:29px}.fleet-showcase-copy>p:not(.eyebrow){font-size:14px}}
+
+
+/* ORTTRACK UPDATE 16 — pulsing live-vehicle beacons on the map screenshot */
+.fleet-slider.show-map-lights .map-light-layer{opacity:1;visibility:visible}
+.map-light-layer{position:absolute;z-index:2;top:18px;left:50%;height:calc(100% - 36px);aspect-ratio:759/1506;width:auto;transform:translateX(-50%);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .35s ease}
+.map-beacon{position:absolute;left:var(--x);top:var(--y);width:13px;height:13px;border-radius:50%;transform:translate(-50%,-50%);background:rgb(var(--beacon-rgb));border:2px solid rgba(255,255,255,.95);box-shadow:0 0 7px 3px rgba(var(--beacon-rgb),.95),0 0 17px 7px rgba(var(--beacon-rgb),.62);animation:orttrackBeaconPulse 1.45s ease-in-out infinite;animation-delay:var(--delay)}
+.map-beacon::before,.map-beacon::after{content:"";position:absolute;inset:-7px;border:2px solid rgba(var(--beacon-rgb),.95);border-radius:50%;animation:orttrackBeaconWave 1.8s ease-out infinite;animation-delay:var(--delay)}
+.map-beacon::after{animation-delay:calc(var(--delay) + .65s)}
+@keyframes orttrackBeaconPulse{0%,100%{opacity:.45;filter:brightness(.8);box-shadow:0 0 5px 2px rgba(var(--beacon-rgb),.85),0 0 12px 5px rgba(var(--beacon-rgb),.45)}50%{opacity:1;filter:brightness(1.5);box-shadow:0 0 10px 5px rgba(var(--beacon-rgb),1),0 0 26px 12px rgba(var(--beacon-rgb),.78)}}
+@keyframes orttrackBeaconWave{0%{transform:scale(.55);opacity:.9}100%{transform:scale(2.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.map-beacon,.map-beacon::before,.map-beacon::after{animation:none}.map-beacon{opacity:1}}
+
+/* ORTTRACK UPDATE 21 — glow directly on the existing dashboard image beside the app copy */
+.app-dashboard-image{position:relative}
+.app-dashboard-light-layer{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:100%;max-width:790px;aspect-ratio:1536/786;
+  pointer-events:none;z-index:2;overflow:visible;
+}
+.app-dashboard-light-layer .map-beacon{width:10px;height:10px}
+@media(max-width:720px){
+  .app-dashboard-light-layer{width:100%;max-width:620px}
+  .app-dashboard-light-layer .map-beacon{width:8px;height:8px}
+}
+
+
+/* UPDATE 22 continuation — animated GPS signals in the sky/map only.
+   Beacons are deliberately kept above the vehicle silhouettes. */
+.hero-map-signals{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hero-map-signal{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;border-radius:50%;transform:translate(-50%,-50%);background:#c9fbff;opacity:.78;box-shadow:0 0 5px 2px #70efff,0 0 14px 5px rgba(0,190,255,.9),0 0 28px 10px rgba(0,130,255,.45);animation:heroGpsBlink 2.6s ease-in-out infinite;animation-delay:var(--delay)}
+.hero-map-signal::before,.hero-map-signal::after{content:"";position:absolute;inset:-8px;border:1.5px solid rgba(70,220,255,.9);border-radius:50%;animation:heroGpsWave 2.6s ease-out infinite;animation-delay:var(--delay)}
+.hero-map-signal::after{inset:-15px;animation-delay:calc(var(--delay) + .8s);border-color:rgba(0,145,255,.7)}
+@keyframes heroGpsBlink{0%,100%{opacity:.35;filter:brightness(.8);box-shadow:0 0 3px 1px #70efff,0 0 8px 3px rgba(0,190,255,.55)}45%,60%{opacity:1;filter:brightness(1.65);box-shadow:0 0 8px 4px #b9fbff,0 0 22px 10px rgba(0,190,255,.95),0 0 38px 15px rgba(0,130,255,.5)}}
+@keyframes heroGpsWave{0%{transform:scale(.45);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+@media(max-width:720px){.hero-map-signals{opacity:.72}.hero-map-signal{width:7px;height:7px}.hero-map-signal:nth-child(1){left:46%;top:13%}.hero-map-signal:nth-child(2){left:57%;top:8%}.hero-map-signal:nth-child(3){left:64%;top:16%}.hero-map-signal:nth-child(4){left:78%;top:8%}.hero-map-signal:nth-child(5){left:86%;top:14%}.hero-map-signal:nth-child(6){left:94%;top:6%}}
+@media(prefers-reduced-motion:reduce){.hero-map-signal,.hero-map-signal::before,.hero-map-signal::after{animation:none}.hero-map-signal{opacity:.9}}
+
+
+/* ORTTRACK vehicle gallery: subtle continuous motion */
+.vehicle-grid > div {
+  animation: ortVehicleCardGlow 4.8s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+.vehicle-grid > div:nth-child(2) { animation-delay: .35s; }
+.vehicle-grid > div:nth-child(3) { animation-delay: .7s; }
+.vehicle-grid > div:nth-child(4) { animation-delay: 1.05s; }
+.vehicle-grid > div:nth-child(5) { animation-delay: 1.4s; }
+.vehicle-grid > div:nth-child(6) { animation-delay: 1.75s; }
+.vehicle-grid > div:nth-child(7) { animation-delay: 2.1s; }
+.vehicle-grid > div:nth-child(8) { animation-delay: 2.45s; }
+
+.vehicle-grid img {
+  position: relative;
+  z-index: 1;
+  transform-origin: center bottom;
+  animation: ortVehicleMove 3.6s ease-in-out infinite;
+  will-change: transform, filter;
+}
+.vehicle-grid > div:nth-child(2) img { animation-delay: -.45s; }
+.vehicle-grid > div:nth-child(3) img { animation-delay: -.9s; }
+.vehicle-grid > div:nth-child(4) img { animation-delay: -1.35s; }
+.vehicle-grid > div:nth-child(5) img { animation-delay: -1.8s; }
+.vehicle-grid > div:nth-child(6) img { animation-delay: -2.25s; }
+.vehicle-grid > div:nth-child(7) img { animation-delay: -2.7s; }
+.vehicle-grid > div:nth-child(8) img { animation-delay: -3.15s; }
+
+@keyframes ortVehicleMove {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); filter: drop-shadow(0 0 0 rgba(0, 205, 255, 0)); }
+  25% { transform: translate3d(0, -4px, 0) rotate(-1deg) scale(1.015); filter: drop-shadow(0 3px 5px rgba(0, 205, 255, .18)); }
+  50% { transform: translate3d(0, -7px, 0) rotate(0deg) scale(1.025); filter: drop-shadow(0 5px 9px rgba(0, 205, 255, .28)); }
+  75% { transform: translate3d(0, -3px, 0) rotate(1deg) scale(1.012); filter: drop-shadow(0 2px 5px rgba(0, 205, 255, .16)); }
+}
+@keyframes ortVehicleCardGlow {
+  0%, 100% { box-shadow: 0 0 0 rgba(0, 195, 255, 0); border-color: var(--line); }
+  50% { box-shadow: 0 0 16px rgba(0, 195, 255, .12), inset 0 0 12px rgba(0, 195, 255, .035); border-color: rgba(0, 195, 255, .42); }
+}
+.vehicle-grid > div:hover img {
+  animation-play-state: paused;
+  transform: translateY(-8px) scale(1.06);
+  filter: drop-shadow(0 6px 12px rgba(0, 205, 255, .38));
+}
+.vehicle-grid > div:hover {
+  animation-play-state: paused;
+  border-color: #16cfff;
+  box-shadow: 0 0 24px rgba(0, 195, 255, .22);
+}
+@media (prefers-reduced-motion: reduce) {
+  .vehicle-grid > div, .vehicle-grid img { animation: none !important; }
+}
+
+
+/* ORTTRACK fuel monitoring showcase */
+.fuel-monitor-section{padding:76px 0;background:linear-gradient(125deg,#061a31 0%,#09284a 55%,#061629 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.fuel-monitor-grid{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:58px;align-items:center;direction:ltr}
+.fuel-monitor-copy{direction:inherit}
+.fuel-monitor-copy h2{font-size:clamp(27px,3.2vw,42px);line-height:1.18;margin:10px 0 18px}
+.fuel-monitor-copy>p:not(.eyebrow){color:#c5d8e9;line-height:1.95;font-size:14px}
+.fuel-monitor-copy .check-list{margin-top:22px}
+.fuel-monitor-slider{position:relative;width:100%;max-width:560px;height:650px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.fuel-monitor-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:22px 54px}
+.fuel-monitor-slide{position:absolute;inset:22px 54px;width:calc(100% - 108px);height:calc(100% - 44px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.fuel-monitor-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.fuel-monitor-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.fuel-monitor-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.fuel-monitor-prev{left:12px}.fuel-monitor-next{right:12px}
+.fuel-monitor-footer{position:absolute;bottom:14px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:12px;z-index:3}
+.fuel-monitor-dots{display:flex;gap:8px}
+.fuel-monitor-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#66839b;cursor:pointer}
+.fuel-monitor-dot.is-active{width:24px;border-radius:9px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.fuel-monitor-count{font-size:10px;color:#a8c3d9}
+@media(max-width:850px){.fuel-monitor-grid{grid-template-columns:1fr;gap:30px}.fuel-monitor-slider{height:min(680px,145vw);max-width:480px}.fuel-monitor-copy{order:0}}
+@media(prefers-reduced-motion:reduce){.fuel-monitor-slide{transition:none}}
+
+html[lang="ar"] .fuel-monitor-copy{direction:rtl;text-align:right}
+
+
+/* Fleet showcase: swap image/text sides with a smooth slide after a short pause */
+.fleet-showcase-grid{grid-template-areas:"visual copy"}
+.fleet-showcase-grid .fleet-slider{grid-area:visual}
+.fleet-showcase-grid .fleet-showcase-copy{grid-area:copy}
+.fleet-showcase-grid .fleet-slider,
+.fleet-showcase-grid .fleet-showcase-copy{
+  transition:transform .32s cubic-bezier(.2,.7,.2,1);
+  will-change:transform;
+}
+.fleet-showcase-grid.is-swapping .fleet-slider{transform:translateX(-12px)}
+.fleet-showcase-grid.is-swapping .fleet-showcase-copy{transform:translateX(12px)}
+.fleet-showcase-grid.is-swapped{grid-template-areas:"copy visual"}
+.fleet-showcase-grid.is-swapped .fleet-slider,
+.fleet-showcase-grid.is-swapped .fleet-showcase-copy{transform:translateX(0)}
+@media(prefers-reduced-motion:reduce){
+  .fleet-showcase-grid .fleet-slider,
+  .fleet-showcase-grid .fleet-showcase-copy{transition:none;transform:none}
+}
+
+.fleet-showcase-grid.is-swapped.is-swapping .fleet-slider{transform:translateX(-12px)}
+.fleet-showcase-grid.is-swapped.is-swapping .fleet-showcase-copy{transform:translateX(12px)}
+
+
+/* Fuel showcase: repeat the same delayed side-swap animation as the fleet section */
+.fuel-monitor-grid{grid-template-areas:"copy visual"}
+.fuel-monitor-grid .fuel-monitor-copy{grid-area:copy}
+.fuel-monitor-grid .fuel-monitor-slider{grid-area:visual}
+.fuel-monitor-grid .fuel-monitor-copy,
+.fuel-monitor-grid .fuel-monitor-slider{
+  transition:transform .85s cubic-bezier(.22,.75,.25,1);
+  will-change:transform;
+}
+.fuel-monitor-grid.is-swapping .fuel-monitor-copy{transform:translateX(-12px)}
+.fuel-monitor-grid.is-swapping .fuel-monitor-slider{transform:translateX(12px)}
+.fuel-monitor-grid.is-swapped{grid-template-areas:"visual copy"}
+.fuel-monitor-grid.is-swapped .fuel-monitor-copy,
+.fuel-monitor-grid.is-swapped .fuel-monitor-slider{transform:translateX(0)}
+@media(max-width:850px){
+  .fuel-monitor-grid{grid-template-areas:"visual" "copy"}
+  .fuel-monitor-grid.is-swapped{grid-template-areas:"copy" "visual"}
+  .fuel-monitor-grid.is-swapping .fuel-monitor-copy{transform:translateY(35px)}
+  .fuel-monitor-grid.is-swapping .fuel-monitor-slider{transform:translateY(-35px)}
+}
+/* UPDATE 147 — faster, lighter fuel image/text swap on mobile only */
+@media(max-width:850px){
+  .fuel-monitor-grid .fuel-monitor-copy,
+  .fuel-monitor-grid .fuel-monitor-slider{transition:transform .32s cubic-bezier(.2,.7,.2,1);will-change:transform}
+  .fuel-monitor-grid.is-swapping .fuel-monitor-copy{transform:translateY(12px)}
+  .fuel-monitor-grid.is-swapping .fuel-monitor-slider{transform:translateY(-12px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .fuel-monitor-grid .fuel-monitor-copy,
+  .fuel-monitor-grid .fuel-monitor-slider{transition:none;transform:none}
+}
+
+
+/* ORTTRACK remote immobilizer showcase */
+.immobilizer-section{padding:76px 0;background:linear-gradient(125deg,#061a31 0%,#09284a 55%,#061629 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.immobilizer-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:58px;align-items:center;direction:ltr;grid-template-areas:"visual copy"}
+.immobilizer-slider{grid-area:visual;position:relative;width:100%;max-width:560px;height:650px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.immobilizer-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:22px 54px}
+.immobilizer-slide{position:absolute;inset:22px 54px;width:calc(100% - 108px);height:calc(100% - 44px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.immobilizer-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.immobilizer-copy{grid-area:copy;direction:inherit}
+.immobilizer-copy h2{font-size:clamp(27px,3.2vw,42px);line-height:1.18;margin:10px 0 18px}
+.immobilizer-copy>p:not(.eyebrow){color:#c5d8e9;line-height:1.95;font-size:15px}
+.immobilizer-copy .check-list{margin-top:22px}
+.immobilizer-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.immobilizer-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.immobilizer-prev{left:12px}.immobilizer-next{right:12px}
+.immobilizer-footer{position:absolute;bottom:14px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:12px;z-index:3}
+.immobilizer-dots{display:flex;gap:8px}
+.immobilizer-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#66839b;cursor:pointer}
+.immobilizer-dot.is-active{width:24px;border-radius:9px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.immobilizer-count{font-size:10px;color:#a8c3d9}
+.immobilizer-grid .immobilizer-slider,.immobilizer-grid .immobilizer-copy{transition:transform .85s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.immobilizer-grid.is-swapping .immobilizer-slider{transform:translateX(-12px)}
+.immobilizer-grid.is-swapping .immobilizer-copy{transform:translateX(12px)}
+.immobilizer-grid.is-swapped{grid-template-areas:"copy visual"}
+.immobilizer-grid.is-swapped .immobilizer-slider,.immobilizer-grid.is-swapped .immobilizer-copy{transform:translateX(0)}
+.immobilizer-grid.is-swapped.is-swapping .immobilizer-slider{transform:translateX(-12px)}
+.immobilizer-grid.is-swapped.is-swapping .immobilizer-copy{transform:translateX(12px)}
+@media(max-width:850px){
+  .immobilizer-grid{grid-template-columns:1fr;grid-template-areas:"visual" "copy";gap:30px}
+  .immobilizer-slider{height:min(680px,145vw);max-width:480px}
+  .immobilizer-grid.is-swapped{grid-template-areas:"copy" "visual"}
+  .immobilizer-grid.is-swapping .immobilizer-copy{transform:translateY(35px)}
+  .immobilizer-grid.is-swapping .immobilizer-slider{transform:translateY(-35px)}
+}
+@media(prefers-reduced-motion:reduce){.immobilizer-slide,.immobilizer-grid .immobilizer-slider,.immobilizer-grid .immobilizer-copy{transition:none;transform:none}}
+html[lang="ar"] .immobilizer-copy{direction:rtl;text-align:right}
+
+
+/* ORTTRACK trip history and activity showcase */
+.trip-activity-section{padding:76px 0;background:linear-gradient(125deg,#061a31 0%,#09284a 55%,#061629 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.trip-activity-grid{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:58px;align-items:center;direction:ltr;grid-template-areas:"copy visual"}
+.trip-activity-copy{grid-area:copy;direction:inherit}
+.trip-activity-copy h2{font-size:clamp(27px,3.2vw,42px);line-height:1.18;margin:10px 0 18px}
+.trip-activity-copy>p:not(.eyebrow){color:#c5d8e9;line-height:1.95;font-size:15px}
+.trip-activity-copy .check-list{margin-top:22px}
+.trip-activity-slider{grid-area:visual;position:relative;width:100%;max-width:560px;height:650px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.trip-activity-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:22px 54px}
+.trip-activity-slide{position:absolute;inset:22px 54px;width:calc(100% - 108px);height:calc(100% - 44px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.trip-activity-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.trip-activity-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.trip-activity-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.trip-activity-prev{left:12px}.trip-activity-next{right:12px}
+.trip-activity-footer{position:absolute;bottom:12px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;z-index:3}
+.trip-activity-dots{display:flex;gap:7px;align-items:center}
+.trip-activity-dot{width:8px;height:8px;border:0;border-radius:9px;background:#56748b;cursor:pointer;transition:width .25s,background .25s}
+.trip-activity-dot.is-active{width:24px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.trip-activity-count{font-size:10px;color:#a8c3d9}
+.trip-activity-grid .trip-activity-slider,.trip-activity-grid .trip-activity-copy{transition:transform .85s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.trip-activity-grid.is-swapping .trip-activity-copy{transform:translateX(-12px)}
+.trip-activity-grid.is-swapping .trip-activity-slider{transform:translateX(12px)}
+.trip-activity-grid.is-swapped{grid-template-areas:"visual copy"}
+.trip-activity-grid.is-swapped .trip-activity-copy,.trip-activity-grid.is-swapped .trip-activity-slider{transform:translateX(0)}
+@media(max-width:850px){
+  .trip-activity-grid{grid-template-columns:1fr;grid-template-areas:"visual" "copy";gap:30px}
+  .trip-activity-slider{height:min(680px,145vw);max-width:480px}
+  .trip-activity-grid.is-swapped{grid-template-areas:"copy" "visual"}
+  .trip-activity-grid.is-swapping .trip-activity-copy{transform:translateY(35px)}
+  .trip-activity-grid.is-swapping .trip-activity-slider{transform:translateY(-35px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .trip-activity-slide,.trip-activity-grid .trip-activity-copy,.trip-activity-grid .trip-activity-slider{transition:none;transform:none}
+}
+html[lang="ar"] .trip-activity-copy{direction:rtl;text-align:right}
+
+
+
+/* ORTTRACK vehicle maintenance showcase */
+.maintenance-section{padding:76px 0;background:linear-gradient(125deg,#061a31 0%,#09284a 55%,#061629 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.maintenance-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:58px;align-items:center;direction:ltr;grid-template-areas:"visual copy"}
+.maintenance-slider{grid-area:visual;position:relative;width:100%;max-width:560px;height:760px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.maintenance-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:20px 48px}
+.maintenance-slide{position:absolute;inset:20px 48px;width:calc(100% - 96px);height:calc(100% - 40px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.maintenance-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.maintenance-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.maintenance-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.maintenance-prev{left:10px}.maintenance-next{right:10px}
+.maintenance-footer{position:absolute;bottom:12px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;z-index:3}
+.maintenance-dots{display:flex;gap:7px;align-items:center}
+.maintenance-dot{width:8px;height:8px;border:0;border-radius:9px;background:#56748b;cursor:pointer;transition:width .25s,background .25s}
+.maintenance-dot.is-active{width:24px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.maintenance-count{font-size:10px;color:#a8c3d9}
+.maintenance-copy{grid-area:copy;direction:inherit}
+.maintenance-copy h2{font-size:clamp(27px,3.2vw,42px);line-height:1.18;margin:10px 0 18px}
+.maintenance-copy>p:not(.eyebrow){color:#c5d8e9;line-height:1.95;font-size:15px}
+.maintenance-copy .check-list{margin-top:22px}
+.maintenance-grid .maintenance-slider,.maintenance-grid .maintenance-copy{transition:transform .85s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.maintenance-grid.is-swapping .maintenance-copy{transform:translateX(12px)}
+.maintenance-grid.is-swapping .maintenance-slider{transform:translateX(-12px)}
+.maintenance-grid.is-swapped{grid-template-areas:"copy visual"}
+.maintenance-grid.is-swapped .maintenance-copy,.maintenance-grid.is-swapped .maintenance-slider{transform:translateX(0)}
+@media(max-width:850px){
+  .maintenance-grid{grid-template-columns:1fr;grid-template-areas:"visual" "copy";gap:30px}
+  .maintenance-slider{height:min(760px,155vw);max-width:480px}
+  .maintenance-grid.is-swapped{grid-template-areas:"copy" "visual"}
+  .maintenance-grid.is-swapping .maintenance-copy{transform:translateY(35px)}
+  .maintenance-grid.is-swapping .maintenance-slider{transform:translateY(-35px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .maintenance-slide,.maintenance-grid .maintenance-copy,.maintenance-grid .maintenance-slider{transition:none;transform:none}
+}
+html[lang="ar"] .maintenance-copy{direction:rtl;text-align:right}
+
+
+/* ORTTRACK full vehicle control showcase */
+.full-control-section{padding:76px 0;background:linear-gradient(125deg,#061a31 0%,#09284a 55%,#061629 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.full-control-grid{display:grid;grid-template-columns:minmax(280px,.95fr) minmax(0,1.05fr);gap:58px;align-items:center;direction:ltr;grid-template-areas:"copy visual"}
+.full-control-copy{grid-area:copy;direction:inherit}
+.full-control-copy h2{font-size:clamp(27px,3.2vw,42px);line-height:1.18;margin:10px 0 18px}
+.full-control-copy>p:not(.eyebrow){color:#c5d8e9;line-height:1.95;font-size:15px}
+.full-control-copy .check-list{margin-top:22px}
+.full-control-slider{grid-area:visual;position:relative;width:100%;max-width:560px;height:760px;margin-inline:auto;border:1px solid #1b7898;border-radius:24px;background:radial-gradient(ellipse at 50% 45%,#0d3451 0%,#06172a 68%);box-shadow:0 18px 55px #0005,0 0 32px #00cfff18;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.full-control-slides{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:20px 48px}
+.full-control-slide{position:absolute;inset:20px 48px;width:calc(100% - 96px);height:calc(100% - 40px);object-fit:contain;opacity:0;transform:translateX(22px) scale(.985);transition:opacity .65s ease,transform .65s ease;pointer-events:none;border-radius:12px}
+.full-control-slide.is-active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto}
+.full-control-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border:1px solid #1bbfe6;border-radius:50%;background:#04182cdd;color:#fff;font-size:29px;line-height:1;cursor:pointer;box-shadow:0 0 18px #00cfff35;transition:background .2s,transform .2s}
+.full-control-arrow:hover{background:#087ca4;transform:translateY(-50%) scale(1.07)}
+.full-control-prev{left:10px}.full-control-next{right:10px}
+.full-control-footer{position:absolute;bottom:12px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;z-index:3}
+.full-control-dots{display:flex;gap:7px;align-items:center}
+.full-control-dot{width:8px;height:8px;border:0;border-radius:9px;background:#56748b;cursor:pointer;transition:width .25s,background .25s}
+.full-control-dot.is-active{width:24px;background:var(--cyan);box-shadow:0 0 12px #00d8ff}
+.full-control-count{font-size:10px;color:#a8c3d9}
+.full-control-grid .full-control-slider,.full-control-grid .full-control-copy{transition:transform .85s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.full-control-grid.is-swapping .full-control-copy{transform:translateX(-12px)}
+.full-control-grid.is-swapping .full-control-slider{transform:translateX(12px)}
+.full-control-grid.is-swapped{grid-template-areas:"visual copy"}
+.full-control-grid.is-swapped .full-control-copy,.full-control-grid.is-swapped .full-control-slider{transform:translateX(0)}
+@media(max-width:850px){
+  .full-control-grid{grid-template-columns:1fr;grid-template-areas:"visual" "copy";gap:30px}
+  .full-control-slider{height:min(760px,155vw);max-width:480px}
+  .full-control-grid.is-swapped{grid-template-areas:"copy" "visual"}
+  .full-control-grid.is-swapping .full-control-copy{transform:translateY(35px)}
+  .full-control-grid.is-swapping .full-control-slider{transform:translateY(-35px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .full-control-slide,.full-control-grid .full-control-copy,.full-control-grid .full-control-slider{transition:none;transform:none}
+}
+html[lang="ar"] .full-control-copy{direction:rtl;text-align:right}
+
+
+/* ORTTRACK UPDATE 32 — restore the original illustrated solution cards */
+#solutions .solution-grid{gap:18px;align-items:stretch}
+#solutions .solution-card{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;flex-direction:column;
+  padding:0;min-height:0;
+  border:1px solid rgba(27,190,255,.72);
+  border-radius:23px;
+  background:linear-gradient(155deg,rgba(8,39,70,.98),rgba(3,17,34,.99));
+  box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 18px rgba(0,174,255,.12),inset 0 0 22px rgba(0,166,255,.06);
+  transition:transform .42s cubic-bezier(.2,.75,.25,1),border-color .35s,box-shadow .4s;
+}
+#solutions .solution-card::before{
+  content:"";position:absolute;inset:-1px;z-index:-1;pointer-events:none;
+  border-radius:inherit;opacity:.65;
+  background:linear-gradient(120deg,transparent 10%,rgba(0,220,255,.17) 48%,transparent 80%);
+  transform:translateX(-120%);transition:transform .85s ease;
+}
+#solutions .solution-card:hover{
+  transform:translateY(-9px) scale(1.012);
+  border-color:#4ce8ff;
+  box-shadow:0 18px 44px rgba(0,0,0,.38),0 0 14px rgba(0,210,255,.55),0 0 34px rgba(0,153,255,.28),inset 0 0 22px rgba(0,198,255,.09);
+}
+#solutions .solution-card:hover::before{transform:translateX(120%)}
+#solutions .solution-visual{
+  position:relative;width:100%;height:auto;aspect-ratio:490/308;
+  overflow:hidden;background:#04172c;
+}
+#solutions .solution-visual::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 68%,rgba(3,17,33,.2));
+}
+#solutions .solution-visual img{
+  display:block;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.001);transition:transform .75s cubic-bezier(.2,.7,.2,1),filter .5s;
+}
+#solutions .solution-card:hover .solution-visual img{transform:scale(1.055);filter:brightness(1.08) saturate(1.08)}
+#solutions .solution-card h3{font-size:clamp(17px,1.55vw,22px);line-height:1.3;margin:0 0 10px;padding:0 25px}
+#solutions .solution-card p{font-size:15px;line-height:1.55;margin:0 0 16px;padding:0 25px;color:#d4e5f4;flex:1}
+#solutions .solution-card>a{display:inline-block;margin:0 25px 24px;color:#35e3ff;font-size:15px;font-weight:800;align-self:flex-start;transition:gap .25s,text-shadow .25s,transform .25s}
+#solutions .solution-card>a:hover{transform:translateX(5px);text-shadow:0 0 12px rgba(40,222,255,.8)}
+@keyframes solutionCardGlow{
+  0%,100%{box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 13px rgba(0,174,255,.12),inset 0 0 18px rgba(0,166,255,.04)}
+  50%{box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 22px rgba(0,174,255,.25),inset 0 0 22px rgba(0,166,255,.07)}
+}
+#solutions .solution-card{animation:solutionCardGlow 5.5s ease-in-out infinite}
+#solutions .solution-card:nth-child(2){animation-delay:1.1s}
+#solutions .solution-card:nth-child(3){animation-delay:2.2s}
+@media(max-width:850px){
+  #solutions .solution-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto;gap:22px}
+  #solutions .solution-visual{aspect-ratio:490/308}
+  #solutions .solution-card h3{font-size:21px;padding-inline:22px}
+  #solutions .solution-card p{font-size:15px;padding-inline:22px}
+  #solutions .solution-card>a{margin-inline:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  #solutions .solution-card{animation:none;transition:none}
+  #solutions .solution-card:hover{transform:none}
+  #solutions .solution-card::before,#solutions .solution-visual img{transition:none}
+}
+html[dir="rtl"] #solutions .solution-card>a:hover{transform:translateX(-5px)}
+
+
+/* Hero copy: slide in from the far right, then return to its original position. */
+.hero-copy.hero-motion-active{animation:heroCopyReturn 1.55s cubic-bezier(.22,.78,.24,1) both}
+@keyframes heroCopyReturn{
+  0%{transform:translate3d(110vw,0,0);opacity:0}
+  68%{transform:translate3d(-10px,0,0);opacity:1}
+  100%{transform:translate3d(0,0,0);opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-copy.hero-motion-active{animation:none;opacity:1;transform:none}
+}
+
+
+/* Application section copy appears as soon as its section enters view. */
+.app-copy.app-copy-waiting{opacity:0;visibility:hidden;transform:translateY(16px)}
+.app-copy.app-copy-revealed{opacity:1;visibility:visible;animation:appCopyReveal .75s ease-out both}
+@keyframes appCopyReveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.app-copy.app-copy-revealed{animation:none;opacity:1;transform:none}}
+
+
+/* Stronger cyan neon frame around each vehicle category card. */
+.vehicle-grid>div{
+  border:1px solid rgba(28,218,255,.82)!important;
+  box-shadow:
+    0 0 5px rgba(0,220,255,.55),
+    0 0 13px rgba(0,190,255,.34),
+    inset 0 0 12px rgba(0,190,255,.12),
+    0 0 24px rgba(0,170,255,.12);
+  animation:vehicleFrameGlow 2.8s ease-in-out infinite alternate;
+  transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease;
+}
+.vehicle-grid>div::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  box-shadow:inset 0 0 16px rgba(0,220,255,.16);
+  opacity:.9;
+}
+.vehicle-grid>div:hover{
+  border-color:#6af4ff!important;
+  box-shadow:0 0 8px rgba(0,235,255,.9),0 0 22px rgba(0,190,255,.62),0 0 38px rgba(0,150,255,.28),inset 0 0 18px rgba(0,220,255,.2);
+  transform:translateY(-3px);
+  animation:none;
+}
+@keyframes vehicleFrameGlow{
+  from{box-shadow:0 0 4px rgba(0,220,255,.42),0 0 10px rgba(0,190,255,.24),inset 0 0 9px rgba(0,190,255,.08),0 0 18px rgba(0,170,255,.08)}
+  to{box-shadow:0 0 8px rgba(0,235,255,.78),0 0 18px rgba(0,190,255,.46),inset 0 0 15px rgba(0,210,255,.16),0 0 30px rgba(0,170,255,.2)}
+}
+@media(prefers-reduced-motion:reduce){.vehicle-grid>div{animation:none}}
+
+
+/* Match the stronger animated cyan glow on the four Method cards. */
+.steps article{
+  position:relative;
+  isolation:isolate;
+  border:1px solid rgba(28,218,255,.82)!important;
+  border-top:2px solid rgba(70,235,255,.98)!important;
+  box-shadow:0 0 5px rgba(0,220,255,.55),0 0 13px rgba(0,190,255,.34),inset 0 0 12px rgba(0,190,255,.12),0 0 24px rgba(0,170,255,.12);
+  animation:methodCardGlow 2.8s ease-in-out infinite alternate;
+  transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease;
+}
+.steps article:hover{
+  border-color:#6af4ff!important;
+  border-top-color:#6af4ff!important;
+  box-shadow:0 0 8px rgba(0,235,255,.9),0 0 22px rgba(0,190,255,.62),0 0 38px rgba(0,150,255,.28),inset 0 0 18px rgba(0,220,255,.2);
+  transform:translateY(-3px);
+  animation:none;
+}
+.steps .step-image{
+  border-color:rgba(45,220,255,.72);
+  box-shadow:0 0 5px rgba(0,220,255,.3),0 0 13px rgba(0,180,255,.2),0 10px 28px rgba(0,0,0,.28);
+}
+@keyframes methodCardGlow{
+  from{box-shadow:0 0 4px rgba(0,220,255,.42),0 0 10px rgba(0,190,255,.24),inset 0 0 9px rgba(0,190,255,.08),0 0 18px rgba(0,170,255,.08)}
+  to{box-shadow:0 0 8px rgba(0,235,255,.78),0 0 18px rgba(0,190,255,.46),inset 0 0 15px rgba(0,210,255,.16),0 0 30px rgba(0,170,255,.2)}
+}
+@media(prefers-reduced-motion:reduce){.steps article{animation:none}}
+
+
+/* Feature text: reveal immediately on arrival, with a slower line-by-line sequence. */
+.feature-copy.feature-copy-waiting > *{
+  opacity:0!important;
+  visibility:hidden!important;
+  transform:translateY(14px);
+}
+.feature-copy.feature-copy-revealed > *{
+  animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) both;
+}
+.feature-copy.feature-copy-revealed > :nth-child(1){animation-delay:0s}
+.feature-copy.feature-copy-revealed > :nth-child(2){animation-delay:.38s}
+.feature-copy.feature-copy-revealed > :nth-child(3){animation-delay:.76s}
+.feature-copy.feature-copy-revealed > :nth-child(4){animation-delay:1.05s}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(1){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 1.30s both}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(2){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 1.68s both}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(3){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 2.06s both}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(4){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 2.44s both}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(5){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 2.82s both}
+.feature-copy.feature-copy-revealed > :nth-child(4) li:nth-child(6){animation:featureLineReveal .85s cubic-bezier(.2,.7,.25,1) 3.20s both}
+.feature-copy.feature-copy-revealed > :nth-child(5){animation-delay:3.65s}
+@keyframes featureLineReveal{
+  from{opacity:0;visibility:hidden;transform:translateY(14px)}
+  to{opacity:1;visibility:visible;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .feature-copy.feature-copy-waiting > *{opacity:1!important;visibility:visible!important;transform:none}
+  .feature-copy.feature-copy-revealed > *,.feature-copy.feature-copy-revealed > :nth-child(4) li{animation:none!important;opacity:1!important;visibility:visible!important;transform:none!important}
+}
+
+/* Press/touch interaction: enlarge a method card only while it is being held, then return it. */
+.steps article{
+  position:relative;
+  z-index:0;
+  transform-origin:center center;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  touch-action:manipulation;
+}
+.steps article:active{
+  z-index:10;
+  transform:scale(1.055)!important;
+  border-color:#8af8ff!important;
+  box-shadow:0 0 10px rgba(0,235,255,.95),0 0 26px rgba(0,190,255,.72),0 0 46px rgba(0,150,255,.38),inset 0 0 20px rgba(0,220,255,.22)!important;
+  animation:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .steps article{transition:none}
+}
+
+/* FIX 48: keep the vehicle-brand marquee moving consistently in RTL/Arabic */
+.trust-strip .brands-marquee,
+.trust-strip .brands-track,
+.trust-strip .brands {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+.trust-strip .brands-track {
+  display: flex;
+  flex-direction: row;
+  width: max-content;
+  animation: brands-scroll 27s linear infinite !important;
+  animation-direction: normal !important;
+  will-change: transform;
+}
+.trust-strip .brands {
+  flex-direction: row;
+}
+@keyframes brands-scroll {
+  from { transform: translate3d(0,0,0); }
+  to { transform: translate3d(-50%,0,0); }
+}
+@media (max-width:760px) {
+  .trust-strip .brands-track { animation-duration: 22s !important; }
+}
+
+
+/* ORTTRACK security awareness message — placed immediately before pricing. */
+.security-message-section{position:relative;isolation:isolate;overflow:hidden;padding:88px 0;background:radial-gradient(ellipse at 50% 0%,rgba(0,195,255,.13),transparent 58%),linear-gradient(145deg,#071629 0%,#0a2540 52%,#061629 100%);border-top:1px solid rgba(64,205,239,.25);border-bottom:1px solid rgba(64,205,239,.25)}
+.security-message-section:before{content:"";position:absolute;z-index:-1;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid rgba(35,202,239,.13);border-radius:50%;box-shadow:0 0 70px rgba(0,190,255,.08),inset 0 0 70px rgba(0,190,255,.06);pointer-events:none}
+.security-message-container{max-width:1040px}
+.security-message-card{position:relative;overflow:hidden;text-align:center;padding:clamp(28px,5vw,58px);border:1px solid rgba(47,210,244,.42);border-radius:24px;background:linear-gradient(135deg,rgba(7,29,51,.96),rgba(8,39,65,.91));box-shadow:0 0 28px rgba(0,190,255,.10),inset 0 0 35px rgba(0,190,255,.035)}
+.security-message-card:after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(115deg,transparent 8%,rgba(54,220,255,.55),transparent 42%,rgba(54,220,255,.18),transparent 85%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.security-message-icon{width:62px;height:62px;margin:0 auto 20px;display:grid;place-items:center;border:1px solid rgba(43,220,255,.7);border-radius:18px;color:#48e5f5;font-size:38px;font-weight:900;box-shadow:0 0 22px rgba(0,207,255,.2),inset 0 0 18px rgba(0,207,255,.1)}
+.security-message-card .eyebrow{color:var(--cyan);font-weight:900;letter-spacing:2px;font-size:12px;margin-bottom:16px}
+.security-message-card h2{max-width:850px;margin:0 auto 24px;color:#fff;font-size:clamp(27px,4vw,43px);line-height:1.22;font-weight:900}
+.security-message-copy{max-width:820px;margin:0 auto;color:#c9d9e9;font-size:clamp(14px,1.5vw,17px);line-height:1.95}
+.security-message-copy p{margin:0 0 15px}
+.security-message-action{max-width:850px;margin:24px auto 27px;color:#fff;font-size:clamp(15px,1.6vw,18px);line-height:1.9;font-weight:750}
+.security-message-cta{display:inline-flex;align-items:center;justify-content:center;margin:0 auto 28px;padding:14px 25px;border:1px solid rgba(65,225,255,.65);background:linear-gradient(100deg,#16bfdc,#087fe9);color:#03182a;box-shadow:0 0 24px rgba(0,190,255,.22);font-weight:900}
+.security-message-cta:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,190,255,.35)}
+.security-message-signature{display:flex;flex-direction:column;gap:6px;align-items:center;padding-top:21px;border-top:1px solid rgba(55,194,226,.2)}
+.security-message-signature strong{color:#45dff1;font-size:20px;letter-spacing:2px}
+.security-message-signature span{color:#dcebf7;font-size:10px;font-weight:800;letter-spacing:2px}
+.security-reveal-item{opacity:0;transform:translateY(16px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.75,.25,1)}
+.security-message-card.is-visible .security-reveal-item{opacity:1;transform:translateY(0)}
+.security-message-card.is-visible>.security-reveal-item:nth-child(2){transition-delay:.25s}
+.security-message-card.is-visible>.security-reveal-item:nth-child(3){transition-delay:.65s}
+.security-message-card.is-visible .security-message-copy .security-reveal-item:nth-child(1){transition-delay:1.05s}
+.security-message-card.is-visible .security-message-copy .security-reveal-item:nth-child(2){transition-delay:1.45s}
+.security-message-card.is-visible .security-message-copy .security-reveal-item:nth-child(3){transition-delay:1.85s}
+.security-message-card.is-visible>.security-reveal-item:nth-child(5){transition-delay:2.25s}
+.security-message-card.is-visible>.security-reveal-item:nth-child(6){transition-delay:2.65s}
+.security-message-card.is-visible>.security-reveal-item:nth-child(7){transition-delay:2.95s}
+html[lang="ar"] .security-message-card{direction:rtl}
+html[lang="ar"] .security-message-card .eyebrow{letter-spacing:0}
+html[lang="ar"] .security-message-signature span{direction:ltr}
+@media(max-width:700px){.security-message-section{padding:58px 0}.security-message-card{padding:28px 19px;border-radius:18px}.security-message-card h2{font-size:27px}.security-message-copy{font-size:14px}.security-message-action{font-size:15px}.security-message-cta{width:100%;padding:13px 15px}}
+@media(prefers-reduced-motion:reduce){.security-reveal-item{opacity:1;transform:none;transition:none}.security-message-card.is-visible .security-reveal-item{transition:none}}
+
+/* Pricing cards: clear package labels, prices and feature lists */
+.price-card{padding-top:34px}.price-card .popular{left:50%;right:auto;transform:translateX(-50%);top:-13px;white-space:nowrap;text-align:center}.price-card h3{min-height:52px;margin:12px 0 8px}.price-card>strong{display:block;font-size:clamp(18px,1.65vw,25px);line-height:1.4;min-height:68px;margin:8px 0 12px}.price-card ul{padding-inline-start:20px;min-height:190px}.price-card li{line-height:1.55;margin:8px 0}body[dir=rtl] .price-card ul{padding-right:20px;padding-left:0}body[dir=rtl] .price-card .popular{left:50%;right:auto}
+
+
+/* Pricing redesign inspired by the supplied reference image */
+#pricing .price-grid{align-items:stretch;gap:22px}
+#pricing .price-card{
+  display:flex;flex-direction:column;min-width:0;position:relative;
+  padding:30px 26px 26px;border:1px solid #dce5eb;border-radius:24px;
+  background:linear-gradient(155deg,#fbfcfd 0%,#edf3f6 100%);
+  color:#172b3d;box-shadow:0 14px 34px rgba(0,0,0,.18);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+#pricing .price-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(0,0,0,.26)}
+#pricing .price-card h3{color:#17324a;font-size:20px;line-height:1.45;margin:0}
+#pricing .price-card p{color:#657687;min-height:42px;margin:12px 0 18px}
+#pricing .price-card .price-card-heading{display:flex;align-items:center;gap:12px;margin:8px 0 0}
+#pricing .price-card .price-icon{
+  flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;
+  border-radius:13px;background:#e2edf3;color:#173b56;font-size:25px;font-weight:900
+}
+#pricing .price-cost{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 18px;padding:15px 0;border-bottom:1px solid #d9e2e8}
+#pricing .price-cost strong{display:block;color:#132d43;font-size:31px;line-height:1.2}
+#pricing .annual-price{
+  display:inline-flex;align-items:center;justify-content:center;max-width:100%;
+  padding:9px 12px;border-radius:12px;background:#f5e7b9;color:#59451b;
+  font-size:11px;font-weight:850;line-height:1.5;text-align:center
+}
+#pricing .price-card ul{flex:1;padding-inline-start:20px;color:#40576a;min-height:0;font-size:13px;line-height:1.65}
+#pricing .price-card li{margin:10px 0}
+#pricing .price-card li::marker{color:#c29a38}
+#pricing .price-card .btn{margin-top:18px;background:#102b43;color:#fff;border-color:#102b43}
+#pricing .price-card .btn-outline{background:transparent;color:#102b43;border-color:#7793a7}
+#pricing .price-card.featured{
+  background:linear-gradient(155deg,#123d60 0%,#071d33 100%);
+  border:2px solid #12c9e9;box-shadow:0 0 30px rgba(0,205,239,.16)
+}
+#pricing .price-card.featured h3,#pricing .price-card.featured .price-cost strong{color:#fff}
+#pricing .price-card.featured p,#pricing .price-card.featured ul{color:#d5e4ef}
+#pricing .price-card.featured .price-icon{background:#174d70;color:#62e5f3}
+#pricing .price-card.featured .price-cost{border-color:#31536d}
+#pricing .price-card.featured .annual-price{background:#f6e7b4;color:#51401a}
+#pricing .price-card.featured .btn{background:linear-gradient(100deg,#16d0dc,#078fe8);border:0;color:#03253a}
+#pricing .popular{
+  top:-13px;left:50%;right:auto;transform:translateX(-50%);
+  white-space:nowrap;background:#f2d47e;color:#46340e;
+  font-size:11px;padding:8px 16px;border-radius:22px;z-index:2
+}
+#pricing .price-card.featured .popular{background:#f2d47e;color:#46340e}
+html[dir="rtl"] #pricing .price-card ul{padding-inline-start:20px;padding-inline-end:0}
+@media(max-width:900px){
+  #pricing .price-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto;gap:25px}
+  #pricing .price-card{padding:28px 22px}
+  #pricing .price-card p{min-height:0}
+}
+
+
+/* UPDATE 55 — unified blue pricing cards and white subscription labels */
+#pricing .price-card{
+  background:linear-gradient(155deg,#123d60 0%,#071d33 100%) !important;
+  border:1px solid #12bfe0;
+  box-shadow:0 0 24px rgba(0,205,239,.12);
+  color:#fff;
+}
+#pricing .price-card h3,
+#pricing .price-card .price-cost strong{color:#fff !important}
+#pricing .price-card p,
+#pricing .price-card ul{color:#d5e4ef !important}
+#pricing .price-card .price-icon{
+  background:#174d70 !important;
+  color:#62e5f3 !important;
+}
+#pricing .price-card .price-cost{border-color:#31536d !important}
+#pricing .price-card .annual-price{
+  background:#fff !important;
+  color:#123d60 !important;
+}
+#pricing .price-card .popular{
+  background:#fff !important;
+  color:#123d60 !important;
+}
+#pricing .price-card .btn-outline{
+  background:transparent !important;
+  color:#fff !important;
+  border-color:#79dff0 !important;
+}
+#pricing .price-card .btn:not(.btn-outline){
+  background:linear-gradient(100deg,#16d0dc,#078fe8) !important;
+  color:#03253a !important;
+  border:0 !important;
+}
+#pricing .price-card.featured{
+  border:2px solid #12c9e9 !important;
+  box-shadow:0 0 35px rgba(0,205,239,.2) !important;
+}
+
+
+/* UPDATE 56 — unified deep-cyan pricing cards, glowing frames and consistent CTAs */
+#pricing .price-card{
+  background:linear-gradient(145deg,#0b4962 0%,#07334d 48%,#061f38 100%) !important;
+  color:#f5fbff !important;
+  border:1.5px solid rgba(36,225,245,.82) !important;
+  box-shadow:0 0 13px rgba(18,217,242,.34),0 0 32px rgba(18,217,242,.19),inset 0 0 22px rgba(18,217,242,.055) !important;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+#pricing .price-card:hover{
+  transform:translateY(-6px);
+  border-color:#6af4ff !important;
+  box-shadow:0 0 18px rgba(18,217,242,.52),0 0 42px rgba(18,217,242,.28),inset 0 0 24px rgba(18,217,242,.08) !important;
+}
+#pricing .price-card h3,#pricing .price-card .price-cost strong{color:#fff !important}
+#pricing .price-card p,#pricing .price-card ul{color:#d9edf5 !important}
+#pricing .price-card .price-icon{background:#07516b !important;color:#63f0fa !important;border:1px solid rgba(77,232,247,.4)}
+#pricing .price-card .price-cost{border-color:rgba(112,220,235,.32) !important;align-items:center}
+#pricing .price-card .price-cost strong{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:9px 15px;border:1.5px solid #45e4f2;border-radius:13px;
+  background:linear-gradient(135deg,rgba(7,111,145,.55),rgba(5,47,75,.85));
+  box-shadow:0 0 13px rgba(18,217,242,.22),inset 0 0 10px rgba(18,217,242,.08);
+  font-size:clamp(23px,2vw,31px);white-space:nowrap;
+}
+#pricing .price-card .annual-price{font-size:10px;padding:6px 9px;line-height:1.35}
+#pricing .price-card:first-child .price-cost{flex-direction:column;align-items:flex-start;gap:8px}
+#pricing .price-card:first-child .annual-price{background:#fff !important;color:#123d60 !important;font-size:9px;padding:5px 8px}
+#pricing .price-card:nth-child(2) .annual-price,
+#pricing .price-card:nth-child(3) .annual-price{
+  order:-1;margin-inline-end:auto;background:linear-gradient(135deg,#f6d77f,#e8b94d) !important;
+  color:#4b3710 !important;font-size:10px;padding:6px 9px;
+  box-shadow:0 2px 10px rgba(238,190,77,.18)
+}
+#pricing .price-card .btn,#pricing .price-card .btn-outline{
+  background:linear-gradient(105deg,#16d5df 0%,#0789ed 100%) !important;
+  border:1px solid rgba(108,239,255,.75) !important;color:#03253a !important;
+  box-shadow:0 7px 22px rgba(0,174,235,.25) !important;
+}
+#pricing .price-card .btn:hover,#pricing .price-card .btn-outline:hover{filter:brightness(1.12);transform:translateY(-2px)}
+#pricing .price-card .popular{background:#dffcff !important;color:#06344a !important;border:1px solid rgba(18,217,242,.55)}
+#pricing .price-card.featured{border-color:#69f3ff !important;box-shadow:0 0 17px rgba(18,217,242,.44),0 0 38px rgba(18,217,242,.23),inset 0 0 24px rgba(18,217,242,.07) !important}
+@media(max-width:700px){#pricing .price-card .price-cost strong{font-size:27px}}
+/* Keep annual subscription pill on the left and main device price on the right */
+#pricing .price-card:nth-child(2) .price-cost,
+#pricing .price-card:nth-child(3) .price-cost{direction:ltr;flex-direction:row-reverse;justify-content:space-between}
+#pricing .price-card:nth-child(2) .annual-price,
+#pricing .price-card:nth-child(3) .annual-price{order:0;margin:0;direction:rtl}
+
+
+/* UPDATE 57 — consistent pricing labels, centered card headings and purchase CTAs */
+#pricing .price-card .price-card-heading{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  text-align:center;
+}
+#pricing .price-card .price-card-heading h3{
+  text-align:center;
+}
+#pricing .price-cost{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  column-gap:12px;
+  row-gap:8px;
+}
+#pricing .price-cost strong{
+  grid-column:1;
+  grid-row:1;
+  justify-self:start;
+  white-space:nowrap;
+}
+#pricing .price-cost .annual-price{
+  grid-column:2;
+  grid-row:1;
+  justify-self:end;
+  width:max-content;
+  max-width:100%;
+  white-space:nowrap;
+  font-size:10px;
+  padding:8px 10px;
+}
+#pricing .price-card .btn,
+#pricing .price-card .btn-outline{
+  text-align:center;
+}
+@media (max-width: 520px){
+  #pricing .price-cost{column-gap:7px}
+  #pricing .price-cost strong{font-size:25px}
+  #pricing .price-cost .annual-price{font-size:9px;padding:7px 8px}
+}
+
+
+/* UPDATE 58 — align card titles/icons and price/subscription labels on one axis */
+#pricing .price-card .price-card-heading{
+  display:flex !important;
+  flex-direction:row !important;
+  direction:rtl !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:12px !important;
+  min-height:46px;
+  width:100%;
+  text-align:center !important;
+}
+#pricing .price-card .price-card-heading h3{
+  margin:0 !important;
+  line-height:1.35 !important;
+  text-align:center !important;
+}
+#pricing .price-card .price-card-heading .price-icon{
+  flex:0 0 42px !important;
+  margin:0 !important;
+  align-self:center !important;
+}
+#pricing .price-card .price-cost,
+#pricing .price-card:first-child .price-cost,
+#pricing .price-card:nth-child(2) .price-cost,
+#pricing .price-card:nth-child(3) .price-cost{
+  display:flex !important;
+  flex-direction:row !important;
+  direction:rtl !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  flex-wrap:nowrap !important;
+  gap:10px !important;
+  width:100%;
+}
+#pricing .price-card .price-cost strong{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  margin:0 !important;
+  flex:0 0 auto !important;
+  white-space:nowrap !important;
+}
+#pricing .price-card .price-cost .annual-price{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  align-self:center !important;
+  margin:0 !important;
+  flex:0 1 auto !important;
+  width:auto !important;
+  max-width:58% !important;
+  white-space:normal !important;
+  text-align:center !important;
+  line-height:1.35 !important;
+}
+@media(max-width:520px){
+  #pricing .price-card .price-cost{gap:6px !important}
+  #pricing .price-card .price-cost strong{font-size:clamp(21px,5vw,27px) !important}
+  #pricing .price-card .price-cost .annual-price{font-size:9px !important;padding:6px 7px !important}
+}
+
+
+/* UPDATE 59 — supplied package emblems, anchored at the far right of each title */
+#pricing .price-card .price-card-heading{
+  display:flex !important;
+  flex-direction:row !important;
+  direction:rtl !important;
+  justify-content:flex-start !important;
+  align-items:center !important;
+  gap:10px !important;
+  width:100% !important;
+  text-align:right !important;
+}
+#pricing .price-card .price-card-heading .price-icon-image{
+  display:block !important;
+  flex:0 0 88px !important;
+  width:88px !important;
+  height:88px !important;
+  max-width:88px !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  margin:0 !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+}
+#pricing .price-card .price-card-heading h3{
+  flex:1 1 auto !important;
+  min-width:0 !important;
+  margin:0 !important;
+  text-align:right !important;
+  align-self:center !important;
+  line-height:1.35 !important;
+}
+@media(max-width:700px){
+  #pricing .price-card .price-card-heading .price-icon-image{
+    flex-basis:76px !important;
+    width:76px !important;
+    height:76px !important;
+    max-width:76px !important;
+  }
+}
+
+
+/* UPDATE 60 — keep price digits and currency in left-to-right order in every language */
+#pricing .price-card .price-cost > strong{
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  text-align:left !important;
+  display:inline-block !important;
+  white-space:nowrap !important;
+}
+
+
+/* UPDATE 61 — ORTTRACK safety advice icon */
+.security-message-icon{width:92px;height:92px;margin:0 auto 20px;display:grid;place-items:center;border:0;border-radius:20px;box-shadow:none;background:transparent;overflow:visible}
+.security-message-icon img{display:block;width:100%;height:100%;object-fit:contain;border:0;border-radius:20px;filter:drop-shadow(0 0 14px rgba(0,207,255,.24))}
+@media(max-width:700px){.security-message-icon{width:78px;height:78px;margin-bottom:16px}}
+
+
+/* UPDATE 65 — definitive slow marquee + pause on the entire visible strip */
+.trust-strip .brands-marquee:hover .brands-track,
+.trust-strip .brands-marquee:focus-within .brands-track,
+.trust-strip .brands-track:hover {
+  animation-play-state: paused !important;
+}
+.trust-strip .brands-track {
+  animation-name: brands-scroll !important;
+  animation-duration: 90s !important;
+  animation-timing-function: linear !important;
+  animation-iteration-count: infinite !important;
+  animation-play-state: running;
+}
+@media (max-width: 760px) {
+  .trust-strip .brands-track { animation-duration: 90s !important; }
+}
+
+
+/* UPDATE 67 — app dashboard gently enlarges and settles when the app section enters view */
+.app-dashboard-image.app-image-arriving img{
+  animation: orttrackAppImageArrive 1.35s cubic-bezier(.2,.75,.25,1) both;
+  transform-origin: center center;
+}
+@keyframes orttrackAppImageArrive{
+  0%{transform:scale(.88);opacity:.78}
+  68%{transform:scale(1.075);opacity:1}
+  100%{transform:scale(1);opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  .app-dashboard-image.app-image-arriving img{animation:none;transform:none;opacity:1}
+}
+
+
+/* UPDATE 68 — keep the ORTTRACK app dashboard image static */
+.app-dashboard-image.app-image-arriving img,
+.app-dashboard-image img{
+  animation:none !important;
+  transform:none !important;
+  opacity:1 !important;
+}
+
+/* Update 69 — monochrome transparent vehicle-brand logos */
+.trust-strip{padding:20px 0;background:#061a30}
+.trust-inner{gap:24px}
+.brands-marquee{overflow:hidden}
+.brands-track{display:flex;width:max-content;animation:brands-scroll 90s linear infinite}
+.brands-track:hover{animation-play-state:paused}
+.brands{display:flex;align-items:center;gap:34px;padding-right:34px}
+.brand-item{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;white-space:nowrap;color:#d9dee5}
+.brand-item img{width:52px;height:44px;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(255,255,255,.12));opacity:1}
+.brand-item b{font-size:12px;letter-spacing:.45px;font-weight:700;color:#cbd1d8}
+@media(max-width:760px){.brands-track{animation-duration:90s}.brands{gap:22px;padding-right:22px}.brand-item img{width:42px;height:36px}.brand-item b{font-size:10px}}
+
+
+/* ORTTRACK brand marquee: separators and standard logo sizing */
+.trust-strip .brand-item{position:relative;padding-inline:10px 26px}
+.trust-strip .brand-item::after{content:"";position:absolute;inset-inline-end:0;top:50%;transform:translateY(-50%);width:1px;height:27px;background:linear-gradient(180deg,transparent,rgba(18,217,242,.72),transparent);box-shadow:0 0 7px rgba(18,217,242,.22);pointer-events:none}
+.trust-strip .brand-item img{width:52px;height:44px;flex:0 0 auto;object-fit:contain}
+@media(max-width:760px){.trust-strip .brand-item{padding-inline:7px 18px}.trust-strip .brand-item::after{height:22px}.trust-strip .brand-item img{width:42px;height:36px}}
+
+/* Slightly larger emblem for DFSK and DONGFENG */
+.trust-strip .brand-featured-logo img{width:62px;height:54px}
+@media(max-width:760px){.trust-strip .brand-featured-logo img{width:50px;height:44px}}
+
+/* Feature dashboard: scroll-triggered zoom-in, then settle at its normal size. */
+/* Feature dashboard: start compact, then smoothly grow to its natural size on scroll. */
+.dashboard-feature-image img{transform:scale(.72);opacity:.78;transform-origin:center center;will-change:transform,opacity}
+.dashboard-feature-image.is-zoom-visible img{animation:orttrackFeatureZoom 1.25s cubic-bezier(.2,.72,.25,1) both}
+@keyframes orttrackFeatureZoom{0%{transform:scale(.72);opacity:.78}55%{transform:scale(.88);opacity:.93}100%{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.dashboard-feature-image img{transform:none;opacity:1}.dashboard-feature-image.is-zoom-visible img{animation:none}}
+
+/* ORTTRACK navigation: animated cyan underline and soft icon-like glow */
+.main-nav a{position:relative;display:inline-flex;align-items:center;padding:10px 0;transition:color .28s ease,text-shadow .28s ease,transform .28s ease}
+.main-nav a::after{content:"";position:absolute;left:50%;bottom:2px;width:0;height:2px;border-radius:3px;background:linear-gradient(90deg,#087cff,#12d9f2);box-shadow:0 0 9px rgba(18,217,242,.75),0 0 18px rgba(8,124,255,.35);transform:translateX(-50%);transition:width .32s cubic-bezier(.2,.8,.2,1)}
+.main-nav a:hover,.main-nav a:focus-visible{color:#12d9f2;text-shadow:0 0 12px rgba(18,217,242,.42);transform:translateY(-2px)}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+.main-nav a:focus-visible{outline:2px solid rgba(18,217,242,.55);outline-offset:5px;border-radius:3px}
+@media(max-width:720px){.main-nav a{width:max-content;max-width:100%;padding:9px 0}.main-nav a::after{left:0;transform:none}.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}}
+@media(prefers-reduced-motion:reduce){.main-nav a,.main-nav a::after{transition:none}}
+
+/* UPDATE 92 — mobile layout fix for the application features showcase.
+   Stack the copy and slider vertically on phones; keep the desktop side-swap
+   animation only on wider screens so the slider never collapses into a strip. */
+@media (max-width: 760px) {
+  .fleet-showcase-grid,
+  .fleet-showcase-grid.is-swapped {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "copy" "visual" !important;
+    gap: 26px !important;
+    width: 100%;
+  }
+  .fleet-showcase-grid .fleet-showcase-copy,
+  .fleet-showcase-grid .fleet-slider {
+    min-width: 0;
+    width: 100%;
+    transform: none !important;
+  }
+  .fleet-showcase-grid .fleet-slider {
+    max-width: 480px;
+    height: min(118vw, 540px);
+    margin-inline: auto;
+  }
+  .fleet-showcase-grid .fleet-slides {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+
+/* Mobile hero: show the complete original fleet image without cropping. */
+@media (max-width: 720px) {
+  .hero-bg {
+    background-size: 100% 100%, 100% 100%, 100% auto !important;
+    background-position: center, center, center top !important;
+    background-repeat: no-repeat !important;
+    background-color: #031327 !important;
+  }
+}
+
+
+/* ORTTRACK UPDATE 94 — compact mobile hero typography and remove excess bottom space. Desktop remains unchanged. */
+@media (max-width: 720px) {
+  .hero { min-height: 0 !important; height: auto !important; padding-bottom: 12px !important; }
+  .hero-content { min-height: 0 !important; height: auto !important; padding-top: 18px !important; padding-bottom: 0 !important; }
+  .hero-copy { padding: 18px 0 16px !important; max-width: 100% !important; }
+  .hero .eyebrow { font-size: 10px !important; letter-spacing: 1.35px !important; margin-bottom: 9px !important; line-height: 1.35 !important; }
+  .hero h1 { font-size: clamp(31px, 8.5vw, 38px) !important; line-height: 1.04 !important; letter-spacing: -1.4px !important; margin: 0 0 12px !important; }
+  .hero-lead { font-size: 12px !important; line-height: 1.5 !important; max-width: 100% !important; margin: 0 !important; }
+  .hero-buttons { gap: 8px !important; margin: 16px 0 13px !important; }
+  .hero-buttons .btn { font-size: 11px !important; line-height: 1.25 !important; padding: 11px 12px !important; min-height: 0 !important; }
+  .hero-contact { gap: 6px !important; font-size: 10px !important; line-height: 1.4 !important; }
+  .hero-visual { height: 0 !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; }
+  .hero-bg { background-position: center top !important; }
+}
+
+/* ORTTRACK UPDATE 95 — mobile hero: replace phone/location contact row with the two CTA buttons. Desktop unchanged. */
+@media (max-width: 720px) {
+  .hero-contact { display: none !important; }
+  .hero-buttons { margin: 34px 0 4px !important; gap: 8px !important; }
+  .hero-buttons .btn { flex: 1 1 0; min-width: 0; white-space: normal; text-align: center; }
+}
+
+
+/* UPDATE 96: hide the application feature CTA on phones only. */
+@media (max-width: 720px) { .dashboard-feature-link { display: none !important; } }
+
+/* ORTTRACK floating quick actions — compact expandable menu */
+.orttrack-float-menu{position:fixed;right:22px;bottom:22px;z-index:90;display:flex;flex-direction:column;align-items:center;gap:13px}
+.float-main-toggle,.float-action{border:1px solid rgba(71,151,255,.38);display:grid;place-items:center;cursor:pointer;color:#eaf5ff;background:linear-gradient(145deg,#102a49,#07172b);box-shadow:0 8px 28px rgba(0,0,0,.34),0 0 18px rgba(24,133,255,.12);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .25s ease,background .25s ease,border-color .25s ease,box-shadow .25s ease}
+.float-main-toggle{width:58px;height:58px;border-radius:50%;position:relative}
+.float-main-toggle:hover,.float-action:hover{transform:translateY(-2px);border-color:#35b8ff;box-shadow:0 9px 28px rgba(0,0,0,.38),0 0 22px rgba(0,174,255,.25)}
+.float-toggle-icon{width:22px;height:18px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;transition:transform .28s ease}
+.float-toggle-icon i{display:block;width:5px;height:5px;border-radius:50%;background:#39c8ff;box-shadow:0 0 9px rgba(57,200,255,.65);transition:all .28s ease}
+.float-toggle-icon i:first-child,.float-toggle-icon i:last-child{width:19px;height:2px;border-radius:4px}
+.orttrack-float-menu.is-open .float-toggle-icon{transform:rotate(45deg)}
+.orttrack-float-menu.is-open .float-toggle-icon i:first-child{transform:translateY(8px) rotate(90deg)}
+.orttrack-float-menu.is-open .float-toggle-icon i:nth-child(2){opacity:0;transform:scale(0)}
+.orttrack-float-menu.is-open .float-toggle-icon i:last-child{opacity:0}
+.float-actions{display:flex;flex-direction:column;align-items:center;gap:11px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(13px) scale(.92);transform-origin:bottom center;transition:opacity .22s ease,transform .28s cubic-bezier(.2,.8,.2,1),visibility .22s}
+.orttrack-float-menu.is-open .float-actions{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+.float-action-wrap{position:relative;display:flex;align-items:center;justify-content:center}
+.float-action{width:48px;height:48px;border-radius:50%;text-decoration:none}
+.float-action svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.float-whatsapp{background:linear-gradient(145deg,#0b9f72,#087b5a);border-color:rgba(57,231,171,.55);color:#eafff7;box-shadow:0 8px 25px rgba(0,0,0,.3),0 0 16px rgba(17,201,139,.2)}
+.float-language-options{position:absolute;right:59px;display:flex;gap:5px;padding:5px;border:1px solid rgba(71,151,255,.35);border-radius:13px;background:rgba(5,19,36,.96);box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateX(7px);transition:all .2s ease}
+.float-language-options.is-visible{opacity:1;visibility:visible;transform:translateX(0)}
+.float-language-options button{border:0;border-radius:8px;padding:8px 9px;background:#102a49;color:#dcecff;font-size:11px;font-weight:800;cursor:pointer}
+.float-language-options button:hover{background:#087eb6;color:#fff}
+@media(max-width:600px){.orttrack-float-menu{right:15px;bottom:17px;gap:10px}.float-main-toggle{width:54px;height:54px}.float-action{width:45px;height:45px}.float-language-options{right:55px}}
+body[dir=rtl] .orttrack-float-menu{right:auto;left:22px}
+body[dir=rtl] .float-language-options{right:auto;left:59px}
+@media(max-width:600px){body[dir=rtl] .orttrack-float-menu{left:15px}body[dir=rtl] .float-language-options{left:55px}}
+
+
+/* Mobile first-visit language welcome overlay */
+.orttrack-language-welcome{display:none}
+@media(max-width:768px){
+  body.orttrack-language-lock{overflow:hidden}
+  .orttrack-language-welcome{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:22px;background:rgba(2,9,20,.94);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);opacity:1;transition:opacity .22s ease}
+  .orttrack-language-welcome.is-leaving{opacity:0}
+  .orttrack-language-panel{width:min(100%,390px);padding:30px 23px 24px;text-align:center;border:1px solid rgba(54,157,255,.38);border-radius:23px;background:linear-gradient(155deg,rgba(13,34,59,.98),rgba(4,13,27,.99));box-shadow:0 22px 70px rgba(0,0,0,.55),0 0 34px rgba(0,145,255,.12);transform:translateY(0);animation:orttrackWelcomeIn .38s cubic-bezier(.2,.8,.2,1) both}
+  .orttrack-language-mark{font-size:21px;font-weight:850;letter-spacing:3px;color:#eaf5ff}
+  .orttrack-language-line{height:2px;width:62px;margin:13px auto 25px;border-radius:5px;background:linear-gradient(90deg,#168bff,#38d2ff);box-shadow:0 0 13px rgba(42,172,255,.5)}
+  .orttrack-language-panel h2{margin:0;color:#f4f8ff;font-size:22px;line-height:1.5;font-weight:750}
+  .orttrack-language-subtitle{margin:8px 0 24px;color:#9fb3ca;font-size:12px;line-height:1.6}
+  .orttrack-language-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .orttrack-language-choices button{min-height:88px;border:1px solid rgba(91,159,224,.3);border-radius:15px;background:rgba(15,43,72,.72);color:#eaf5ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;cursor:pointer;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+  .orttrack-language-choices button:active{transform:scale(.96)}
+  .orttrack-language-choices button:hover{border-color:#32baff;background:rgba(18,74,115,.85)}
+  .orttrack-language-choices button span{font-size:22px;font-weight:850;color:#45c5ff}
+  .orttrack-language-choices button small{font-size:11px;color:#c4d4e5}
+  .orttrack-language-foot{margin:24px 0 0;color:#7189a4;font-size:9px;font-weight:700;letter-spacing:1.7px}
+}
+@keyframes orttrackWelcomeIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+
+/* UPDATE 104 — refined mobile navigation panel only */
+@media (max-width:720px) {
+  .main-nav {
+    top: calc(70px + 10px) !important;
+    left: 14px !important;
+    right: 14px !important;
+    width: auto !important;
+    padding: 12px !important;
+    gap: 7px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    background: linear-gradient(155deg, rgba(10,35,61,.98), rgba(3,15,30,.99)) !important;
+    border: 1px solid rgba(39,169,226,.34) !important;
+    border-radius: 17px !important;
+    box-shadow: 0 18px 48px rgba(0,0,0,.48), 0 0 22px rgba(0,174,255,.10) !important;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    z-index: 120;
+  }
+  .main-nav:not(.open) { display:none !important; }
+  .main-nav.open { display:flex !important; animation: orttrackNavIn .22s ease-out both; }
+  .main-nav a {
+    position: relative;
+    display:flex !important;
+    align-items:center;
+    min-height:48px;
+    width:100% !important;
+    max-width:none !important;
+    padding: 0 14px !important;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    color:#e5f1ff !important;
+    font-size:15px !important;
+    font-weight:750 !important;
+    letter-spacing:.1px;
+    background:rgba(15,48,78,.34);
+    transition: background .18s ease, border-color .18s ease, transform .18s ease;
+  }
+  .main-nav a::before {
+    content:"";
+    width:6px;
+    height:6px;
+    flex:0 0 6px;
+    margin-right:12px;
+    border-radius:50%;
+    background:#28c8f4;
+    box-shadow:0 0 10px rgba(40,200,244,.7);
+  }
+  .main-nav a::after { display:none !important; }
+  .main-nav a:hover, .main-nav a:focus-visible, .main-nav a:active {
+    outline:none;
+    background:linear-gradient(100deg,rgba(13,116,167,.34),rgba(14,55,88,.62));
+    border-color:rgba(47,193,238,.34);
+    transform:translateX(2px);
+  }
+}
+@keyframes orttrackNavIn {
+  from { opacity:0; transform:translateY(-7px) scale(.985); }
+  to { opacity:1; transform:translateY(0) scale(1); }
+}
+
+@media(max-width:720px){
+  .main-nav .mobile-nav-contact{
+    display:flex!important;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:7px;
+    min-height:52px;
+    color:#fff!important;
+    border:1px solid rgba(47,193,238,.55)!important;
+    border-radius:12px!important;
+    background:linear-gradient(105deg,rgba(0,139,198,.34),rgba(10,55,88,.8))!important;
+    box-shadow:inset 0 0 18px rgba(0,174,255,.08),0 0 14px rgba(0,174,255,.10);
+    font-weight:800!important;
+  }
+  .main-nav .mobile-nav-contact::before{display:none!important}
+  .main-nav .mobile-nav-contact svg{
+    width:20px;height:20px;flex:0 0 20px;
+    fill:none;stroke:#43d4ff;stroke-width:1.8;
+    stroke-linecap:round;stroke-linejoin:round;
+  }
+  .main-nav .mobile-nav-contact span{color:#eaf8ff}
+}
+
+/* UPDATE 106 — shared phone / WhatsApp contact chooser */
+.orttrack-contact-chooser{position:fixed;inset:0;z-index:10020;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.orttrack-contact-chooser.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.orttrack-contact-backdrop{position:absolute;inset:0;background:rgba(1,8,18,.78);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.orttrack-contact-dialog{position:relative;width:min(100%,360px);padding:27px 20px 20px;border:1px solid rgba(48,178,235,.4);border-radius:20px;background:linear-gradient(155deg,#102d4c,#061629 78%);box-shadow:0 22px 65px rgba(0,0,0,.55),0 0 26px rgba(0,166,255,.12);transform:translateY(9px) scale(.98);transition:transform .22s ease}
+.orttrack-contact-chooser.is-open .orttrack-contact-dialog{transform:translateY(0) scale(1)}
+.orttrack-contact-close{position:absolute;top:10px;right:12px;width:32px;height:32px;border:1px solid rgba(139,184,220,.2);border-radius:50%;background:rgba(255,255,255,.05);color:#dcecff;font-size:23px;line-height:1;cursor:pointer}
+.orttrack-contact-kicker{margin:0 0 8px;text-align:center;color:#36c9f5;font-size:11px;font-weight:850;letter-spacing:2.4px}
+.orttrack-contact-dialog h2{margin:0;text-align:center;color:#f1f7ff;font-size:22px;font-weight:800}
+.orttrack-contact-caption{margin:8px 0 20px;text-align:center;color:#9db4cc;font-size:12px}
+.orttrack-contact-options{display:grid;gap:11px}
+.orttrack-contact-option{display:flex;align-items:center;gap:12px;min-height:68px;padding:10px 13px;border:1px solid rgba(84,153,205,.25);border-radius:13px;background:rgba(13,48,78,.58);color:#eef7ff;text-decoration:none;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.orttrack-contact-option:hover{border-color:rgba(50,196,244,.6);background:rgba(17,72,108,.72);transform:translateY(-1px)}
+.orttrack-contact-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:rgba(22,133,202,.18);color:#43caff}
+.orttrack-contact-icon.whatsapp{background:rgba(20,178,119,.16);color:#37dfa3}
+.orttrack-contact-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.orttrack-contact-label{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.orttrack-contact-label b{font-size:14px}
+.orttrack-contact-label small{font-size:11px;color:#9db4cc}
+.orttrack-contact-arrow{font-size:25px;color:#7eaacb}
+body.contact-chooser-open{overflow:hidden}
+@media(max-width:720px){.orttrack-contact-dialog{width:min(100%,340px);padding:25px 16px 17px}.orttrack-contact-option{min-height:65px}}
+
+
+/* UPDATE 107 — swap mobile header controls: language left, menu right */
+@media (max-width:720px) {
+  .nav-wrap { position:relative; }
+  .nav-wrap > .menu-toggle { order:3; }
+  .nav-wrap > .nav-actions { order:2; margin-left:auto; }
+  .nav-wrap > .brand { order:1; }
+}
+
+
+
+/* UPDATE 111 — keep logo at left and group language beside menu at right */
+@media (max-width:720px) {
+  .nav-wrap {
+    justify-content:flex-start !important;
+    gap:12px !important;
+  }
+  .nav-wrap > .brand {
+    order:1;
+    margin-right:auto !important;
+    flex:0 1 auto;
+  }
+  .nav-wrap > .nav-actions {
+    order:2;
+    margin:0 !important;
+    flex:0 0 auto !important;
+  }
+  .nav-wrap > .menu-toggle {
+    order:3;
+    margin:0 !important;
+    flex:0 0 auto !important;
+  }
+}
+
+
+/* UPDATE 112 — move the mobile GPS glow from the truck area to the marked upper position */
+@media (max-width:720px) {
+  .hero-map-signals .hero-map-signal:nth-child(3) {
+    left:66% !important;
+    top:8% !important;
+  }
+}
+
+
+
+/* UPDATE 115 — override legacy hover/focus pause rules on touch devices */
+@media (hover: none) and (pointer: coarse) {
+  .trust-strip .brands-marquee:hover .brands-track,
+  .trust-strip .brands-marquee:focus-within .brands-track,
+  .trust-strip .brands-track:hover,
+  .trust-strip .brands-marquee:active .brands-track,
+  .trust-strip .brands-marquee .brands-track:active {
+    animation-play-state: running !important;
+  }
+}
+@media (max-width:760px) {
+  .trust-strip .brands-marquee .brands-track {
+    animation-play-state: running !important;
+  }
+}
+
+
+/* UPDATE 116 — match Volvo logo's visual size to the other brand logos on mobile */
+@media (max-width:760px) {
+  .trust-strip .brand-item img[src*="volvo"] {
+    transform:scale(.72);
+    transform-origin:center center;
+  }
+}
+
+
+/* UPDATE 117 — keep Volvo logo visually matched on desktop and mobile */
+.trust-strip .brand-item img[src*="volvo"] {
+  transform:scale(.72);
+  transform-origin:center center;
+}
+
+
+/* UPDATE 125 — pulse the complete solution card frame on mobile only */
+@media (max-width:760px) {
+  #solutions .solution-card.is-image-pulsing {
+    position:relative;
+    z-index:2;
+    animation:orttrackSolutionCardPulse .82s cubic-bezier(.2,.75,.25,1) both;
+    transform-origin:center center;
+    will-change:transform,box-shadow,border-color;
+  }
+  @keyframes orttrackSolutionCardPulse {
+    0% {
+      transform:scale(1);
+      border-color:rgba(27,190,255,.72);
+      box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 18px rgba(0,174,255,.12),inset 0 0 22px rgba(0,166,255,.06);
+    }
+    48% {
+      transform:scale(1.035);
+      border-color:#54edff;
+      box-shadow:0 18px 46px rgba(0,0,0,.38),0 0 18px rgba(0,220,255,.72),0 0 42px rgba(0,153,255,.42),inset 0 0 26px rgba(0,220,255,.16);
+    }
+    100% {
+      transform:scale(1);
+      border-color:rgba(27,190,255,.72);
+      box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 18px rgba(0,174,255,.12),inset 0 0 22px rgba(0,166,255,.06);
+    }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    #solutions .solution-card.is-image-pulsing { animation:none; }
+  }
+}
+
+/* UPDATE 123 — hide only the hero contact line on desktop screens */
+@media (min-width:721px) {
+  .hero-contact { display:none !important; }
+}
+
+
+/* UPDATE 126 — sequential entrance glow for the four Method cards on mobile only */
+@media (max-width:760px) {
+  .method-section .steps article.method-sequence-pulse {
+    position:relative;
+    z-index:3;
+    transform-origin:center center;
+    animation:orttrackMethodSequencePulse 1.05s cubic-bezier(.2,.75,.25,1) both !important;
+    will-change:transform,box-shadow,border-color;
+  }
+  @keyframes orttrackMethodSequencePulse {
+    0% {
+      transform:scale(1);
+      border-color:rgba(28,218,255,.82);
+      box-shadow:0 0 5px rgba(0,220,255,.55),0 0 13px rgba(0,190,255,.34),inset 0 0 12px rgba(0,190,255,.12),0 0 24px rgba(0,170,255,.12);
+    }
+    42% {
+      transform:scale(1.035);
+      border-color:#72f5ff;
+      box-shadow:0 0 10px rgba(0,235,255,.95),0 0 25px rgba(0,190,255,.72),0 0 44px rgba(0,150,255,.42),inset 0 0 20px rgba(0,220,255,.24);
+    }
+    100% {
+      transform:scale(1);
+      border-color:rgba(28,218,255,.82);
+      box-shadow:0 0 5px rgba(0,220,255,.55),0 0 13px rgba(0,190,255,.34),inset 0 0 12px rgba(0,190,255,.12),0 0 24px rgba(0,170,255,.12);
+    }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .method-section .steps article.method-sequence-pulse { animation:none !important; }
+  }
+}
+
+
+/* UPDATE 129 — clearly visible cyan glow for the floating quick-action icon */
+.float-main-toggle {
+  border-color: rgba(57, 200, 255, .9) !important;
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, .38),
+    0 0 14px rgba(0, 190, 255, .58),
+    0 0 30px rgba(0, 174, 255, .42),
+    inset 0 0 16px rgba(0, 174, 255, .12) !important;
+  isolation: isolate;
+}
+.float-main-toggle::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 1px solid rgba(57, 200, 255, .72);
+  border-radius: inherit;
+  box-shadow: 0 0 12px rgba(0, 190, 255, .58), 0 0 26px rgba(0, 174, 255, .32);
+  opacity: .82;
+  pointer-events: none;
+  z-index: -1;
+  animation: orttrackFloatGlow 2.2s ease-in-out infinite;
+}
+.float-main-toggle .float-toggle-icon i {
+  box-shadow: 0 0 8px rgba(57, 200, 255, .9), 0 0 17px rgba(0, 190, 255, .72);
+}
+@keyframes orttrackFloatGlow {
+  0%, 100% { opacity: .58; transform: scale(.985); }
+  50% { opacity: 1; transform: scale(1.045); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-main-toggle::before { animation: none; opacity: .9; }
+}
+
+
+/* UPDATE 131 — move the marked mobile hero glow to the left green target */
+@media (max-width:720px) {
+  .hero-map-signals .hero-map-signal:nth-child(2) {
+    left:30% !important;
+    top:14% !important;
+  }
+  .hero-map-signals .hero-map-signal:nth-child(1) {
+    left:7% !important;
+    top:7% !important;
+  }
+}
+
+
+/* UPDATE 132 — move the marked right-side hero glow to the green target on mobile */
+@media (max-width:760px) {
+  .hero-map-signals .hero-map-signal:nth-child(5) {
+    left:44% !important;
+    top:14% !important;
+  }
+}
+
+/* ORTTRACK UPDATE 138 — match fleet showcase mobile typography to fuel monitoring.
+   Phone-only adjustment; desktop styling and all existing copy remain unchanged. */
+@media (max-width: 760px) {
+  .fleet-showcase-copy h2 {
+    font-size: 27px !important;
+    line-height: 1.18 !important;
+    margin: 10px 0 18px !important;
+  }
+  .fleet-showcase-copy > p:not(.eyebrow) {
+    font-size: 14px !important;
+    line-height: 1.95 !important;
+  }
+  .fleet-showcase-copy .check-list {
+    margin-top: 22px !important;
+  }
+}
+
+/* ORTTRACK UPDATE 139 — enforce mobile fleet typography with high-specificity selectors. */
+@media screen and (max-width: 760px) {
+  html body .fleet-showcase-section .fleet-showcase-copy h2 {
+    font-size: 27px !important;
+    line-height: 1.18 !important;
+    margin: 10px 0 18px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy > p:not(.eyebrow) {
+    font-size: 14px !important;
+    line-height: 1.95 !important;
+    margin: 0 0 20px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy .check-list {
+    margin-top: 22px !important;
+  }
+}
+
+
+/* ORTTRACK UPDATE 140 — visually match fleet mobile copy to fuel section reference. */
+@media screen and (max-width: 760px) {
+  html body .fleet-showcase-section .fleet-showcase-copy h2 {
+    font-size: 23px !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    margin: 10px 0 18px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy > p:not(.eyebrow) {
+    font-size: 12px !important;
+    line-height: 1.95 !important;
+    margin: 0 0 20px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy .check-list li {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    margin: 10px 0 !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy .check-list {
+    margin-top: 22px !important;
+  }
+}
+
+
+/* ORTTRACK UPDATE 141 — restore the fleet showcase mobile proportions and replay its reveal motion. */
+@media screen and (max-width:760px) {
+  html body .fleet-showcase-section .fleet-showcase-grid {
+    width: min(1180px, calc(100% - 40px)) !important;
+    max-width: 1180px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "copy" "visual" !important;
+    gap: 30px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy h2 {
+    font-size: 27px !important; line-height: 1.18 !important;
+    letter-spacing: -1.3px !important; margin: 10px 0 18px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy > p:not(.eyebrow) {
+    font-size: 14px !important; line-height: 1.95 !important; margin: 0 0 20px !important;
+  }
+  html body .fleet-showcase-section .fleet-showcase-copy .check-list { margin: 22px 0 0 !important; }
+  html body .fleet-showcase-section .fleet-showcase-copy .check-list li {
+    font-size: 14px !important; line-height: 1.6 !important; margin: 10px 0 !important;
+  }
+  html body .fleet-showcase-section .fleet-slider {
+    width: 100% !important; max-width: 480px !important;
+    height: min(680px, 145vw) !important; max-height: 680px !important;
+    margin: 0 auto !important; border-radius: 24px !important;
+  }
+  html body .fleet-showcase-section .fleet-slides { padding: 22px 54px !important; }
+  html body .fleet-showcase-section .fleet-slide {
+    inset: 22px 54px !important; width: calc(100% - 108px) !important;
+    height: calc(100% - 44px) !important;
+  }
+}
+
+/* Replayed on every entry, like the fuel showcase; desktop layout remains untouched. */
+.fleet-reveal-item { opacity: 0; transform: translateY(22px);
+  transition: opacity .85s ease, transform .85s cubic-bezier(.2,.75,.25,1); }
+.fleet-showcase-grid.fleet-reveal-active .fleet-reveal-item { opacity: 1; transform: translateY(0); }
+.fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(1) { transition-delay: .12s; }
+.fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(2) { transition-delay: .42s; }
+.fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(3) { transition-delay: .72s; }
+.fleet-showcase-grid.fleet-reveal-active .fleet-slider { transition: opacity .9s ease, transform .9s cubic-bezier(.2,.75,.25,1); }
+@media(prefers-reduced-motion:reduce) { .fleet-reveal-item,.fleet-showcase-grid.fleet-reveal-active .fleet-reveal-item { opacity:1; transform:none; transition:none; } }
+
+
+/* ORTTRACK UPDATE 143 — faster fleet reveal on mobile; remove stagger that delayed the image. */
+@media (max-width: 760px) {
+  .fleet-reveal-item {
+    transform: translateY(4px);
+    transition: opacity .22s ease-out, transform .22s ease-out;
+    transition-delay: 0s !important;
+  }
+  .fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(1),
+  .fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(2),
+  .fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > :nth-child(3) { transition-delay: 0s !important; }
+  .fleet-showcase-grid.fleet-reveal-active .fleet-slider {
+    transition: opacity .24s ease-out, transform .24s ease-out;
+    transition-delay: 0s !important;
+  }
+}
+
+
+/* ORTTRACK UPDATE 144 — near-instant, lightweight mobile reveal. Desktop unchanged. */
+@media (max-width: 760px) {
+  .fleet-showcase-grid .fleet-slider,
+  .fleet-showcase-grid .fleet-showcase-copy,
+  .fleet-showcase-grid .fleet-reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity .12s linear !important;
+    transition-delay: 0s !important;
+    animation: none !important;
+    will-change: auto !important;
+  }
+  .fleet-showcase-grid.fleet-reveal-active .fleet-showcase-copy > *,
+  .fleet-showcase-grid.fleet-reveal-active .fleet-slider {
+    transition-delay: 0s !important;
+  }
+}
+
+
+/* ORTTRACK UPDATE 145 — mobile: remove the reveal choreography entirely. */
+@media (max-width: 760px) {
+  .fleet-showcase-grid .fleet-reveal-item,
+  .fleet-showcase-grid .fleet-slider,
+  .fleet-showcase-grid .fleet-showcase-copy,
+  .fleet-showcase-grid.fleet-reveal-active .fleet-reveal-item,
+  .fleet-showcase-grid.fleet-reveal-active .fleet-slider {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+    transition-delay: 0s !important;
+    animation: none !important;
+    filter: none !important;
+  }
+  /* Keep only a very short fade when the visitor changes carousel images. */
+  .fleet-showcase-grid .fleet-slide {
+    transition: opacity .16s ease-out !important;
+    transform: none !important;
+  }
+  .fleet-showcase-grid .fleet-slide.is-active { transform: none !important; }
+}
+
+/* UPDATE 148 — apply the same quick, smooth fuel image/text swap on desktop and mobile */
+.fuel-monitor-grid .fuel-monitor-copy,
+.fuel-monitor-grid .fuel-monitor-slider{
+  transition:transform .32s cubic-bezier(.2,.7,.2,1)!important;
+  will-change:transform;
+}
+.fuel-monitor-grid.is-swapping .fuel-monitor-copy{transform:translateX(-12px)!important}
+.fuel-monitor-grid.is-swapping .fuel-monitor-slider{transform:translateX(12px)!important}
+@media(max-width:850px){
+  .fuel-monitor-grid.is-swapping .fuel-monitor-copy{transform:translateY(12px)!important}
+  .fuel-monitor-grid.is-swapping .fuel-monitor-slider{transform:translateY(-12px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .fuel-monitor-grid .fuel-monitor-copy,
+  .fuel-monitor-grid .fuel-monitor-slider{transition:none!important;transform:none!important}
+}
+
+/* UPDATE 155 — slightly soften GPS beacon glow on phones only. */
+@media screen and (max-width:720px){
+  .hero-map-signals{opacity:.62!important}
+  .hero-map-signals .hero-map-signal{
+    opacity:.72;
+    box-shadow:
+      0 0 4px 1px rgba(112,239,255,.85),
+      0 0 10px 3px rgba(0,190,255,.62),
+      0 0 20px 7px rgba(0,130,255,.30)!important;
+    animation-name:heroGpsBlinkMobileSoft!important;
+  }
+  .hero-map-signals .hero-map-signal::before,
+  .hero-map-signals .hero-map-signal::after{
+    border-color:rgba(70,220,255,.68)!important;
+  }
+  .hero-map-signals .hero-map-signal::after{
+    border-color:rgba(0,145,255,.48)!important;
+  }
+}
+@keyframes heroGpsBlinkMobileSoft{
+  0%,100%{
+    opacity:.30;
+    filter:brightness(.78);
+    box-shadow:0 0 2px 1px rgba(112,239,255,.65),0 0 6px 2px rgba(0,190,255,.42);
+  }
+  45%,60%{
+    opacity:.82;
+    filter:brightness(1.28);
+    box-shadow:0 0 6px 3px rgba(185,251,255,.82),0 0 15px 6px rgba(0,190,255,.68),0 0 25px 9px rgba(0,130,255,.34);
+  }
+}
+
+/* UPDATE 156 — apply the same slight GPS glow reduction on desktop too. */
+@media screen and (min-width:721px){
+  .hero-map-signals{opacity:.82!important}
+  .hero-map-signals .hero-map-signal{
+    opacity:.82;
+    box-shadow:
+      0 0 4px 1px rgba(112,239,255,.90),
+      0 0 11px 4px rgba(0,190,255,.72),
+      0 0 23px 8px rgba(0,130,255,.36)!important;
+    animation-name:heroGpsBlinkDesktopSoft!important;
+  }
+  .hero-map-signals .hero-map-signal::before,
+  .hero-map-signals .hero-map-signal::after{
+    border-color:rgba(70,220,255,.78)!important;
+  }
+  .hero-map-signals .hero-map-signal::after{
+    border-color:rgba(0,145,255,.56)!important;
+  }
+}
+@keyframes heroGpsBlinkDesktopSoft{
+  0%,100%{
+    opacity:.32;
+    filter:brightness(.82);
+    box-shadow:0 0 3px 1px rgba(112,239,255,.72),0 0 7px 3px rgba(0,190,255,.48);
+  }
+  45%,60%{
+    opacity:.88;
+    filter:brightness(1.36);
+    box-shadow:0 0 7px 3px rgba(185,251,255,.88),0 0 18px 8px rgba(0,190,255,.76),0 0 30px 11px rgba(0,130,255,.40);
+  }
+}
+
+/* UPDATE 162 — correct RTL selector: this site sets dir on BODY, not HTML. */
+@media screen and (max-width:720px){
+  body[dir="rtl"] .site-header .nav-wrap{
+    position:relative!important;
+    justify-content:space-between!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .brand{
+    position:absolute!important;
+    left:50%!important;
+    right:auto!important;
+    top:50%!important;
+    transform:translate(-50%,-50%)!important;
+    margin:0!important;
+    width:max-content!important;
+    max-width:42vw!important;
+    z-index:2!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .brand img{
+    display:block!important;
+    width:100%!important;
+    height:auto!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .menu-toggle,
+  body[dir="rtl"] .site-header .nav-wrap > .nav-actions{
+    position:relative!important;
+    z-index:3!important;
+  }
+  body[dir="rtl"] .site-header .main-nav a{
+    direction:rtl!important;
+    flex-direction:row!important;
+    text-align:right!important;
+  }
+  body[dir="rtl"] .site-header .main-nav a::before{
+    margin-right:0!important;
+    margin-left:12px!important;
+    flex:0 0 6px!important;
+  }
+}
+
+/* UPDATE 163 — mobile header: centered logo, menu left, language right in ALL languages. */
+@media screen and (max-width:720px){
+  body .site-header .nav-wrap{
+    position:relative!important;
+    display:flex!important;
+    justify-content:space-between!important;
+    align-items:center!important;
+    min-height:88px!important;
+    gap:0!important;
+  }
+  body .site-header .nav-wrap > .brand{
+    position:absolute!important;
+    left:50%!important;
+    right:auto!important;
+    top:50%!important;
+    transform:translate(-50%,-50%)!important;
+    order:initial!important;
+    margin:0!important;
+    width: min(42vw, 230px)!important;
+    max-width:42vw!important;
+    flex:none!important;
+    z-index:2!important;
+  }
+  body .site-header .nav-wrap > .brand img{
+    display:block!important;
+    width:100%!important;
+    height:auto!important;
+    object-fit:contain!important;
+  }
+  body .site-header .nav-wrap > .menu-toggle{
+    position:relative!important;
+    left:auto!important;
+    right:auto!important;
+    order:0!important;
+    margin:0!important;
+    flex:0 0 auto!important;
+    z-index:4!important;
+  }
+  body .site-header .nav-wrap > .nav-actions{
+    position:relative!important;
+    left:auto!important;
+    right:auto!important;
+    order:0!important;
+    margin:0 0 0 auto!important;
+    padding:0!important;
+    flex:0 0 auto!important;
+    z-index:4!important;
+  }
+  body .site-header .nav-wrap > .nav-actions .btn{display:none!important}
+}
+
+
+/* UPDATE 164 — stable mobile header grid in every language.
+   Keep the logo in its own center column so it cannot collide with the hero image.
+   Keep menu and language selector in separate outer columns. */
+@media screen and (max-width:720px){
+  body .site-header{
+    height:82px!important;
+  }
+  body .site-header .nav-wrap{
+    display:grid!important;
+    grid-template-columns:minmax(44px,1fr) auto minmax(70px,1fr)!important;
+    grid-template-rows:1fr!important;
+    align-items:center!important;
+    justify-items:stretch!important;
+    position:relative!important;
+    height:100%!important;
+    min-height:0!important;
+    gap:0!important;
+    padding-left:14px!important;
+    padding-right:14px!important;
+    box-sizing:border-box!important;
+  }
+  body .site-header .nav-wrap > .menu-toggle{
+    grid-column:1!important;
+    grid-row:1!important;
+    justify-self:start!important;
+    align-self:center!important;
+    position:relative!important;
+    inset:auto!important;
+    transform:none!important;
+    margin:0!important;
+    z-index:5!important;
+  }
+  body .site-header .nav-wrap > .brand{
+    grid-column:2!important;
+    grid-row:1!important;
+    justify-self:center!important;
+    align-self:center!important;
+    position:relative!important;
+    inset:auto!important;
+    transform:none!important;
+    display:block!important;
+    width:clamp(125px,34vw,180px)!important;
+    max-width:34vw!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    z-index:4!important;
+    line-height:0!important;
+  }
+  body .site-header .nav-wrap > .brand img{
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    height:auto!important;
+    max-height:58px!important;
+    object-fit:contain!important;
+  }
+  body .site-header .nav-wrap > .nav-actions{
+    grid-column:3!important;
+    grid-row:1!important;
+    justify-self:end!important;
+    align-self:center!important;
+    position:relative!important;
+    inset:auto!important;
+    transform:none!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    width:auto!important;
+    margin:0!important;
+    padding:0!important;
+    z-index:5!important;
+  }
+  body .site-header .nav-wrap > .nav-actions select{
+    max-width:100%!important;
+    margin:0!important;
+  }
+  body .site-header .nav-wrap > .nav-actions .btn{
+    display:none!important;
+  }
+  /* Arabic menu: put a clear, consistent gap between each cyan bullet and its label. */
+  body[dir="rtl"] .site-header .main-nav a{
+    direction:rtl!important;
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    text-align:right!important;
+    column-gap:12px!important;
+  }
+  body[dir="rtl"] .site-header .main-nav a::before{
+    margin:0!important;
+    flex:0 0 6px!important;
+    order:0!important;
+  }
+}
+
+/* UPDATE 165 — Arabic mobile header: keep the same physical left/center/right positions.
+   RTL was reversing the grid columns, swapping the menu and language control. */
+@media screen and (max-width:720px){
+  body[dir="rtl"] .site-header .nav-wrap{
+    direction:ltr!important;
+    grid-template-columns:minmax(44px,1fr) auto minmax(70px,1fr)!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .menu-toggle{
+    grid-column:1!important;
+    justify-self:start!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .brand{
+    grid-column:2!important;
+    justify-self:center!important;
+    left:auto!important;
+    right:auto!important;
+    transform:none!important;
+    width:clamp(125px,34vw,180px)!important;
+    max-width:34vw!important;
+    overflow:visible!important;
+  }
+  body[dir="rtl"] .site-header .nav-wrap > .nav-actions{
+    grid-column:3!important;
+    justify-self:end!important;
+  }
+}
+
+/* UPDATE 166 — robust Arabic-only mobile header positioning using physical edges. */
+@media screen and (max-width:720px){
+  body[dir="rtl"] .site-header{
+    height:104px!important;
+    min-height:104px!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap{
+    display:block!important;
+    position:relative!important;
+    direction:ltr!important;
+    width:100%!important;
+    height:104px!important;
+    min-height:104px!important;
+    padding:0 14px!important;
+    margin:0 auto!important;
+    box-sizing:border-box!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .menu-toggle{
+    position:absolute!important;
+    left:14px!important;
+    right:auto!important;
+    top:50%!important;
+    bottom:auto!important;
+    transform:translateY(-50%)!important;
+    margin:0!important;
+    z-index:10!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .brand{
+    position:absolute!important;
+    left:50%!important;
+    right:auto!important;
+    top:50%!important;
+    bottom:auto!important;
+    transform:translate(-50%,-50%)!important;
+    display:block!important;
+    width:min(34vw,170px)!important;
+    max-width:170px!important;
+    min-width:120px!important;
+    height:auto!important;
+    margin:0!important;
+    padding:0!important;
+    z-index:8!important;
+    line-height:0!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .brand img{
+    display:block!important;
+    width:100%!important;
+    height:auto!important;
+    max-height:70px!important;
+    object-fit:contain!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .nav-actions{
+    position:absolute!important;
+    left:auto!important;
+    right:14px!important;
+    top:50%!important;
+    bottom:auto!important;
+    transform:translateY(-50%)!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    width:auto!important;
+    margin:0!important;
+    padding:0!important;
+    z-index:10!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .nav-actions .btn{
+    display:none!important;
+  }
+}
+
+
+/* UPDATE 171 — match Arabic mobile header height to other languages.
+   Arabic-only: reduce the 104px header introduced in Update 166 to the
+   same 82px height used by the shared mobile header. Keep control positions. */
+@media screen and (max-width:720px){
+  body[dir="rtl"] .site-header{
+    height:82px!important;
+    min-height:82px!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap{
+    height:82px!important;
+    min-height:82px!important;
+  }
+}
+
+
+/* UPDATE 172 — slightly enlarge the centered mobile header logo in all languages.
+   Keep the logo within the header and preserve menu/language control positions. */
+@media screen and (max-width:720px){
+  body .site-header .container.nav-wrap > .brand{
+    width:min(39vw,205px)!important;
+    max-width:39vw!important;
+  }
+  body .site-header .container.nav-wrap > .brand img{
+    max-height:68px!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .brand{
+    width:min(39vw,205px)!important;
+    max-width:39vw!important;
+  }
+  body[dir="rtl"] .site-header .container.nav-wrap > .brand img{
+    max-height:68px!important;
+  }
+}
+
+
+/* UPDATE 173 — move mobile header side controls slightly outward in French and English only.
+   Arabic positioning is intentionally untouched. Desktop layout is untouched. */
+@media screen and (max-width:720px){
+  body:not([dir="rtl"]) .site-header .container.nav-wrap > .menu-toggle{
+    margin-left:-10px!important;
+  }
+  body:not([dir="rtl"]) .site-header .container.nav-wrap > .nav-actions{
+    margin-right:-10px!important;
+  }
+}

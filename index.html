@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061326">
+  <script>
+    (function(){
+      if (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) {
+        try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e) {}
+        window.addEventListener('pageshow', function(){
+          window.scrollTo(0, 0);
+          requestAnimationFrame(function(){ window.scrollTo(0, 0); });
+        }, { once: true });
+      }
+    })();
+  </script>
+  <meta name="description" content="ORTTRACK — Solutions GPS, suivi de flotte, sécurité et installation partout au Maroc.">
+  <title>ORTTRACK — Tracking • Control • Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=171">
+  <link rel="preload" as="image" href="assets/orttrack-fleet-hero.webp" fetchpriority="high">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="#home" aria-label="ORTTRACK accueil"><img src="assets/orttrack-logo.webp" alt="ORTTRACK — Tracking Control Security" decoding="async" fetchpriority="high"></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#home" data-i18n="navHome">Accueil</a><a href="#solutions" data-i18n="navSolutions">Solutions</a><a href="#method" data-i18n="navMethod">Méthode</a><a href="#app" data-i18n="navApp">Application</a><a href="#pricing" data-i18n="navPricing">Tarifs</a><a href="#faq" data-i18n="navFaq">FAQ</a>
+    <a class="mobile-nav-contact contact-choice-trigger" href="#contact-options" data-i18n="navContact" aria-label="Contactez-nous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5.5 4v-4.7A2.5 2.5 0 0 1 4 13.5Z"></path><path d="M8 8h8M8 11.5h5"></path></svg><span>تواصل معنا</span></a>
+  </nav>
+  <div class="nav-actions"><select id="language" aria-label="Language"><option value="fr">FR</option><option value="en">EN</option><option value="ar">عربي</option></select><a class="btn btn-small" href="#quote" data-i18n="navQuote">Devis gratuit</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-bg"></div>
+  <div class="hero-map-signals" aria-hidden="true">
+    <span class="hero-map-signal" style="--x:35%;--y:15%;--delay:0s"></span>
+    <span class="hero-map-signal" style="--x:42%;--y:8%;--delay:.55s"></span>
+    <span class="hero-map-signal" style="--x:47%;--y:17%;--delay:1.1s"></span>
+    <span class="hero-map-signal" style="--x:66%;--y:8%;--delay:.3s"></span>
+    <span class="hero-map-signal" style="--x:74%;--y:13%;--delay:.85s"></span>
+    <span class="hero-map-signal" style="--x:85%;--y:7%;--delay:1.4s"></span>
+  </div>
+  <div class="container hero-content">
+  <div class="hero-copy"><p class="eyebrow" data-i18n="eyebrow">TRACKING • CONTROL • SECURITY</p><h1 data-i18n="heroTitle">Votre flotte,<br><em>maîtrisée.</em></h1><p class="hero-lead" data-i18n="heroText">ORTTRACK vous accompagne avec des traceurs GPS fiables et une plateforme claire pour suivre vos véhicules, sécuriser votre activité et mieux gérer votre flotte, partout au Maroc.</p>
+    <div class="hero-buttons"><a class="btn contact-choice-trigger" href="#contact-options" data-i18n="heroCta">Contactez-nous</a><a class="btn btn-outline" href="#app" data-i18n="heroSecond">Découvrir l'application</a></div>
+    <div class="hero-contact"><a href="tel:+212661477349">+212 661 477 349</a><span data-i18n="callUs">Appelez-nous</span><b>•</b><span data-i18n="morocco">Partout au Maroc</span></div>
+  </div>
+  <div class="hero-visual"><div class="visual-glow"></div></div>
+</div></section>
+<section class="trust-strip"><div class="container trust-inner"><span data-i18n="compatible">COMPATIBLE AVEC TOUTES LES MARQUES</span><div class="brands-marquee" aria-label="Vehicle brands"><div class="brands-track"><div class="brands"><span class="brand-item"><img src="assets/brands/volkswagen.webp" alt="" loading="lazy" decoding="async"><b>VOLKSWAGEN</b></span><span class="brand-item"><img src="assets/brands/bmw.webp" alt="" loading="lazy" decoding="async"><b>BMW</b></span><span class="brand-item"><img src="assets/brands/audi.webp" alt="" loading="lazy" decoding="async"><b>AUDI</b></span><span class="brand-item"><img src="assets/brands/mercedes-benz.webp" alt="" loading="lazy" decoding="async"><b>MERCEDES-BENZ</b></span><span class="brand-item"><img src="assets/brands/porsche.webp" alt="" loading="lazy" decoding="async"><b>PORSCHE</b></span><span class="brand-item"><img src="assets/brands/land-rover.webp" alt="" loading="lazy" decoding="async"><b>LAND ROVER</b></span><span class="brand-item"><img src="assets/brands/tesla.webp" alt="" loading="lazy" decoding="async"><b>TESLA</b></span><span class="brand-item"><img src="assets/brands/lexus.webp" alt="" loading="lazy" decoding="async"><b>LEXUS</b></span><span class="brand-item"><img src="assets/brands/skoda.webp" alt="" loading="lazy" decoding="async"><b>SKODA</b></span><span class="brand-item"><img src="assets/brands/seat.webp" alt="" loading="lazy" decoding="async"><b>SEAT</b></span><span class="brand-item"><img src="assets/brands/cupra.webp" alt="" loading="lazy" decoding="async"><b>CUPRA</b></span><span class="brand-item"><img src="assets/brands/hyundai.webp" alt="" loading="lazy" decoding="async"><b>HYUNDAI</b></span><span class="brand-item"><img src="assets/brands/nissan.webp" alt="" loading="lazy" decoding="async"><b>NISSAN</b></span><span class="brand-item"><img src="assets/brands/volvo.webp" alt="" loading="lazy" decoding="async"><b>VOLVO</b></span><span class="brand-item"><img src="assets/brands/jeep.webp" alt="" loading="lazy" decoding="async"><b>JEEP</b></span><span class="brand-item"><img src="assets/brands/mazda.webp" alt="" loading="lazy" decoding="async"><b>MAZDA</b></span><span class="brand-item"><img src="assets/brands/citroen.webp" alt="" loading="lazy" decoding="async"><b>CITROËN</b></span><span class="brand-item"><img src="assets/brands/dacia.webp" alt="Dacia" loading="lazy" decoding="async"><b>DACIA</b></span><span class="brand-item"><img src="assets/brands/peugeot.webp" alt="" loading="lazy" decoding="async"><b>PEUGEOT</b></span><span class="brand-item"><img src="assets/brands/renault.webp" alt="" loading="lazy" decoding="async"><b>RENAULT</b></span><span class="brand-item"><img src="assets/brands/fiat.webp" alt="FIAT" loading="lazy" decoding="async"><b>FIAT</b></span><span class="brand-item"><img src="assets/brands/toyota.webp" alt="" loading="lazy" decoding="async"><b>TOYOTA</b></span><span class="brand-item"><img src="assets/brands/ford.webp" alt="" loading="lazy" decoding="async"><b>FORD</b></span><span class="brand-item"><img src="assets/brands/honda.webp" alt="" loading="lazy" decoding="async"><b>HONDA</b></span><span class="brand-item"><img src="assets/brands/opel.webp" alt="" loading="lazy" decoding="async"><b>OPEL</b></span><span class="brand-item"><img src="assets/brands/kia.webp" alt="" loading="lazy" decoding="async"><b>KIA</b></span><span class="brand-item"><img src="assets/brands/byd.webp" alt="" loading="lazy" decoding="async"><b>BYD</b></span><span class="brand-item"><img src="assets/brands/haval.webp" alt="" loading="lazy" decoding="async"><b>HAVAL</b></span><span class="brand-item"><img src="assets/brands/mg.webp" alt="" loading="lazy" decoding="async"><b>MG</b></span><span class="brand-item"><img src="assets/brands/chery.webp" alt="" loading="lazy" decoding="async"><b>CHERY</b></span><span class="brand-item"><img src="assets/brands/geely.webp" alt="" loading="lazy" decoding="async"><b>GEELY</b></span><span class="brand-item"><img src="assets/brands/suzuki.webp" alt="" loading="lazy" decoding="async"><b>SUZUKI</b></span><span class="brand-item brand-featured-logo"><img src="assets/brands/dfsk.webp" alt="DFSK" loading="lazy" decoding="async"><b>DFSK</b></span><span class="brand-item"><img src="assets/brands/iveco.webp" alt="" loading="lazy" decoding="async"><b>IVECO</b></span><span class="brand-item"><img src="assets/brands/scania.webp" alt="" loading="lazy" decoding="async"><b>SCANIA</b></span><span class="brand-item"><img src="assets/brands/man.webp" alt="" loading="lazy" decoding="async"><b>MAN</b></span><span class="brand-item"><img src="assets/brands/shacman.webp" alt="" loading="lazy" decoding="async"><b>SHACMAN</b></span><span class="brand-item"><img src="assets/brands/tata.webp" alt="" loading="lazy" decoding="async"><b>TATA</b></span><span class="brand-item"><img src="assets/brands/foton.webp" alt="" loading="lazy" decoding="async"><b>FOTON</b></span><span class="brand-item"><img src="assets/brands/faw.webp" alt="" loading="lazy" decoding="async"><b>FAW</b></span><span class="brand-item"><img src="assets/brands/howo.webp" alt="" loading="lazy" decoding="async"><b>HOWO</b></span><span class="brand-item"><img src="assets/brands/mitsubishi.webp" alt="" loading="lazy" decoding="async"><b>MITSUBISHI</b></span><span class="brand-item brand-featured-logo"><img src="assets/brands/dongfeng.webp" alt="" loading="lazy" decoding="async"><b>DONGFENG</b></span><span class="brand-item"><img src="assets/brands/volkswagen.webp" alt="" loading="lazy" decoding="async"><b>VOLKSWAGEN</b></span><span class="brand-item"><img src="assets/brands/bmw.webp" alt="" loading="lazy" decoding="async"><b>BMW</b></span><span class="brand-item"><img src="assets/brands/audi.webp" alt="" loading="lazy" decoding="async"><b>AUDI</b></span><span class="brand-item"><img src="assets/brands/mercedes-benz.webp" alt="" loading="lazy" decoding="async"><b>MERCEDES-BENZ</b></span><span class="brand-item"><img src="assets/brands/porsche.webp" alt="" loading="lazy" decoding="async"><b>PORSCHE</b></span><span class="brand-item"><img src="assets/brands/land-rover.webp" alt="" loading="lazy" decoding="async"><b>LAND ROVER</b></span><span class="brand-item"><img src="assets/brands/tesla.webp" alt="" loading="lazy" decoding="async"><b>TESLA</b></span><span class="brand-item"><img src="assets/brands/lexus.webp" alt="" loading="lazy" decoding="async"><b>LEXUS</b></span><span class="brand-item"><img src="assets/brands/skoda.webp" alt="" loading="lazy" decoding="async"><b>SKODA</b></span><span class="brand-item"><img src="assets/brands/seat.webp" alt="" loading="lazy" decoding="async"><b>SEAT</b></span><span class="brand-item"><img src="assets/brands/cupra.webp" alt="" loading="lazy" decoding="async"><b>CUPRA</b></span><span class="brand-item"><img src="assets/brands/hyundai.webp" alt="" loading="lazy" decoding="async"><b>HYUNDAI</b></span><span class="brand-item"><img src="assets/brands/nissan.webp" alt="" loading="lazy" decoding="async"><b>NISSAN</b></span><span class="brand-item"><img src="assets/brands/volvo.webp" alt="" loading="lazy" decoding="async"><b>VOLVO</b></span><span class="brand-item"><img src="assets/brands/jeep.webp" alt="" loading="lazy" decoding="async"><b>JEEP</b></span><span class="brand-item"><img src="assets/brands/mazda.webp" alt="" loading="lazy" decoding="async"><b>MAZDA</b></span><span class="brand-item"><img src="assets/brands/citroen.webp" alt="" loading="lazy" decoding="async"><b>CITROËN</b></span><span class="brand-item"><img src="assets/brands/dacia.webp" alt="Dacia" loading="lazy" decoding="async"><b>DACIA</b></span><span class="brand-item"><img src="assets/brands/peugeot.webp" alt="" loading="lazy" decoding="async"><b>PEUGEOT</b></span><span class="brand-item"><img src="assets/brands/renault.webp" alt="" loading="lazy" decoding="async"><b>RENAULT</b></span><span class="brand-item"><img src="assets/brands/fiat.webp" alt="FIAT" loading="lazy" decoding="async"><b>FIAT</b></span><span class="brand-item"><img src="assets/brands/toyota.webp" alt="" loading="lazy" decoding="async"><b>TOYOTA</b></span><span class="brand-item"><img src="assets/brands/ford.webp" alt="" loading="lazy" decoding="async"><b>FORD</b></span><span class="brand-item"><img src="assets/brands/honda.webp" alt="" loading="lazy" decoding="async"><b>HONDA</b></span><span class="brand-item"><img src="assets/brands/opel.webp" alt="" loading="lazy" decoding="async"><b>OPEL</b></span><span class="brand-item"><img src="assets/brands/kia.webp" alt="" loading="lazy" decoding="async"><b>KIA</b></span><span class="brand-item"><img src="assets/brands/byd.webp" alt="" loading="lazy" decoding="async"><b>BYD</b></span><span class="brand-item"><img src="assets/brands/haval.webp" alt="" loading="lazy" decoding="async"><b>HAVAL</b></span><span class="brand-item"><img src="assets/brands/mg.webp" alt="" loading="lazy" decoding="async"><b>MG</b></span><span class="brand-item"><img src="assets/brands/chery.webp" alt="" loading="lazy" decoding="async"><b>CHERY</b></span><span class="brand-item"><img src="assets/brands/geely.webp" alt="" loading="lazy" decoding="async"><b>GEELY</b></span><span class="brand-item"><img src="assets/brands/suzuki.webp" alt="" loading="lazy" decoding="async"><b>SUZUKI</b></span><span class="brand-item brand-featured-logo"><img src="assets/brands/dfsk.webp" alt="DFSK" loading="lazy" decoding="async"><b>DFSK</b></span><span class="brand-item"><img src="assets/brands/iveco.webp" alt="" loading="lazy" decoding="async"><b>IVECO</b></span><span class="brand-item"><img src="assets/brands/scania.webp" alt="" loading="lazy" decoding="async"><b>SCANIA</b></span><span class="brand-item"><img src="assets/brands/man.webp" alt="" loading="lazy" decoding="async"><b>MAN</b></span><span class="brand-item"><img src="assets/brands/shacman.webp" alt="" loading="lazy" decoding="async"><b>SHACMAN</b></span><span class="brand-item"><img src="assets/brands/tata.webp" alt="" loading="lazy" decoding="async"><b>TATA</b></span><span class="brand-item"><img src="assets/brands/foton.webp" alt="" loading="lazy" decoding="async"><b>FOTON</b></span><span class="brand-item"><img src="assets/brands/faw.webp" alt="" loading="lazy" decoding="async"><b>FAW</b></span><span class="brand-item"><img src="assets/brands/howo.webp" alt="" loading="lazy" decoding="async"><b>HOWO</b></span><span class="brand-item"><img src="assets/brands/mitsubishi.webp" alt="" loading="lazy" decoding="async"><b>MITSUBISHI</b></span><span class="brand-item brand-featured-logo"><img src="assets/brands/dongfeng.webp" alt="" loading="lazy" decoding="async"><b>DONGFENG</b></span></div></div></section>
+<section class="app-section" id="app"><div class="container app-grid"><div class="app-copy"><p class="eyebrow" data-i18n="appEyebrow">L'APPLICATION ORTTRACK</p><h2 data-i18n="appTitle">Toute votre flotte sur un seul écran.</h2><p data-i18n="appText">Visualisez vos véhicules sur la carte, consultez leur statut et retrouvez les informations essentielles depuis votre ordinateur ou votre smartphone.</p><ul class="check-list"><li data-i18n="app1">Vue d'ensemble de la flotte</li><li data-i18n="app2">Localisation et historique</li><li data-i18n="app3">Alertes et informations du véhicule</li></ul><a class="btn" href="#fleet-showcase" data-i18n="appCta">Images de l’application</a></div>
+<div class="app-dashboard-image">
+  <img src="assets/orttrack-app-dashboard-transparent.webp?v=20261221a" alt="Tableau de bord ORTTRACK sur ordinateur et smartphone avec carte GPS de Rabat, Salé et Témara" loading="lazy" decoding="async">
+  <div class="app-dashboard-light-layer" aria-hidden="true">
+    <!-- Laptop map: colored beacons match each vehicle marker -->
+    <span class="map-beacon" style="--x:51.5%;--y:31.8%;--delay:0s;--beacon-rgb:0,255,105"></span>
+    <span class="map-beacon" style="--x:64.8%;--y:35.6%;--delay:.3s;--beacon-rgb:255,45,65"></span>
+    <span class="map-beacon" style="--x:55.7%;--y:47.5%;--delay:.6s;--beacon-rgb:35,145,255"></span>
+    <span class="map-beacon" style="--x:44.5%;--y:50.8%;--delay:.9s;--beacon-rgb:0,255,105"></span>
+    <span class="map-beacon" style="--x:51.1%;--y:58.8%;--delay:1.2s;--beacon-rgb:255,145,25"></span>
+    <span class="map-beacon" style="--x:62.2%;--y:64.2%;--delay:1.5s;--beacon-rgb:0,255,105"></span>
+    <span class="map-beacon" style="--x:54.1%;--y:73.5%;--delay:1.8s;--beacon-rgb:255,45,65"></span>
+    <span class="map-beacon" style="--x:41.2%;--y:79.5%;--delay:2.1s;--beacon-rgb:35,145,255"></span>
+    <span class="map-beacon" style="--x:69.4%;--y:58.5%;--delay:2.4s;--beacon-rgb:35,145,255"></span>
+    <!-- Phone map -->
+    <span class="map-beacon" style="--x:83.8%;--y:29.8%;--delay:.2s;--beacon-rgb:0,255,105"></span>
+    <span class="map-beacon" style="--x:92.8%;--y:32.5%;--delay:.5s;--beacon-rgb:255,45,65"></span>
+    <span class="map-beacon" style="--x:86.8%;--y:36.9%;--delay:.8s;--beacon-rgb:35,145,255"></span>
+    <span class="map-beacon" style="--x:80.5%;--y:42.4%;--delay:1.1s;--beacon-rgb:0,255,105"></span>
+    <span class="map-beacon" style="--x:85.0%;--y:45.1%;--delay:1.4s;--beacon-rgb:255,145,25"></span>
+    <span class="map-beacon" style="--x:90.8%;--y:46.3%;--delay:1.7s;--beacon-rgb:0,255,105"></span>
+  </div>
+</div>
+</div></section>
+<section class="section" id="solutions"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="solutionsEyebrow">NOS SOLUTIONS</p><h2 data-i18n="solutionsTitle">La maîtrise de vos véhicules, en toute simplicité.</h2><p data-i18n="solutionsIntro">Des outils professionnels pour protéger vos véhicules et garder le contrôle de votre activité.</p></div>
+<div class="solution-grid">
+ <article class="solution-card"><div class="solution-visual"><img src="assets/solution-gps-installation.webp" alt="ORTTRACK GPS tracker with cars, truck and motorcycle" loading="lazy" decoding="async"></div><h3 data-i18n="sol1Title">Traceurs GPS & installation</h3><p data-i18n="sol1Text">Des boîtiers GPS adaptés aux voitures, utilitaires, camions et engins, installés proprement par des techniciens.</p></article>
+ <article class="solution-card"><div class="solution-visual"><img src="assets/solution-tracking-platform.webp" alt="ORTTRACK tracking platform on laptop and smartphone" loading="lazy" decoding="async"></div><h3 data-i18n="sol2Title">Plateforme de suivi</h3><p data-i18n="sol2Text">Une interface web et mobile pour consulter la position, l'historique des trajets et l'activité de votre flotte.</p></article>
+ <article class="solution-card"><div class="solution-visual"><img src="assets/solution-security-alerts.webp" alt="ORTTRACK vehicle security and alerts" loading="lazy" decoding="async"></div><h3 data-i18n="sol3Title">Sécurité & alertes</h3><p data-i18n="sol3Text">Recevez des alertes utiles selon les fonctions de votre appareil : mouvement, vitesse, zone ou débranchement.</p></article>
+</div></div></section>
+<section class="feature-section"><div class="container feature-grid"><div class="feature-copy"><p class="eyebrow" data-i18n="fuelEyebrow">VISIBILITÉ & CONTRÔLE</p><h2 data-i18n="fuelTitle">Gardez un œil sur l'activité de vos véhicules.</h2><p data-i18n="fuelText">Consultez les déplacements, les arrêts et les alertes depuis une interface centralisée. Selon le modèle de traceur et les accessoires installés, certaines fonctions avancées peuvent être disponibles.</p><ul class="check-list feature-list"><li data-i18n="fuel1">Position et historique des trajets</li><li data-i18n="fuel4">Surveillance de la consommation de carburant</li><li data-i18n="fuel2">Alertes configurables</li><li data-i18n="fuel5">Contrôle complet des véhicules</li><li data-i18n="fuel3">Rapports et suivi de l'activité</li><li data-i18n="fuel6">De nombreuses fonctions activables</li></ul><a class="text-link dashboard-feature-link" href="#quote" data-i18n="askSolution">Demander une solution adaptée →</a></div><div class="feature-image dashboard-feature-image"><img src="assets/orttrack-fleet-dashboard-transparent.webp" alt="Tableau de bord de gestion de flotte GPS sur ordinateur et smartphone" loading="lazy" decoding="async"></div></div></section>
+<section class="section method-section" id="method"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="methodEyebrow">NOTRE MÉTHODE</p><h2 data-i18n="methodTitle">Un accompagnement simple, de l'installation au suivi.</h2></div><div class="steps">
+ <article><img class="step-image" src="assets/step-01-consultation.webp" alt="Conseil et diagnostic ORTTRACK" loading="eager" decoding="async"><h3 data-i18n="step1Title">Échange & diagnostic</h3><p data-i18n="step1Text">Nous identifions vos véhicules, vos besoins et les fonctions recherchées.</p></article>
+ <article><img class="step-image" src="assets/step-02-installation.webp" alt="Installation d'un traceur GPS ORTTRACK" loading="eager" decoding="async"><h3 data-i18n="step2Title">Installation</h3><p data-i18n="step2Text">Le traceur est installé et testé selon le véhicule et le matériel choisi.</p></article>
+ <article><img class="step-image" src="assets/orttrack-configuration-photo.webp?v=20261222a" alt="Configuration de la plateforme ORTTRACK" loading="eager" decoding="async"><h3 data-i18n="step3Title">Configuration</h3><p data-i18n="step3Text">Nous vous accompagnons dans la prise en main de la plateforme et des alertes.</p></article>
+ <article><img class="step-image" src="assets/step-04-support.webp" alt="Assistance client ORTTRACK" loading="eager" decoding="async"><h3 data-i18n="step4Title">Assistance</h3><p data-i18n="step4Text">Notre équipe reste disponible pour vous aider après l'installation.</p></article>
+</div></div></section>
+
+
+<section class="section vehicle-section"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="vehicleEyebrow">UNE SOLUTION POUR VOTRE ACTIVITÉ</p><h2 data-i18n="vehicleTitle">Pour tous les types de véhicules.</h2><p data-i18n="vehicleText">Voitures, transport, deux-roues et matériel professionnel.</p></div><div class="vehicle-grid">
+<div><img src="assets/vehicles/car.webp" alt="Voiture" loading="eager" decoding="async"><b data-i18n="cars">Voitures</b></div>
+<div><img src="assets/vehicles/truck.webp" alt="Camion" loading="eager" decoding="async"><b data-i18n="trucks">Camions</b></div>
+<div><img src="assets/vehicles/bus.webp" alt="Autobus" loading="eager" decoding="async"><b data-i18n="buses">Autobus</b></div>
+<div><img src="assets/vehicles/motorcycle.webp" alt="Moto" loading="eager" decoding="async"><b data-i18n="motos">Motos</b></div>
+<div><img src="assets/vehicles/quad.webp" alt="Quad" loading="eager" decoding="async"><b data-i18n="quad">Quad</b></div>
+<div><img src="assets/vehicles/jetski.webp" alt="Jetski" loading="eager" decoding="async"><b>Jetski</b></div>
+<div><img src="assets/vehicles/tractor.webp" alt="Tracteur" loading="eager" decoding="async"><b data-i18n="tractors">Tracteurs</b></div>
+<div><img src="assets/vehicles/excavator.webp" alt="Engin de chantier" loading="eager" decoding="async"><b data-i18n="machines">Engins</b></div>
+</div></div></section>
+<section class="fleet-showcase-section" id="fleet-showcase">
+  <div class="container">
+    <div class="fleet-section-heading"><p class="eyebrow" data-i18n="fleetShowcaseEyebrow">APP FEATURES</p></div>
+  </div>
+  <div class="container fleet-showcase-grid">
+    <div class="fleet-slider fleet-reveal-item" aria-label="ORTTRACK application screenshots">
+      <div class="fleet-slides">
+        <img class="fleet-slide is-active" src="assets/orttrack-app-map-mobile-transparent.webp" alt="ORTTRACK mobile fleet map and live vehicle locations" loading="lazy" fetchpriority="high" decoding="async">
+        <div class="map-light-layer" aria-hidden="true">
+          <span class="map-beacon" style="--x:23.3%;--y:27.9%;--delay:0s;--beacon-rgb:0,255,105"></span>
+          <span class="map-beacon" style="--x:49.5%;--y:27.9%;--delay:.35s;--beacon-rgb:255,45,65"></span>
+          <span class="map-beacon" style="--x:69.2%;--y:29.2%;--delay:.7s;--beacon-rgb:255,145,25"></span>
+          <span class="map-beacon" style="--x:83.7%;--y:36.6%;--delay:1.05s;--beacon-rgb:35,145,255"></span>
+          <span class="map-beacon" style="--x:19.5%;--y:38.5%;--delay:1.4s;--beacon-rgb:0,255,105"></span>
+          <span class="map-beacon" style="--x:67.8%;--y:42.5%;--delay:1.75s;--beacon-rgb:0,255,105"></span>
+          <span class="map-beacon" style="--x:46.8%;--y:46.5%;--delay:2.1s;--beacon-rgb:35,145,255"></span>
+          <span class="map-beacon" style="--x:32.9%;--y:51.3%;--delay:2.45s;--beacon-rgb:255,45,65"></span>
+          <span class="map-beacon" style="--x:59.9%;--y:51.3%;--delay:2.8s;--beacon-rgb:255,145,25"></span>
+        </div>
+        <img class="fleet-slide" src="assets/orttrack-app-vehicles-list.webp" alt="ORTTRACK vehicle list with status, fuel, battery and GPS signal" loading="lazy" decoding="async">
+      </div>
+      <button class="fleet-arrow fleet-prev" type="button" aria-label="Previous application image">‹</button>
+      <button class="fleet-arrow fleet-next" type="button" aria-label="Next application image">›</button>
+      <div class="fleet-slider-footer">
+        <div class="fleet-dots" aria-label="Choose application image">
+          <button class="fleet-dot is-active" type="button" aria-label="Show image 1" aria-current="true"></button>
+          <button class="fleet-dot" type="button" aria-label="Show image 2" aria-current="false"></button>
+        </div>
+        <span class="fleet-slide-count"><b id="fleetSlideCurrent">1</b> / 2</span>
+      </div>
+    </div>
+    <div class="fleet-showcase-copy">
+      <h2 class="fleet-reveal-item" data-i18n="fleetShowcaseTitle">Toute votre flotte sur une seule carte.</h2>
+      <p class="fleet-reveal-item" data-i18n="fleetShowcaseText">Chaque véhicule, sa position et sa direction en temps réel pendant ses déplacements, avec un contrôle complet de votre flotte.</p>
+      <ul class="check-list fleet-reveal-item">
+        <li data-i18n="fleetShowcase1">Position de chaque véhicule en temps réel</li>
+        <li data-i18n="fleetShowcase2">Direction et état de déplacement</li>
+        <li data-i18n="fleetShowcase3">Gestion et contrôle centralisés</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fuel-monitor-section" id="fuel-monitoring">
+  <div class="container fuel-monitor-grid">
+    <div class="fuel-monitor-copy">
+      <p class="eyebrow" data-i18n="fuelMonitorEyebrow">FUEL MONITORING</p>
+      <h2 data-i18n="fuelMonitorTitle">Your fuel, under control.</h2>
+      <p data-i18n="fuelMonitorText">Connected sensors measure tank level in litres in real time, detect suspicious refuelling or draining and excessive idling, and report events in the app. The platform can also record the refuelling location, the fuel level before and after, the added litres and cost, and consumption per kilometre and per trip, alongside other useful features.</p>
+      <ul class="check-list">
+        <li data-i18n="fuelMonitor1">Live fuel level in litres</li>
+        <li data-i18n="fuelMonitor2">Refuelling location, quantity and cost</li>
+        <li data-i18n="fuelMonitor3">Consumption per kilometre and per trip</li>
+        <li data-i18n="fuelMonitor4">Alerts for suspicious fuel activity and idling waste</li>
+      </ul>
+    </div>
+    <div class="fuel-monitor-slider" aria-label="ORTTRACK fuel monitoring screenshots">
+      <div class="fuel-monitor-slides">
+        <img class="fuel-monitor-slide is-active" src="assets/orttrack-fuel-history.webp" alt="ORTTRACK fuel report and refuelling history" loading="lazy" decoding="async">
+        <img class="fuel-monitor-slide" src="assets/orttrack-fuel-report.webp" alt="ORTTRACK fuel consumption report and vehicle fuel analytics" loading="lazy" decoding="async">
+      </div>
+      <button class="fuel-monitor-arrow fuel-monitor-prev" type="button" aria-label="Previous fuel report">‹</button>
+      <button class="fuel-monitor-arrow fuel-monitor-next" type="button" aria-label="Next fuel report">›</button>
+      <div class="fuel-monitor-footer">
+        <div class="fuel-monitor-dots" aria-label="Choose fuel report image">
+          <button class="fuel-monitor-dot is-active" type="button" aria-label="Show fuel image 1" aria-current="true"></button>
+          <button class="fuel-monitor-dot" type="button" aria-label="Show fuel image 2" aria-current="false"></button>
+        </div>
+        <span class="fuel-monitor-count"><b id="fuelMonitorCurrent">1</b> / 2</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="immobilizer-section" id="immobilizer-control">
+  <div class="container immobilizer-grid">
+    <div class="immobilizer-slider" aria-label="ORTTRACK remote immobilizer screenshots">
+      <div class="immobilizer-slides">
+        <img class="immobilizer-slide is-active" src="assets/orttrack-remote-engine-ad.webp" alt="ORTTRACK remote engine shutdown promotional visual with vehicle and mobile app" loading="lazy" decoding="async">
+        <img class="immobilizer-slide" src="assets/orttrack-immobilizer-confirm.webp" alt="ORTTRACK vehicle confirmation before a remote immobilizer command" loading="lazy" decoding="async">
+        <img class="immobilizer-slide" src="assets/orttrack-immobilizer-commands.webp" alt="ORTTRACK remote engine cutoff and restore controls" loading="lazy" decoding="async">
+      </div>
+      <button class="immobilizer-arrow immobilizer-prev" type="button" aria-label="Previous immobilizer image">‹</button>
+      <button class="immobilizer-arrow immobilizer-next" type="button" aria-label="Next immobilizer image">›</button>
+      <div class="immobilizer-footer">
+        <div class="immobilizer-dots" aria-label="Choose immobilizer image">
+          <button class="immobilizer-dot is-active" type="button" aria-label="Show immobilizer image 1" aria-current="true"></button>
+          <button class="immobilizer-dot" type="button" aria-label="Show immobilizer image 2" aria-current="false"></button>
+          <button class="immobilizer-dot" type="button" aria-label="Show immobilizer image 3" aria-current="false"></button>
+        </div>
+        <span class="immobilizer-count"><b id="immobilizerCurrent">1</b> / 3</span>
+      </div>
+    </div>
+    <div class="immobilizer-copy">
+      <p class="eyebrow" data-i18n="immobilizerEyebrow">REMOTE IMMOBILIZER</p>
+      <h2 data-i18n="immobilizerTitle">أوقفوا المحرك عن بعد.</h2>
+      <p data-i18n="immobilizerText">مركبة مسروقة أو مستعملة خارج أوقات العمل؟ بنقرة واحدة من التطبيق، يمكنكم إرسال أمر إيقاف محرك المركبة، ثم استعادة تشغيله عند الحاجة.</p>
+      <ul class="check-list">
+        <li data-i18n="immobilizer1">إرسال أمر إيقاف المحرك عن بُعد</li>
+        <li data-i18n="immobilizer2">التحكم من خلال التطبيق</li>
+        <li data-i18n="immobilizer3">استعادة تشغيل المحرك عند الحاجة</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="trip-activity-section" id="trip-activity">
+  <div class="container trip-activity-grid">
+    <div class="trip-activity-copy">
+      <p class="eyebrow" data-i18n="tripActivityEyebrow">HISTORIQUE DES TRAJETS</p>
+      <h2 data-i18n="tripActivityTitle">Enregistrez chaque trajet et chaque déplacement.</h2>
+      <p data-i18n="tripActivityText">Consultez tous les déplacements de votre véhicule, sa vitesse, les lieux d’arrêt et la durée de chaque arrêt. Retrouvez à tout moment l’historique détaillé et les informations liées à votre véhicule.</p>
+      <ul class="check-list">
+        <li data-i18n="tripActivity1">Historique détaillé de chaque trajet</li>
+        <li data-i18n="tripActivity2">Vitesse, lieux et durée des arrêts</li>
+        <li data-i18n="tripActivity3">Informations du véhicule enregistrées à chaque instant</li>
+      </ul>
+    </div>
+    <div class="trip-activity-slider" aria-label="ORTTRACK trip history and activity screenshots">
+      <div class="trip-activity-slides">
+        <img class="trip-activity-slide is-active" src="assets/orttrack-trip-activity-map.webp" alt="ORTTRACK live trip replay map and vehicle activity timeline" loading="lazy" decoding="async">
+        <img class="trip-activity-slide" src="assets/orttrack-trip-activity-summary.webp" alt="ORTTRACK activity summary with trip history and driving statistics" loading="lazy" decoding="async">
+      </div>
+      <button class="trip-activity-arrow trip-activity-prev" type="button" aria-label="Previous trip activity image">‹</button>
+      <button class="trip-activity-arrow trip-activity-next" type="button" aria-label="Next trip activity image">›</button>
+      <div class="trip-activity-footer">
+        <div class="trip-activity-dots" aria-label="Choose trip activity image">
+          <button class="trip-activity-dot is-active" type="button" aria-label="Show trip activity image 1" aria-current="true"></button>
+          <button class="trip-activity-dot" type="button" aria-label="Show trip activity image 2" aria-current="false"></button>
+        </div>
+        <span class="trip-activity-count"><b id="tripActivityCurrent">1</b> / 2</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="maintenance-section" id="vehicle-maintenance">
+  <div class="container maintenance-grid">
+    <div class="maintenance-slider" aria-label="ORTTRACK vehicle maintenance screenshots">
+      <div class="maintenance-slides">
+        <img class="maintenance-slide is-active" src="assets/orttrack-maintenance-overview.webp" alt="ORTTRACK vehicle health, maintenance reminders and upcoming service overview" loading="lazy" decoding="async">
+        <img class="maintenance-slide" src="assets/orttrack-maintenance-inspection.webp" alt="ORTTRACK tyre pressure, fluid levels and upcoming maintenance services" loading="lazy" decoding="async">
+        <img class="maintenance-slide" src="assets/orttrack-maintenance-costs-history.webp" alt="ORTTRACK maintenance costs, monthly trends and service history" loading="lazy" decoding="async">
+      </div>
+      <button class="maintenance-arrow maintenance-prev" type="button" aria-label="Previous maintenance image">‹</button>
+      <button class="maintenance-arrow maintenance-next" type="button" aria-label="Next maintenance image">›</button>
+      <div class="maintenance-footer">
+        <div class="maintenance-dots" aria-label="Choose maintenance image">
+          <button class="maintenance-dot is-active" type="button" aria-label="Show maintenance image 1" aria-current="true"></button>
+          <button class="maintenance-dot" type="button" aria-label="Show maintenance image 2" aria-current="false"></button>
+          <button class="maintenance-dot" type="button" aria-label="Show maintenance image 3" aria-current="false"></button>
+        </div>
+        <span class="maintenance-count"><b id="maintenanceCurrent">1</b> / 3</span>
+      </div>
+    </div>
+    <div class="maintenance-copy">
+      <p class="eyebrow" data-i18n="maintenanceEyebrow">VEHICLE MAINTENANCE</p>
+      <h2 data-i18n="maintenanceTitle">تذكير وتسجيل جميع أعمال صيانة مركبتك.</h2>
+      <p data-i18n="maintenanceText">سجّل وتابع مواعيد تغيير الزيت والفلاتر وجميع قطع غيار المركبة، مع إشعارات تذكيرية بمواعيد الصيانة. احتفظ بسجل القطع المستبدلة وتاريخ تغييرها وثمنها وعدّاد الكيلومترات عند التغيير، إلى جانب جميع معلومات الصيانة والإصلاح.</p>
+      <ul class="check-list">
+        <li data-i18n="maintenance1">تذكيرات بمواعيد الصيانة وتغيير الزيت والفلاتر</li>
+        <li data-i18n="maintenance2">تسجيل القطع المستبدلة وتاريخها وثمنها</li>
+        <li data-i18n="maintenance3">متابعة الكيلومترات وسجل الإصلاحات</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="full-control-section" id="full-vehicle-control">
+  <div class="container full-control-grid">
+    <div class="full-control-copy">
+      <p class="eyebrow" data-i18n="fullControlEyebrow">FULL VEHICLE CONTROL</p>
+      <h2 data-i18n="fullControlTitle">تحكم وراقب كل ما يتعلق بمركبتك.</h2>
+      <p data-i18n="fullControlText">يتوفر التطبيق على عدة خصائص تتيح لك مراقبة شاملة وتحكماً كاملاً في مركبتك، في أي وقت ومن أي مكان، مع إمكانية الاطلاع على التفاصيل التي تحتاج إليها.</p>
+      <ul class="check-list">
+        <li data-i18n="fullControl1">تقارير مفصلة حول الرحلات والمسافات والاستهلاك</li>
+        <li data-i18n="fullControl2">متابعة النشاط اليومي وسرعة المركبة وأوقات التوقف</li>
+        <li data-i18n="fullControl3">مراقبة شاملة وتحكم في مركبتك في كل لحظة</li>
+      </ul>
+    </div>
+    <div class="full-control-slider" aria-label="ORTTRACK full vehicle control screenshots">
+      <div class="full-control-slides">
+        <img class="full-control-slide is-active" src="assets/orttrack-full-control-reports.webp" alt="ORTTRACK fleet analytics reports with trips, mileage, fuel, utilisation and costs" loading="lazy" decoding="async">
+        <img class="full-control-slide" src="assets/orttrack-full-control-daily-activity.webp" alt="ORTTRACK daily vehicle activity, fuel level, consumption and trip details" loading="lazy" decoding="async">
+      </div>
+      <button class="full-control-arrow full-control-prev" type="button" aria-label="Previous control image">‹</button>
+      <button class="full-control-arrow full-control-next" type="button" aria-label="Next control image">›</button>
+      <div class="full-control-footer">
+        <div class="full-control-dots" aria-label="Choose full control image">
+          <button class="full-control-dot is-active" type="button" aria-label="Show control image 1" aria-current="true"></button>
+          <button class="full-control-dot" type="button" aria-label="Show control image 2" aria-current="false"></button>
+        </div>
+        <span class="full-control-count"><b id="fullControlCurrent">1</b> / 2</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="security-message-section" id="security-message" aria-labelledby="securityMessageTitle">
+  <div class="container security-message-container">
+    <div class="security-message-card">
+      <div class="security-message-icon" aria-hidden="true"><img src="assets/orttrack-safety-car-icon.webp" alt="" loading="lazy" decoding="async"></div>
+      <p class="eyebrow security-reveal-item" data-i18n="securityEyebrow">UN CONSEIL POUR VOTRE SÉCURITÉ</p>
+      <h2 id="securityMessageTitle" class="security-reveal-item" data-i18n="securityTitle">Votre véhicule est-il vraiment en sécurité lorsque vous êtes loin de lui ?</h2>
+      <div class="security-message-copy">
+        <p class="security-reveal-item" data-i18n="securityText1">Chaque jour, des véhicules sont victimes de vol. Votre voiture n’est pas simplement un moyen de transport : c’est un investissement, des efforts et du temps. Pourquoi la laisser sans surveillance ?</p>
+        <p class="security-reveal-item" data-i18n="securityText2">Le vol peut survenir à tout moment. Mais la prévention et une protection intelligente peuvent faire toute la différence.</p>
+        <p class="security-reveal-item" data-i18n="securityText3">Avec ORTTRACK, gardez votre véhicule sous surveillance, suivez sa position en temps réel et restez serein où que vous soyez.</p>
+      </div>
+      <p class="security-message-action security-reveal-item" data-i18n="securityText4">N’attendez pas qu’un problème survienne pour agir. Protégez votre véhicule dès aujourd’hui et gardez le contrôle depuis votre téléphone.</p>
+      <a class="btn security-message-cta security-reveal-item" href="#pricing" data-i18n="securityCta">Protégez votre véhicule aujourd’hui</a>
+      <div class="security-message-signature security-reveal-item"><strong>ORTTRACK</strong><span>TRACKING • CONTROL • SECURITY</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="warranty-section"><div class="container warranty-inner"><div class="warranty-icon">∞</div><div><p class="eyebrow" data-i18n="warrantyEyebrow">ENGAGEMENT ORTTRACK</p><h2 data-i18n="warrantyTitle">Un accompagnement qui continue après l'achat.</h2><p data-i18n="warrantyText">Assistance après-vente et prise en charge des appareils selon les conditions de garantie ORTTRACK. Les modalités de remplacement sont précisées lors de votre devis.</p></div><a class="btn btn-outline contact-choice-trigger" href="#contact-options" data-i18n="warrantyCta">Contactez-nous</a></div></section>
+<section class="pricing-section" id="pricing"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="pricingEyebrow">TARIFS</p><h2 data-i18n="pricingTitle">Choisissez la solution adaptée à vos besoins.</h2><p data-i18n="pricingText">Des offres claires selon vos besoins.</p></div><div class="price-grid">
+<article class="price-card">
+  <span class="popular" data-i18n="price1Badge">اشتراك سنوي</span>
+  <div class="price-card-heading"><img class="price-icon-image" src="assets/price-gps-basic.webp" alt="GPS أساسي" loading="lazy" decoding="async"><h3 data-i18n="price1Title">GPS أساسي</h3></div>
+  <p data-i18n="price1Text">تحديد موقع المركبة وإيقاف المحرك عن بُعد</p>
+  <div class="price-cost"><strong data-i18n="price1Price">599 درهم</strong><span class="annual-price" data-i18n="price1Subscription">تطبيق مجاني بدون اشتراك</span></div>
+  <ul>
+    <li data-i18n="price1a">تحديد موقع المركبة</li><li data-i18n="price1b">تسجيل جميع التحركات</li><li data-i18n="price1c">إيقاف المحرك</li><li data-i18n="price1d">تقارير الكيلومتراج والوقوف والسرعة</li><li data-i18n="price1e">تفعيل الإنذارات</li><li data-i18n="price1f">تطبيق مجاني</li><li data-i18n="price1g">الضمان: سنة واحدة</li>
+  </ul><a class="btn btn-outline" href="#quote" data-i18n="getQuote">اشترِ الآن</a>
+</article>
+<article class="price-card featured">
+  <span class="popular" data-i18n="price2Badge">اشتراك سنوي</span>
+  <div class="price-card-heading"><img class="price-icon-image" src="assets/price-gps-pro.webp" alt="GPS احترافي" loading="lazy" decoding="async"><h3 data-i18n="price2Title">GPS احترافي</h3></div>
+  <p data-i18n="price2Text">خصائص متقدمة وتنبيهات فورية</p>
+  <div class="price-cost"><strong data-i18n="price2Price">790 درهم</strong><span class="annual-price" data-i18n="price2Subscription">الاشتراك السنوي: 540 درهم</span></div>
+  <ul>
+    <li data-i18n="price2a">جميع مزايا الباقة الأساسية</li><li data-i18n="price2b">تنبيهات فورية</li><li data-i18n="price2c">خصائص متقدمة</li><li data-i18n="price2d">مزايا أخرى كثيرة</li><li data-i18n="price2e">تطبيق احترافي</li><li data-i18n="price2f">ضمان دائم على الجهاز</li>
+  </ul><a class="btn" href="#quote" data-i18n="getQuote">اشترِ الآن</a>
+</article>
+<article class="price-card">
+  <span class="popular" data-i18n="price3Badge">اشتراك سنوي</span>
+  <div class="price-card-heading"><img class="price-icon-image" src="assets/price-gps-fuel.webp" alt="GPS احترافي مع مراقبة الوقود" loading="lazy" decoding="async"><h3 data-i18n="price3Title">GPS احترافي + مراقبة الوقود</h3></div>
+  <p data-i18n="price3Text">حل متقدم لمراقبة الوقود.</p>
+  <div class="price-cost"><strong data-i18n="price3Price">1450 درهم</strong><span class="annual-price" data-i18n="price3Subscription">الاشتراك السنوي: 540 درهم</span></div>
+  <ul>
+    <li data-i18n="price3a">جميع مزايا الباقة الاحترافية</li><li data-i18n="price3b">مراقبة جميع تقارير الوقود</li><li data-i18n="price3c">تطبيق احترافي</li><li data-i18n="price3d">ضمان دائم على الجهاز</li>
+  </ul><a class="btn btn-outline" href="#quote" data-i18n="getQuote">اشترِ الآن</a>
+</article>
+</div></div></section>
+
+<section class="quote-section" id="quote"><div class="container quote-grid"><div><p class="eyebrow" data-i18n="quoteEyebrow">DEMANDE DE DEVIS</p><h2 data-i18n="quoteTitle">Parlons de votre projet.</h2><p data-i18n="quoteText">Indiquez-nous votre besoin et nous vous répondrons via WhatsApp.</p><div class="contact-lines"><a href="tel:+212661477349">☎ +212 661 477 349</a><a href="https://wa.me/message/3DAESAOEZXMKF1" target="_blank" rel="noopener">◉ WhatsApp ORTTRACK</a><span data-i18n="coverage">Vente & installation dans toutes les villes du Maroc</span></div></div><form id="quoteForm"><label><span data-i18n="formName">Nom ou société</span><input name="name" required data-i18n-placeholder="name" placeholder="Ex. Société Atlas"></label><label><span data-i18n="formPhone">Téléphone</span><input name="phone" type="tel" required data-i18n-placeholder="phone" placeholder="06 XX XX XX XX"></label><label><span data-i18n="formPhoneConfirm">Confirmer le numéro de téléphone</span><input name="phoneConfirm" type="tel" required autocomplete="tel" data-i18n-placeholder="phoneConfirm" placeholder="Confirmez votre numéro"></label><label><span data-i18n="formCount">Nombre de véhicules</span><input name="count" type="number" min="1" data-i18n-placeholder="count" placeholder="Ex. 5"></label><label><span data-i18n="formNeed">Votre besoin</span><textarea name="need" rows="3" data-i18n-placeholder="need" placeholder="GPS voiture, flotte, installation..."></textarea></label><button class="btn" type="submit" data-i18n="formSend">Envoyer sur WhatsApp →</button><small data-i18n="formNote">Vos informations sont utilisées uniquement pour répondre à votre demande.</small></form></div></section>
+<section class="section faq-section" id="faq"><div class="container faq-grid"><div><p class="eyebrow" data-i18n="faqEyebrow">FAQ</p><h2 data-i18n="faqTitle">Vos questions, nos réponses.</h2><p data-i18n="faqText">Besoin d'un conseil sur un appareil ou une installation ? Contactez notre équipe.</p><a class="text-link" href="https://wa.me/message/3DAESAOEZXMKF1" target="_blank" rel="noopener">WhatsApp ORTTRACK →</a></div><div class="faq-list">
+ <details><summary data-i18n="faq1q">Combien de temps prend l'installation ?</summary><p data-i18n="faq1a">La durée dépend du véhicule et du modèle de traceur. Nous vous confirmons le délai lors de la prise de rendez-vous.</p></details>
+ <details><summary data-i18n="faq2q">Les traceurs sont-ils compatibles avec tous les véhicules ?</summary><p data-i18n="faq2a">Nous proposons différentes références. La compatibilité est vérifiée selon la marque, le modèle et l'année du véhicule.</p></details>
+ <details><summary data-i18n="faq3q">Puis-je suivre mes véhicules sur téléphone ?</summary><p data-i18n="faq3a">Oui, les solutions compatibles permettent l'accès depuis un smartphone ou un ordinateur.</p></details>
+ <details><summary data-i18n="faq4q">Que se passe-t-il en cas de panne du boîtier ?</summary><p data-i18n="faq4a">Contactez ORTTRACK. Le diagnostic et la prise en charge sont effectués selon les conditions de garantie de votre achat.</p></details>
+ <details><summary data-i18n="faq5q">Intervenez-vous partout au Maroc ?</summary><p data-i18n="faq5a">La vente et l'installation sont proposées dans toutes les villes du Maroc. Contactez-nous pour confirmer la disponibilité dans votre zone.</p></details>
+</div></div></section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><img src="assets/orttrack-logo.webp" alt="ORTTRACK" class="footer-logo"><p data-i18n="footerText">Solutions GPS, suivi et sécurité pour vos véhicules au Maroc.</p></div><div><b data-i18n="footerNav">Navigation</b><a href="#solutions" data-i18n="navSolutions">Solutions</a><a href="#method" data-i18n="navMethod">Méthode</a><a href="#pricing" data-i18n="navPricing">Tarifs</a><a href="#faq">FAQ</a></div><div><b data-i18n="footerContact">Contact</b><a href="tel:+212661477349">+212 661 477 349</a><a href="https://wa.me/message/3DAESAOEZXMKF1" target="_blank" rel="noopener">WhatsApp</a><a href="#quote" data-i18n="navQuote">Devis gratuit</a></div></div><div class="container copyright">© <span id="year"></span> ORTTRACK. <span data-i18n="rights">Tous droits réservés.</span> <span>TRACKING • CONTROL • SECURITY</span></div></footer>
+<div class="orttrack-float-menu" id="orttrackFloatMenu">
+  <div class="float-actions" id="floatActions" aria-hidden="true">
+    <div class="float-action-wrap language-action-wrap">
+      <button class="float-action" id="floatLanguage" type="button" aria-label="Choisir la langue" title="Langue">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg>
+      </button>
+      <div class="float-language-options" id="floatLanguageOptions" aria-hidden="true">
+        <button type="button" data-float-lang="fr">FR</button>
+        <button type="button" data-float-lang="ar">AR</button>
+        <button type="button" data-float-lang="en">EN</button>
+      </div>
+    </div>
+    <a class="float-action" href="tel:+212661477349" aria-label="Appeler ORTTRACK" title="Appeler ORTTRACK">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8 9.2 3l2 4.7-2 1.5a15 15 0 0 0 5.6 5.6l1.5-2 4.7 2-.8 2.6a2.5 2.5 0 0 1-2.7 1.8A16.5 16.5 0 0 1 4.8 6.5a2.5 2.5 0 0 1 1.8-2.7Z"></path></svg>
+    </a>
+    <a class="float-action float-whatsapp" href="https://wa.me/message/3DAESAOEZXMKF1" target="_blank" rel="noopener" aria-label="WhatsApp ORTTRACK" title="WhatsApp ORTTRACK">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.7Z"></path><path d="M9 8.2c.4-.5.8-.4 1.1.1l.8 1.5c.2.3.1.6-.2.9l-.5.5a6 6 0 0 0 2.6 2.5l.5-.6c.3-.3.6-.4.9-.2l1.5.8c.5.3.6.7.1 1.1-.6.7-1.3.9-2.1.7a9 9 0 0 1-5.4-5.3c-.2-.8 0-1.5.7-2Z"></path></svg>
+    </a>
+  </div>
+  <button class="float-main-toggle" id="floatMainToggle" type="button" aria-label="Ouvrir les actions" aria-expanded="false">
+    <span class="float-toggle-icon"><i></i><i></i><i></i></span>
+  </button>
+</div>
+
+<div class="orttrack-contact-chooser" id="orttrackContactChooser" aria-hidden="true">
+  <div class="orttrack-contact-backdrop" data-contact-close></div>
+  <div class="orttrack-contact-dialog" role="dialog" aria-modal="true" aria-labelledby="orttrackContactTitle">
+    <button class="orttrack-contact-close" type="button" aria-label="Close" data-contact-close>×</button>
+    <p class="orttrack-contact-kicker">ORTTRACK</p>
+    <h2 id="orttrackContactTitle" data-contact-title>تواصل معنا</h2>
+    <p class="orttrack-contact-caption" data-contact-caption>اختار طريقة التواصل المناسبة ليك</p>
+    <div class="orttrack-contact-options">
+      <a class="orttrack-contact-option" href="tel:+212661477349">
+        <span class="orttrack-contact-icon phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8 9.2 3l2 4.7-2 1.5a15 15 0 0 0 5.6 5.6l1.5-2 4.7 2-.8 2.6a2.5 2.5 0 0 1-2.7 1.8A16.5 16.5 0 0 1 4.8 6.5a2.5 2.5 0 0 1 1.8-2.7Z"/></svg></span>
+        <span class="orttrack-contact-label"><b data-contact-call>اتصال هاتفي</b><small>0661477349</small></span>
+        <span class="orttrack-contact-arrow">›</span>
+      </a>
+      <a class="orttrack-contact-option" href="https://wa.me/message/3DAESAOEZXMKF1" target="_blank" rel="noopener">
+        <span class="orttrack-contact-icon whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.7Z"/><path d="M9 8.2c.4-.5.8-.4 1.1.1l.8 1.5c.2.3.1.6-.2.9l-.5.5a6 6 0 0 0 2.6 2.5l.5-.6c.3-.3.6-.4.9-.2l1.5.8c.5.3.6.7.1 1.1-.6.7-1.3.9-2.1.7a9 9 0 0 1-5.4-5.3c-.2-.8 0-1.5.7-2Z"/></svg></span>
+        <span class="orttrack-contact-label"><b data-contact-whatsapp>WhatsApp</b><small>ORTTRACK</small></span>
+        <span class="orttrack-contact-arrow">›</span>
+      </a>
+    </div>
+  </div>
+</div>
+\n<script src="script.js?v=170"></script>
+</body></html>
