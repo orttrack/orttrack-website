@@ -147,7 +147,7 @@ function setLanguage(lang){
 }
 if(langSelect) langSelect.addEventListener('change',e=>setLanguage(e.target.value));
 // Apply the selected language on the very first render and keep it after refresh.
-let initialLanguage='fr';
+let initialLanguage='ar';
 try{initialLanguage=localStorage.getItem('orttrack-language')||langSelect?.value||'fr';}catch(error){initialLanguage=langSelect?.value||'fr';}
 setLanguage(initialLanguage);
 const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
