@@ -197,6 +197,39 @@ function validatePhoneConfirmation(){
 }
 phoneInput.addEventListener('input',validatePhoneConfirmation);
 phoneConfirmInput.addEventListener('input',validatePhoneConfirmation);
+function showSuccessDialog(){
+  const content={
+    ar:{title:'تم استلام طلبك بنجاح!',lead:'شكراً لثقتك في ORTTRACK.',body:'توصلنا بطلبك، وسيتواصل معك فريقنا قريباً لتأكيد التفاصيل.',priority:'ثقتك وأمان مركبتك أولويتنا.',close:'إغلاق'},
+    fr:{title:'Votre demande a bien été reçue !',lead:'Merci pour votre confiance en ORTTRACK.',body:'Nous avons bien reçu votre demande. Notre équipe vous contactera bientôt pour confirmer les détails.',priority:'Votre confiance et la sécurité de votre véhicule sont nos priorités.',close:'Fermer'},
+    en:{title:'Your request has been received!',lead:'Thank you for trusting ORTTRACK.',body:'We have received your request. Our team will contact you shortly to confirm the details.',priority:'Your trust and your vehicle’s security are our priorities.',close:'Close'}
+  }[currentLanguage]||{};
+  const dialog=document.getElementById('orttrackSuccessDialog');
+  if(!dialog) return;
+  dialog.querySelector('[data-success-title]').textContent=content.title;
+  dialog.querySelector('[data-success-lead]').textContent=content.lead;
+  dialog.querySelector('[data-success-body]').textContent=content.body;
+  dialog.querySelector('[data-success-priority]').textContent=content.priority;
+  const closeButton=dialog.querySelector('[data-success-close]');
+  closeButton.textContent=content.close;
+  dialog.setAttribute('aria-hidden','false');
+  dialog.classList.add('is-visible');
+  document.body.classList.add('success-dialog-open');
+  closeButton.focus();
+  function close(){
+    dialog.classList.remove('is-visible');
+    dialog.setAttribute('aria-hidden','true');
+    document.body.classList.remove('success-dialog-open');
+    closeButton.removeEventListener('click',close);
+    dialog.removeEventListener('click',onBackdrop);
+    document.removeEventListener('keydown',onEscape);
+  }
+  function onBackdrop(event){if(event.target===dialog) close();}
+  function onEscape(event){if(event.key==='Escape') close();}
+  closeButton.addEventListener('click',close);
+  dialog.addEventListener('click',onBackdrop);
+  document.addEventListener('keydown',onEscape);
+}
+
 quoteForm.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!validatePhoneConfirmation()){phoneConfirmInput.reportValidity();return;}
@@ -217,7 +250,7 @@ quoteForm.addEventListener('submit',async e=>{
     const result=await response.json();
     // FormSubmit returns success as the string "true"/"false" in its AJAX response.
     if(!response.ok||String(result.success).toLowerCase()!=='true') throw new Error(result.message||'Email submission failed');
-    alert(messages.success);
+    showSuccessDialog();
     quoteForm.reset();
     phoneConfirmInput.setCustomValidity('');
   }catch(error){
