@@ -909,57 +909,6 @@ if(typeof currentLanguage!=='undefined') setLanguage(currentLanguage);
 })();
 
 
-/* Language welcome — shown on every mobile page visit. Desktop behavior is unchanged. */
-(function(){
-  const mobileOnly = window.matchMedia('(max-width: 768px)');
-  if (!mobileOnly.matches) return;
-
-  const overlay = document.createElement('div');
-  overlay.className = 'orttrack-language-welcome';
-  overlay.id = 'orttrackLanguageWelcome';
-  overlay.setAttribute('role','dialog');
-  overlay.setAttribute('aria-modal','true');
-  overlay.setAttribute('aria-labelledby','orttrackLanguageTitle');
-  overlay.innerHTML = `
-    <div class="orttrack-language-panel">
-      <div class="orttrack-language-mark">ORTTRACK</div>
-      <div class="orttrack-language-line"></div>
-      <h2 id="orttrackLanguageTitle">اختر اللغة التي تفضلها</h2>
-      <p class="orttrack-language-subtitle">Choisissez votre langue · Choose your language</p>
-      <div class="orttrack-language-choices">
-        <button type="button" data-welcome-lang="fr"><span>FR</span><small>Français</small></button>
-        <button type="button" data-welcome-lang="ar"><span>ع</span><small>العربية</small></button>
-        <button type="button" data-welcome-lang="en"><span>EN</span><small>English</small></button>
-      </div>
-      <p class="orttrack-language-foot">TRACKING • CONTROL • SECURITY</p>
-    </div>`;
-  document.body.appendChild(overlay);
-  document.body.classList.add('orttrack-language-lock');
-
-  function chooseLanguage(lang){
-    const selector = document.getElementById('language');
-    if (selector) {
-      selector.value = lang;
-      selector.dispatchEvent(new Event('change',{bubbles:true}));
-    } else if (typeof setLanguage === 'function') {
-      setLanguage(lang);
-    }
-    overlay.classList.add('is-leaving');
-    window.setTimeout(()=>{
-      overlay.remove();
-      document.body.classList.remove('orttrack-language-lock');
-      // Prevent focus/scroll restoration from leaving the page halfway down.
-      if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-      window.scrollTo(0,0);
-      requestAnimationFrame(()=>window.scrollTo(0,0));
-    },220);
-  }
-
-  overlay.querySelectorAll('[data-welcome-lang]').forEach(button=>{
-    button.addEventListener('click',()=>chooseLanguage(button.dataset.welcomeLang));
-  });
-})();
-
 // Localized label for the mobile menu contact shortcut.
 if (typeof translations !== 'undefined') {
   translations.fr.navContact = 'Contactez-nous';
