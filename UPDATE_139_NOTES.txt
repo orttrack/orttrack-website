@@ -1,0 +1,6 @@
+ORTTRACK UPDATE 139
+
+- Corrected the mobile typography rules in BOTH website copies (root and ORTTRACK_Website).
+- Fleet showcase heading: 27px; paragraph: 14px; line-height and spacing aligned with the fuel-monitoring copy.
+- Added higher-specificity mobile-only selectors and bumped the stylesheet cache version to v139.
+- Desktop layout and typography remain unchanged. No website copy, images, scripts, or animations were intentionally changed.

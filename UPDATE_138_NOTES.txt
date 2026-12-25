@@ -1,0 +1,6 @@
+ORTTRACK UPDATE 138
+
+- Adjusted typography in the “Toute votre flotte sur une seule carte” section on mobile only.
+- Matched its heading, paragraph line-height, and checklist spacing to the “FUEL MONITORING” section.
+- Desktop styling is unchanged.
+- All existing website text, images, scripts, animations, and slider behavior are preserved.

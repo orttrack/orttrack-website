@@ -1,0 +1,7 @@
+ORTTRACK UPDATE 141
+- Corrected mobile fleet showcase container width and side gutters to match the fuel monitoring section.
+- Matched mobile slider frame width, max width, height proportions, radius, and inner image padding to the fuel monitoring slider.
+- Matched heading, paragraph, and checklist typography to the fuel monitoring section.
+- Restored a staged reveal animation for fleet image and copy; it replays when the section re-enters the viewport.
+- Desktop styles, site copy, images, and existing carousel behavior are preserved.
+- CSS cache version: v141.

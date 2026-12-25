@@ -1,0 +1,3 @@
+UPDATE 173 — Mobile header side controls
+
+Moved the menu icon slightly toward the left edge and the language selector slightly toward the right edge on mobile in French and English only. Arabic positioning and all desktop layouts remain unchanged. No other design, content, images, or animations were modified.

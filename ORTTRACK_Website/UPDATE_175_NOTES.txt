@@ -1,0 +1,3 @@
+UPDATE 175 — Mobile initial-loading fix based on inspection of Update 174.
+
+Changed below-the-fold images that were marked loading="eager" to loading="lazy", so they do not compete with the hero and other initial viewport resources on mobile. Kept the ORTTRACK logo's high priority and kept the existing hero image preload unchanged. No image files, layout, text, colors, animations, or section order were changed. Updated CSS/JS cache query versions to 175.

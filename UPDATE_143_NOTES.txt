@@ -1,0 +1,5 @@
+ORTTRACK UPDATE 143 — FASTER MOBILE FLEET REVEAL
+- Mobile only: reduced fleet text/image reveal to 0.22–0.24s with a 4px movement.
+- Removed stagger delays so the slider does not wait behind the text sequence.
+- First fleet image is eager/high priority to reduce waiting for the image to appear.
+- Desktop styles, copy, image assets, layout and other sections are unchanged.

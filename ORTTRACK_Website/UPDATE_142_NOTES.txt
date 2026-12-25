@@ -1,0 +1,1 @@
+ORTTRACK UPDATE 142\n- Made the fleet showcase reveal lighter and smoother on mobile only.\n- Reduced vertical movement from 22px to 10px, shortened transitions, and tightened stagger delays.\n- Reduced slider fade/movement duration on mobile.\n- Desktop animation and all layout, copy, images, and carousel behavior remain unchanged.\n- CSS cache version: v142.\n

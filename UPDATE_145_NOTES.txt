@@ -1,0 +1,2 @@
+ORTTRACK UPDATE 145
+Mobile fleet section: removed scroll reveal animation and all reveal delays. Content is visible immediately. Carousel image change retains a short 0.16s opacity fade. Desktop unchanged. All copy and assets preserved.

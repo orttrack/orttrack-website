@@ -1,0 +1,6 @@
+UPDATE 171 — Arabic mobile header height fix
+
+- Reduced Arabic-only mobile header and nav-wrap height from 104px to 82px.
+- Matches the shared mobile header height used by French and English.
+- Preserves logo/menu/language positioning and all other design, text, images, and behavior.
+- No desktop changes.

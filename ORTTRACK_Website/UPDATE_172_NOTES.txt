@@ -1,0 +1,10 @@
+ORTTRACK UPDATE 172
+
+Mobile header logo adjustment only:
+- Slightly enlarged the centered ORTTRACK logo in French, English, and Arabic.
+- Kept the logo contained within the header area.
+- Preserved menu and language selector positions.
+- No changes to desktop layout, page content, images, or animations.
+
+
+UPDATE 173: On mobile only, moved the menu icon 10px toward the left edge and language selector 10px toward the right edge in French and English. Arabic and desktop layouts are unchanged.

@@ -1,0 +1,6 @@
+ORTTRACK UPDATE 140
+- Mobile-only typography correction for “Toute votre flotte sur une seule carte”.
+- Reduced heading, paragraph, and checklist text sizing and adjusted line spacing to visually match the supplied SUIVI DU CARBURANT reference screenshot.
+- Desktop CSS remains unchanged.
+- All website copy and visual assets are preserved.
+- Stylesheet cache version updated to v140.
