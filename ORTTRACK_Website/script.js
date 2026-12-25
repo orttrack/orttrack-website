@@ -183,17 +183,73 @@ function validatePhoneConfirmation(){
 }
 phoneInput.addEventListener('input',validatePhoneConfirmation);
 phoneConfirmInput.addEventListener('input',validatePhoneConfirmation);
-quoteForm.addEventListener('submit', async e => {   e.preventDefault();    if (!validatePhoneConfirmation()) {     phoneConfirmInput.reportValidity();     return;   }    const button = quoteForm.querySelector('[type="submit"]');   const originalText = button.textContent;    const messages = {     fr: {       sending: 'Envoi en cours...',       success: 'Votre demande a été envoyée avec succès.',       error: 'Échec de l’envoi. Veuillez réessayer.'     },     en: {       sending: 'Sending...',       success: 'Your request has been sent successfully.',       error: 'Sending failed. Please try again.'     },     ar: {       sending: 'جاري إرسال طلبك...',       success: 'تم إرسال طلبك بنجاح.',       error: 'تعذر إرسال الطلب. حاول مرة أخرى.'     }   };    const msg = messages[currentLanguage] || messages.fr;    button.disabled = true;   button.textContent = msg.sending;    try {     const formData = new FormData(quoteForm);      formData.append('_subject', 'Nouvelle demande ORTTRACK');     formData.append('_template', 'table');      const response = await fetch(       'https://formsubmit.co/ajax/Orttrack@gmail.com',       {         method: 'POST',         body: formData,         headers: {           'Accept': 'application/json'         }       }     );      const result = await response.json();      if (!response.ok || result.success !== 'true' && result.success !== true) {       throw new Error('Email sending failed');     }      alert(msg.success);     quoteForm.reset();     validatePhoneConfirmation();    } catch (error) {     alert(msg.error);   } finally {     button.disabled = false;     button.textContent = originalText;   } });
+quoteForm.addEventListener('submit', async e => {
   e.preventDefault();
-  if(!validatePhoneConfirmation()){phoneConfirmInput.reportValidity();return;}
-  const f=new FormData(e.currentTarget);
-  const labels={
-    fr:{name:'Nom',phone:'Téléphone',count:'Nombre de véhicules',need:'Besoin',noneCount:'Non précisé',noneNeed:'À discuter'},
-    en:{name:'Name',phone:'Phone',count:'Number of vehicles',need:'Requirement',noneCount:'Not specified',noneNeed:'To discuss'},
-    ar:{name:'الاسم',phone:'رقم الهاتف',count:'عدد المركبات',need:'الطلب',noneCount:'غير محدد',noneNeed:'يُحدد لاحقاً'}
-  }[currentLanguage]||{name:'Nom',phone:'Téléphone',count:'Nombre de véhicules',need:'Besoin',noneCount:'Non précisé',noneNeed:'À discuter'};
-  const msg=`${formGreetings[currentLanguage]||formGreetings.fr}\n${labels.name}: ${f.get('name')}\n${labels.phone}: ${f.get('phone')}\n${labels.count}: ${f.get('count')||labels.noneCount}\n${labels.need}: ${f.get('need')||labels.noneNeed}`;
-  window.open(WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+
+  if (!validatePhoneConfirmation()) {
+    phoneConfirmInput.reportValidity();
+    return;
+  }
+
+  const button = quoteForm.querySelector('[type="submit"]');
+  const originalText = button.textContent;
+
+  const messages = {
+    fr: {
+      sending: 'Envoi en cours...',
+      success: 'Votre demande a été envoyée avec succès.',
+      error: 'Échec de l’envoi. Veuillez réessayer.'
+    },
+    en: {
+      sending: 'Sending...',
+      success: 'Your request has been sent successfully.',
+      error: 'Sending failed. Please try again.'
+    },
+    ar: {
+      sending: 'جاري إرسال طلبك...',
+      success: 'تم إرسال طلبك بنجاح.',
+      error: 'تعذر إرسال الطلب. حاول مرة أخرى.'
+    }
+  };
+
+  const msg = messages[currentLanguage] || messages.fr;
+
+  button.disabled = true;
+  button.textContent = msg.sending;
+
+  try {
+    const formData = new FormData(quoteForm);
+
+    formData.append('_subject', 'Nouvelle demande ORTTRACK');
+    formData.append('_template', 'table');
+
+    const response = await fetch(
+      'https://formsubmit.co/ajax/Orttrack@gmail.com',
+      {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      }
+    );
+
+    const result = await response.json();
+
+    if (!response.ok || result.success !== 'true' && result.success !== true) {
+      throw new Error('Email sending failed');
+    }
+
+    alert(msg.success);
+    quoteForm.reset();
+    validatePhoneConfirmation();
+
+  } catch (error) {
+    alert(msg.error);
+  } finally {
+    button.disabled = false;
+    button.textContent = originalText;
+  }
 });
 
 // ORTTRACK UPDATE 19 — pause on hover/touch; wait 10 seconds after manual navigation
