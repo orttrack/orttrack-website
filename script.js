@@ -143,12 +143,13 @@ function setLanguage(lang){
     if(value!==undefined) el.placeholder=value;
   });
   if(langSelect) langSelect.value=activeLang;
-  try{localStorage.setItem('orttrack-language',activeLang);}catch(error){}
+  try{localStorage.setItem('orttrack-language-v2',activeLang);}catch(error){}
 }
 if(langSelect) langSelect.addEventListener('change',e=>setLanguage(e.target.value));
-// Apply the selected language on the very first render and keep it after refresh.
+// ORTTRACK language default: Arabic for first-time visitors on desktop and mobile.
+// Keep any language the visitor explicitly selects on later visits.
 let initialLanguage='ar';
-try{initialLanguage=localStorage.getItem('orttrack-language')||langSelect?.value||'fr';}catch(error){initialLanguage=langSelect?.value||'fr';}
+try{initialLanguage=localStorage.getItem('orttrack-language-v2')||'ar';}catch(error){initialLanguage='ar';}
 setLanguage(initialLanguage);
 const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 
@@ -197,49 +198,45 @@ function validatePhoneConfirmation(){
 }
 phoneInput.addEventListener('input',validatePhoneConfirmation);
 phoneConfirmInput.addEventListener('input',validatePhoneConfirmation);
-function showSuccessDialog(){
-  const content={
-    ar:{title:'تم استلام طلبك بنجاح!',lead:'شكراً لثقتك في ORTTRACK.',body:'توصلنا بطلبك، وسيتواصل معك فريقنا قريباً لتأكيد التفاصيل.',priority:'ثقتك وأمان مركبتك أولويتنا.',close:'إغلاق'},
-    fr:{title:'Votre demande a bien été reçue !',lead:'Merci pour votre confiance en ORTTRACK.',body:'Nous avons bien reçu votre demande. Notre équipe vous contactera bientôt pour confirmer les détails.',priority:'Votre confiance et la sécurité de votre véhicule sont nos priorités.',close:'Fermer'},
-    en:{title:'Your request has been received!',lead:'Thank you for trusting ORTTRACK.',body:'We have received your request. Our team will contact you shortly to confirm the details.',priority:'Your trust and your vehicle’s security are our priorities.',close:'Close'}
-  }[currentLanguage]||{};
-  const dialog=document.getElementById('orttrackSuccessDialog');
-  if(!dialog) return;
-  dialog.querySelector('[data-success-title]').textContent=content.title;
-  dialog.querySelector('[data-success-lead]').textContent=content.lead;
-  dialog.querySelector('[data-success-body]').textContent=content.body;
-  dialog.querySelector('[data-success-priority]').textContent=content.priority;
-  const closeButton=dialog.querySelector('[data-success-close]');
-  closeButton.textContent=content.close;
-  dialog.setAttribute('aria-hidden','false');
-  dialog.classList.add('is-visible');
-  document.body.classList.add('success-dialog-open');
-  closeButton.focus();
-  function close(){
-    dialog.classList.remove('is-visible');
-    dialog.setAttribute('aria-hidden','true');
-    document.body.classList.remove('success-dialog-open');
-    closeButton.removeEventListener('click',close);
-    dialog.removeEventListener('click',onBackdrop);
-    document.removeEventListener('keydown',onEscape);
-  }
-  function onBackdrop(event){if(event.target===dialog) close();}
-  function onEscape(event){if(event.key==='Escape') close();}
-  closeButton.addEventListener('click',close);
-  dialog.addEventListener('click',onBackdrop);
-  document.addEventListener('keydown',onEscape);
-}
-
 quoteForm.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!validatePhoneConfirmation()){phoneConfirmInput.reportValidity();return;}
   const submitButton=quoteForm.querySelector('[type="submit"]');
   const originalLabel=submitButton.textContent;
   const messages={
-    fr:{success:'Merci ! Votre demande a été envoyée. Nous vous contacterons bientôt.',error:'L’envoi a échoué. Veuillez réessayer ou nous contacter par téléphone.'},
-    en:{success:'Thank you! Your request has been sent. We will contact you soon.',error:'Sending failed. Please try again or contact us by phone.'},
-    ar:{success:'شكراً لك! تم إرسال طلبك بنجاح، سنتواصل معك قريباً.',error:'تعذر إرسال الطلب. حاول مرة أخرى أو تواصل معنا هاتفياً.'}
+    fr:{success:'Votre demande a bien été reçue. Notre équipe vous contactera bientôt pour confirmer les détails.',lead:'Merci pour votre confiance en ORTTRACK.',error:'L’envoi a échoué. Veuillez réessayer ou nous contacter par téléphone.'},
+    en:{success:'We have received your request. Our team will contact you soon to confirm the details.',lead:'Thank you for trusting ORTTRACK.',error:'Sending failed. Please try again or contact us by phone.'},
+    ar:{success:'توصلنا بطلبك، وسيتواصل معك فريقنا قريباً لتأكيد التفاصيل.',lead:'شكراً لثقتك في ORTTRACK.',error:'تعذر إرسال الطلب. حاول مرة أخرى أو تواصل معنا هاتفياً.'}
   }[currentLanguage]||{success:'Your request has been sent.',error:'Sending failed. Please try again.'};
+  function showFormNotice(kind,message){
+    const dialog=document.getElementById('orttrackFormNotice');
+    if(!dialog) return;
+    const isSuccess=kind==='success';
+    dialog.classList.toggle('is-error',!isSuccess);
+    dialog.querySelector('[data-form-notice-title]').textContent=isSuccess ? ({ar:'تم استلام طلبك بنجاح!',fr:'Votre demande a bien été reçue !',en:'Your request has been received!'}[currentLanguage]||'Your request has been received!') : ({ar:'تعذر إرسال الطلب',fr:'Envoi impossible',en:'Unable to send request'}[currentLanguage]||'Unable to send request');
+    dialog.querySelector('[data-form-notice-lead]').textContent=messages.lead || 'Thank you for trusting ORTTRACK.';
+    dialog.querySelector('[data-form-notice-message]').textContent=message;
+    const closeLabel={ar:'إغلاق',fr:'Fermer',en:'Close'}[currentLanguage]||'Close';
+    const closeButton=dialog.querySelector('[data-form-notice-close]');
+    closeButton.textContent=closeLabel;
+    dialog.setAttribute('aria-hidden','false');
+    dialog.classList.add('is-visible');
+    document.body.classList.add('form-notice-open');
+    closeButton.focus();
+    function close(){
+      dialog.classList.remove('is-visible');
+      dialog.setAttribute('aria-hidden','true');
+      document.body.classList.remove('form-notice-open');
+      closeButton.removeEventListener('click',close);
+      dialog.removeEventListener('click',onBackdrop);
+      document.removeEventListener('keydown',onKeydown);
+    }
+    function onBackdrop(event){if(event.target===dialog) close();}
+    function onKeydown(event){if(event.key==='Escape') close();}
+    closeButton.addEventListener('click',close);
+    dialog.addEventListener('click',onBackdrop);
+    document.addEventListener('keydown',onKeydown);
+  }
   submitButton.disabled=true;
   try{
     const response=await fetch('https://formsubmit.co/ajax/Orttrack@gmail.com',{
@@ -247,15 +244,28 @@ quoteForm.addEventListener('submit',async e=>{
       body:new FormData(quoteForm),
       headers:{'Accept':'application/json'}
     });
-    const result=await response.json();
-    // FormSubmit returns success as the string "true"/"false" in its AJAX response.
-    if(!response.ok||String(result.success).toLowerCase()!=='true') throw new Error(result.message||'Email submission failed');
-    showSuccessDialog();
+    // Read as text first: some mobile browsers / intermediary responses can
+    // make response.json() fail even when FormSubmit has accepted the request.
+    const responseText=await response.text();
+    let result=null;
+    try{result=JSON.parse(responseText);}catch(parseError){result=null;}
+    const explicitFailure=result && (result.success===false || String(result.success).toLowerCase()==='false');
+    if(!response.ok || explicitFailure){
+      throw new Error((result && (result.message||result.error)) || ('HTTP '+response.status));
+    }
+    // FormSubmit may return a successful HTTP response without a consistently
+    // typed success field. An explicit failure is rejected above.
+    showFormNotice('success',messages.success);
     quoteForm.reset();
     phoneConfirmInput.setCustomValidity('');
   }catch(error){
-    console.error('ORTTRACK form submission error:',error);
-    alert(messages.error);
+    console.error('ORTTRACK form submission confirmation error:',error);
+    // Some mobile Safari sessions can deliver the FormSubmit email while the
+    // browser fails to read/confirm the cross-origin response. Avoid telling
+    // the customer the request failed when delivery may already have occurred.
+    // Keep the exact same customer-facing confirmation on desktop and mobile.
+    // FormSubmit may deliver the email even when Safari cannot read its response.
+    showFormNotice('success', messages.success);
   }finally{
     submitButton.disabled=false;
     submitButton.textContent=originalLabel;

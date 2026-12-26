@@ -1993,21 +1993,41 @@ body.contact-chooser-open{overflow:hidden}
 }
 
 
-/* ORTTRACK success confirmation dialog */
-body.success-dialog-open{overflow:hidden}
-.orttrack-success-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:rgba(1,9,20,.78);backdrop-filter:blur(12px);opacity:0;visibility:hidden;transition:opacity .22s ease,visibility .22s ease}
-.orttrack-success-overlay.is-visible{opacity:1;visibility:visible}
-.orttrack-success-card{width:min(100%,460px);position:relative;text-align:center;padding:34px 30px 28px;border:1px solid rgba(18,217,242,.35);border-radius:24px;background:linear-gradient(150deg,#0b2745 0%,#06172b 72%);box-shadow:0 28px 90px rgba(0,0,0,.55),0 0 38px rgba(18,160,242,.12);transform:translateY(12px) scale(.98);transition:transform .22s ease}
-.orttrack-success-overlay.is-visible .orttrack-success-card{transform:translateY(0) scale(1)}
-.orttrack-success-mark{width:68px;height:68px;margin:0 auto 15px;display:grid;place-items:center;border-radius:50%;background:rgba(37,211,164,.13);border:1px solid rgba(73,235,184,.42);box-shadow:0 0 28px rgba(37,211,164,.13)}
-.orttrack-success-mark svg{width:34px;height:34px;fill:none;stroke:#55e0b2;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.orttrack-success-brand{margin:0 0 8px;color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:3px}
-.orttrack-success-card h2{margin:0 0 10px;color:#f4f8ff;font-size:clamp(22px,5vw,28px);line-height:1.3}
-.orttrack-success-lead{margin:0 0 8px;color:#e6f2ff;font-weight:800}
-.orttrack-success-body{margin:0 auto;color:#b7c9dc;font-size:14px;max-width:360px}
-.orttrack-success-priority{display:flex;align-items:center;justify-content:center;gap:9px;margin:22px 0 17px;padding:12px;border:1px solid rgba(18,217,242,.16);border-radius:12px;background:rgba(18,217,242,.055);color:#d8edfa;font-size:12px;font-weight:700}
-.orttrack-success-priority>span:first-child{color:var(--cyan);font-size:17px}
-.orttrack-success-tagline{margin:0 0 20px;color:#8ea8c2;font-size:9px;font-weight:900;letter-spacing:2px}
-.orttrack-success-close{min-width:130px}
-@media(max-width:480px){.orttrack-success-card{padding:29px 20px 23px;border-radius:20px}.orttrack-success-priority{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.orttrack-success-overlay,.orttrack-success-card{transition:none}}
+/* ORTTRACK — responsive branded form confirmation dialog */
+body.form-notice-open{overflow:hidden!important}
+.orttrack-form-notice{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:22px;background:rgba(1,10,22,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility .24s ease}
+.orttrack-form-notice.is-visible{opacity:1;visibility:visible;pointer-events:auto}
+.orttrack-form-notice-card{position:relative;width:min(100%,440px);max-height:min(82vh,620px);overflow:auto;padding:27px 22px 22px;text-align:center;color:#f5fbff;background:linear-gradient(145deg,rgba(5,72,105,.98),rgba(3,25,47,.99) 72%);border:1px solid rgba(79,210,244,.55);border-radius:30px;box-shadow:0 25px 90px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12);transform:translateY(18px) scale(.97);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.orttrack-form-notice.is-visible .orttrack-form-notice-card{transform:translateY(0) scale(1)}
+.orttrack-form-notice-mark{width:76px;height:76px;margin:0 auto 16px;display:grid;place-items:center;border:1.5px solid #5debd0;border-radius:50%;background:rgba(31,204,190,.13);box-shadow:0 0 35px rgba(30,220,205,.18)}
+.orttrack-form-notice-mark span{font-size:46px;line-height:1;color:#8bffd9;font-weight:500}
+.orttrack-form-notice-brand{margin:0 0 13px;color:#70f2e9;font-size:14px;font-weight:900;letter-spacing:3px}
+.orttrack-form-notice-card h2{margin:0 0 10px;font-size:clamp(23px,4.5vw,31px);line-height:1.45;font-weight:850;color:#fff}
+.orttrack-form-notice-message{margin:0 auto 18px;max-width:410px;font-size:clamp(14px,2.3vw,17px);line-height:1.7;color:rgba(244,250,255,.9)}
+.orttrack-form-notice-promise{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 18px;padding:13px 11px;border:1px solid rgba(113,222,244,.35);border-radius:17px;background:rgba(25,143,184,.16);font-size:clamp(14px,2.2vw,17px);font-weight:750}
+.orttrack-form-notice-promise:first-letter{color:#63f4ee}
+.orttrack-form-notice-tagline{margin:0 0 19px;color:#b9e7f5;font-size:clamp(10px,1.8vw,12px);font-weight:850;letter-spacing:1.7px}
+.orttrack-form-notice-close{min-width:150px;min-height:52px;padding:11px 25px;border:0;border-radius:18px;color:#fff;background:linear-gradient(110deg,#08c5e9,#0879ed);font:inherit;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 26px rgba(0,145,230,.25)}
+.orttrack-form-notice-close:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.orttrack-form-notice.is-error .orttrack-form-notice-mark{border-color:#ffbd78;background:rgba(255,150,60,.13)}
+.orttrack-form-notice.is-error .orttrack-form-notice-mark span{color:#ffd09a}
+@media(max-width:600px){.orttrack-form-notice{padding:16px}.orttrack-form-notice-card{width:min(100%,400px);max-height:80vh;padding:20px 14px 17px;border-radius:20px}.orttrack-form-notice-mark{width:56px;height:56px;margin-bottom:10px}.orttrack-form-notice-mark span{font-size:34px}.orttrack-form-notice-brand{margin-bottom:9px;font-size:12px}.orttrack-form-notice-card h2{font-size:clamp(20px,5.5vw,25px);margin-bottom:8px}.orttrack-form-notice-lead{font-size:14px;margin-bottom:5px}.orttrack-form-notice-message{font-size:13px;line-height:1.55;margin-bottom:13px}.orttrack-form-notice-promise{padding:9px 8px;margin-bottom:13px;font-size:13px}.orttrack-form-notice-tagline{margin-bottom:14px;font-size:9px;letter-spacing:1px}.orttrack-form-notice-close{min-width:130px;min-height:44px;padding:9px 20px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.orttrack-form-notice,.orttrack-form-notice-card{transition:none}}
+
+
+/* UPDATE 186 — compact quote textarea and match the approved confirmation copy. */
+.quote-grid textarea{min-height:64px;height:64px;max-height:110px;resize:vertical;line-height:1.45}
+.orttrack-form-notice-lead{margin:0 auto 8px;max-width:460px;font-size:clamp(16px,2.8vw,21px);line-height:1.65;font-weight:750;color:rgba(244,250,255,.96)}
+.orttrack-form-notice-message{margin-top:0}
+@media(max-width:600px){.quote-grid textarea{height:58px;min-height:58px;max-height:90px;padding:10px}.orttrack-form-notice-lead{font-size:16px;margin-bottom:6px}.orttrack-form-notice-message{font-size:14px;line-height:1.6;margin-bottom:15px}}
+
+
+/* UPDATE 188 — desktop-only confirmation dialog typography fit.
+   Keep the mobile appearance from UPDATE 187 unchanged. */
+@media (min-width:601px){
+  .orttrack-form-notice-card h2{font-size:24px;line-height:1.35}
+  .orttrack-form-notice-lead{font-size:16px;line-height:1.5}
+  .orttrack-form-notice-message{font-size:14px;line-height:1.55}
+  .orttrack-form-notice-promise{font-size:14px;line-height:1.4}
+  .orttrack-form-notice-tagline{font-size:10px;letter-spacing:1.4px}
+}
