@@ -692,37 +692,7 @@ Object.assign(translations.ar, {
 });
 
 
-// ORTTRACK full vehicle control carousel — two screens, auto-advance every 4s.
-(function(){
-  const slider=document.querySelector('.full-control-slider');
-  if(!slider) return;
-  const slides=[...slider.querySelectorAll('.full-control-slide')];
-  const dots=[...slider.querySelectorAll('.full-control-dot')];
-  const current=document.getElementById('fullControlCurrent');
-  let active=0,timer=null,pointerInside=false,touchActive=false,focused=false,resumeAt=0;
-  function show(index){
-    active=(index+slides.length)%slides.length;
-    slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===active));
-    dots.forEach((dot,i)=>{dot.classList.toggle('is-active',i===active);dot.setAttribute('aria-current',String(i===active));});
-    if(current) current.textContent=String(active+1);
-  }
-  function clearAuto(){if(timer){clearTimeout(timer);timer=null;}}
-  function paused(){return pointerInside||touchActive||focused;}
-  function scheduleNext(){clearAuto();if(paused())return;timer=setTimeout(()=>{if(paused())return;show(active+1);scheduleNext();},4000);}
-  function schedule(){clearAuto();if(paused())return;const wait=Math.max(0,resumeAt-Date.now());timer=setTimeout(()=>{if(paused())return;show(active+1);resumeAt=0;scheduleNext();},wait||4000);}
-  function manual(index){show(index);resumeAt=Date.now()+10000;schedule();}
-  slider.querySelector('.full-control-prev').addEventListener('click',()=>manual(active-1));
-  slider.querySelector('.full-control-next').addEventListener('click',()=>manual(active+1));
-  dots.forEach((dot,i)=>dot.addEventListener('click',()=>manual(i)));
-  slider.addEventListener('mouseenter',()=>{pointerInside=true;clearAuto();});
-  slider.addEventListener('mouseleave',()=>{pointerInside=false;schedule();});
-  slider.addEventListener('touchstart',()=>{touchActive=true;clearAuto();},{passive:true});
-  slider.addEventListener('touchend',()=>{touchActive=false;resumeAt=Math.max(resumeAt,Date.now()+10000);schedule();},{passive:true});
-  slider.addEventListener('touchcancel',()=>{touchActive=false;resumeAt=Math.max(resumeAt,Date.now()+10000);schedule();},{passive:true});
-  slider.addEventListener('focusin',()=>{focused=true;clearAuto();});
-  slider.addEventListener('focusout',()=>{focused=false;schedule();});
-  show(0);scheduleNext();
-})();
+
 
 
 
@@ -1116,4 +1086,47 @@ if (typeof translations !== 'undefined') {
     const grid=document.querySelector('#fleet-showcase .fleet-showcase-grid');
     if(grid) grid.classList.add('fleet-reveal-active');
   }
+})();
+
+
+/* UPDATE 197 — full-control gallery with the same auto-motion as other sections */
+(function(){
+  const slider=document.querySelector('.full-control-slider');
+  if(!slider) return;
+  const slides=[...slider.querySelectorAll('.full-control-slide')];
+  const dots=[...slider.querySelectorAll('.full-control-dot')];
+  const count=slider.querySelector('#fullControlCurrent');
+  let active=0,timer=null,pointerInside=false,touchActive=false,focused=false,resumeAt=0;
+  function show(index){
+    active=(index+slides.length)%slides.length;
+    slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===active));
+    dots.forEach((dot,i)=>{
+      dot.classList.toggle('is-active',i===active);
+      dot.setAttribute('aria-current',String(i===active));
+    });
+    if(count) count.textContent=String(active+1);
+  }
+  function clearAuto(){if(timer){clearTimeout(timer);timer=null;}}
+  function paused(){return pointerInside||touchActive||focused;}
+  function scheduleNext(){
+    clearAuto();if(paused())return;
+    timer=setTimeout(()=>{if(paused())return;show(active+1);scheduleNext();},4000);
+  }
+  function schedule(){
+    clearAuto();if(paused())return;
+    const wait=Math.max(0,resumeAt-Date.now());
+    timer=setTimeout(()=>{if(paused())return;show(active+1);resumeAt=0;scheduleNext();},wait||4000);
+  }
+  function manual(index){show(index);resumeAt=Date.now()+10000;schedule();}
+  slider.querySelector('.full-control-prev')?.addEventListener('click',()=>manual(active-1));
+  slider.querySelector('.full-control-next')?.addEventListener('click',()=>manual(active+1));
+  dots.forEach((dot,i)=>dot.addEventListener('click',()=>manual(i)));
+  slider.addEventListener('mouseenter',()=>{pointerInside=true;clearAuto();});
+  slider.addEventListener('mouseleave',()=>{pointerInside=false;schedule();});
+  slider.addEventListener('touchstart',()=>{touchActive=true;clearAuto();},{passive:true});
+  slider.addEventListener('touchend',()=>{touchActive=false;resumeAt=Math.max(resumeAt,Date.now()+10000);schedule();},{passive:true});
+  slider.addEventListener('touchcancel',()=>{touchActive=false;resumeAt=Math.max(resumeAt,Date.now()+10000);schedule();},{passive:true});
+  slider.addEventListener('focusin',()=>{focused=true;clearAuto();});
+  slider.addEventListener('focusout',()=>{focused=false;schedule();});
+  show(0);scheduleNext();
 })();

@@ -2031,3 +2031,71 @@ body.form-notice-open{overflow:hidden!important}
   .orttrack-form-notice-promise{font-size:14px;line-height:1.4}
   .orttrack-form-notice-tagline{font-size:10px;letter-spacing:1.4px}
 }
+
+
+/* UPDATE 197 — restore the same smooth image transitions used by the other galleries */
+.full-control-slide {
+  transition: opacity .65s ease, transform .65s ease !important;
+}
+.full-control-slide.is-active {
+  opacity: 1 !important;
+  transform: translateX(0) scale(1) !important;
+}
+
+
+/* ORTTRACK vision & control dashboard: keep image static and add a clear premium cyan frame glow. */
+.dashboard-feature-image{
+  position:relative;
+  padding:10px;
+  border:1px solid rgba(35,205,255,.9);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(7,39,67,.72),rgba(2,15,31,.92));
+  box-shadow:
+    0 0 10px rgba(0,190,255,.72),
+    0 0 24px rgba(0,145,255,.58),
+    0 0 48px rgba(0,110,255,.34),
+    inset 0 0 16px rgba(0,190,255,.22);
+  animation:orttrackVisionFrameGlow 2.8s ease-in-out infinite;
+}
+.dashboard-feature-image img{
+  transform:scale(.72);
+  opacity:.78;
+  transform-origin:center center;
+  will-change:transform,opacity;
+}
+.dashboard-feature-image.is-zoom-visible img{
+  animation:orttrackFeatureZoom 1.25s cubic-bezier(.2,.72,.25,1) both;
+}
+@keyframes orttrackFeatureZoom{
+  0%{transform:scale(.72);opacity:.78}
+  55%{transform:scale(.88);opacity:.93}
+  100%{transform:scale(1);opacity:1}
+}
+@keyframes orttrackVisionFrameGlow{
+  0%,100%{
+    box-shadow:0 0 9px rgba(0,190,255,.62),0 0 22px rgba(0,145,255,.42),0 0 38px rgba(0,110,255,.24),inset 0 0 12px rgba(0,190,255,.16);
+    border-color:rgba(35,205,255,.72);
+  }
+  50%{
+    box-shadow:0 0 16px rgba(0,220,255,.95),0 0 34px rgba(0,155,255,.72),0 0 58px rgba(0,110,255,.42),inset 0 0 20px rgba(0,205,255,.28);
+    border-color:rgba(90,235,255,1);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .dashboard-feature-image{animation:none}
+}
+
+
+/* ORTTRACK vision dashboard: image edges align precisely with the glowing frame. */
+.dashboard-feature-image{
+  padding:0;
+  overflow:hidden;
+}
+.dashboard-feature-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  border-radius:20px;
+}

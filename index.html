@@ -3,8 +3,6 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#061326">
-  <link rel="icon" type="image/png" href="/assets/favicon.png?v=189">
-<link rel="apple-touch-icon" href="/assets/favicon.png?v=189">
   <script>
     (function(){
       if (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) {
@@ -20,7 +18,7 @@
   <title>ORTTRACK — Tracking • Control • Security</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=188">
+  <link rel="stylesheet" href="style.css?v=20261226-vision-frame-fit">
   <link rel="preload" as="image" href="assets/orttrack-fleet-hero.webp" fetchpriority="high">
 </head>
 <body>
@@ -158,8 +156,9 @@
     </div>
     <div class="fuel-monitor-slider" aria-label="ORTTRACK fuel monitoring screenshots">
       <div class="fuel-monitor-slides">
-        <img class="fuel-monitor-slide is-active" src="assets/orttrack-fuel-history.webp" alt="ORTTRACK fuel report and refuelling history" loading="lazy" decoding="async">
-        <img class="fuel-monitor-slide" src="assets/orttrack-fuel-report.webp" alt="ORTTRACK fuel consumption report and vehicle fuel analytics" loading="lazy" decoding="async">
+        <img class="fuel-monitor-slide is-active" src="assets/orttrack-fuel-monitor-1.webp" alt="ORTTRACK fleet fuel report dashboard with consumption analytics and refuelling data" loading="lazy" decoding="async">
+        <img class="fuel-monitor-slide" src="assets/orttrack-fuel-monitor-2.webp" alt="ORTTRACK mobile fuel report showing refuelling history and consumption details" loading="lazy" decoding="async">
+        <img class="fuel-monitor-slide" src="assets/orttrack-fuel-monitor-3.webp" alt="ORTTRACK mobile vehicle fuel monitoring dashboard with tank level and fuel history" loading="lazy" decoding="async">
       </div>
       <button class="fuel-monitor-arrow fuel-monitor-prev" type="button" aria-label="Previous fuel report">‹</button>
       <button class="fuel-monitor-arrow fuel-monitor-next" type="button" aria-label="Next fuel report">›</button>
@@ -167,8 +166,9 @@
         <div class="fuel-monitor-dots" aria-label="Choose fuel report image">
           <button class="fuel-monitor-dot is-active" type="button" aria-label="Show fuel image 1" aria-current="true"></button>
           <button class="fuel-monitor-dot" type="button" aria-label="Show fuel image 2" aria-current="false"></button>
+          <button class="fuel-monitor-dot" type="button" aria-label="Show fuel image 3" aria-current="false"></button>
         </div>
-        <span class="fuel-monitor-count"><b id="fuelMonitorCurrent">1</b> / 2</span>
+        <span class="fuel-monitor-count"><b id="fuelMonitorCurrent">1</b> / 3</span>
       </div>
     </div>
   </div>
@@ -180,8 +180,7 @@
     <div class="immobilizer-slider" aria-label="ORTTRACK remote immobilizer screenshots">
       <div class="immobilizer-slides">
         <img class="immobilizer-slide is-active" src="assets/orttrack-remote-engine-ad.webp" alt="ORTTRACK remote engine shutdown promotional visual with vehicle and mobile app" loading="lazy" decoding="async">
-        <img class="immobilizer-slide" src="assets/orttrack-immobilizer-confirm.webp" alt="ORTTRACK vehicle confirmation before a remote immobilizer command" loading="lazy" decoding="async">
-        <img class="immobilizer-slide" src="assets/orttrack-immobilizer-commands.webp" alt="ORTTRACK remote engine cutoff and restore controls" loading="lazy" decoding="async">
+        <img class="immobilizer-slide" src="assets/orttrack-immobilizer-commands-new.webp" alt="ORTTRACK remote engine immobilization commands and controllable vehicles" loading="lazy" decoding="async">
       </div>
       <button class="immobilizer-arrow immobilizer-prev" type="button" aria-label="Previous immobilizer image">‹</button>
       <button class="immobilizer-arrow immobilizer-next" type="button" aria-label="Next immobilizer image">›</button>
@@ -189,9 +188,8 @@
         <div class="immobilizer-dots" aria-label="Choose immobilizer image">
           <button class="immobilizer-dot is-active" type="button" aria-label="Show immobilizer image 1" aria-current="true"></button>
           <button class="immobilizer-dot" type="button" aria-label="Show immobilizer image 2" aria-current="false"></button>
-          <button class="immobilizer-dot" type="button" aria-label="Show immobilizer image 3" aria-current="false"></button>
         </div>
-        <span class="immobilizer-count"><b id="immobilizerCurrent">1</b> / 3</span>
+        <span class="immobilizer-count"><b id="immobilizerCurrent">1</b> / 2</span>
       </div>
     </div>
     <div class="immobilizer-copy">
@@ -224,6 +222,7 @@
       <div class="trip-activity-slides">
         <img class="trip-activity-slide is-active" src="assets/orttrack-trip-activity-map.webp" alt="ORTTRACK live trip replay map and vehicle activity timeline" loading="lazy" decoding="async">
         <img class="trip-activity-slide" src="assets/orttrack-trip-activity-summary.webp" alt="ORTTRACK activity summary with trip history and driving statistics" loading="lazy" decoding="async">
+        <img class="trip-activity-slide" src="assets/orttrack-trip-activity-report.webp" alt="ORTTRACK detailed trip report with route, speed profile and trip metrics" loading="lazy" decoding="async">
       </div>
       <button class="trip-activity-arrow trip-activity-prev" type="button" aria-label="Previous trip activity image">‹</button>
       <button class="trip-activity-arrow trip-activity-next" type="button" aria-label="Next trip activity image">›</button>
@@ -231,8 +230,9 @@
         <div class="trip-activity-dots" aria-label="Choose trip activity image">
           <button class="trip-activity-dot is-active" type="button" aria-label="Show trip activity image 1" aria-current="true"></button>
           <button class="trip-activity-dot" type="button" aria-label="Show trip activity image 2" aria-current="false"></button>
+          <button class="trip-activity-dot" type="button" aria-label="Show trip activity image 3" aria-current="false"></button>
         </div>
-        <span class="trip-activity-count"><b id="tripActivityCurrent">1</b> / 2</span>
+        <span class="trip-activity-count"><b id="tripActivityCurrent">1</b> / 3</span>
       </div>
     </div>
   </div>
@@ -286,15 +286,15 @@
     </div>
     <div class="full-control-slider" aria-label="ORTTRACK full vehicle control screenshots">
       <div class="full-control-slides">
-        <img class="full-control-slide is-active" src="assets/orttrack-full-control-reports.webp" alt="ORTTRACK fleet analytics reports with trips, mileage, fuel, utilisation and costs" loading="lazy" decoding="async">
-        <img class="full-control-slide" src="assets/orttrack-full-control-daily-activity.webp" alt="ORTTRACK daily vehicle activity, fuel level, consumption and trip details" loading="lazy" decoding="async">
+        <img class="full-control-slide is-active" src="assets/orttrack-full-control-overview.webp" alt="ORTTRACK comprehensive vehicle monitoring and control dashboard" loading="lazy" decoding="async">
+        <img class="full-control-slide" src="assets/orttrack-full-control-detailed-report.webp" alt="ORTTRACK detailed vehicle report with activity, trips, fuel and statistics" loading="lazy" decoding="async">
       </div>
-      <button class="full-control-arrow full-control-prev" type="button" aria-label="Previous control image">‹</button>
-      <button class="full-control-arrow full-control-next" type="button" aria-label="Next control image">›</button>
+      <button class="full-control-arrow full-control-prev" type="button" aria-label="Previous image">‹</button>
+      <button class="full-control-arrow full-control-next" type="button" aria-label="Next image">›</button>
       <div class="full-control-footer">
-        <div class="full-control-dots" aria-label="Choose full control image">
-          <button class="full-control-dot is-active" type="button" aria-label="Show control image 1" aria-current="true"></button>
-          <button class="full-control-dot" type="button" aria-label="Show control image 2" aria-current="false"></button>
+        <div class="full-control-dots">
+          <button class="full-control-dot is-active" type="button" aria-label="Show image 1" aria-current="true"></button>
+          <button class="full-control-dot" type="button" aria-label="Show image 2" aria-current="false"></button>
         </div>
         <span class="full-control-count"><b id="fullControlCurrent">1</b> / 2</span>
       </div>
