@@ -2099,3 +2099,118 @@ body.form-notice-open{overflow:hidden!important}
   object-fit:contain;
   border-radius:20px;
 }
+
+/* ORTTRACK UPDATE 205 — prevent iOS Safari auto-zoom when focusing quote form fields.
+   Keep the mobile page scale unchanged while the customer fills in the form. */
+@media screen and (max-width: 760px) {
+  #quoteForm input:not([type="hidden"]),
+  #quoteForm textarea,
+  #quoteForm select {
+    font-size: 16px !important;
+    line-height: 1.45;
+  }
+}
+
+/* UPDATE 208: refined quotation introduction */
+.quote-grid{grid-template-columns:1fr 1fr}
+.quote-intro{display:flex;flex-direction:column;gap:24px;align-items:center;width:100%;text-align:center}
+.quote-intro .quote-description{color:#ffffff;font-size:clamp(16px,1.55vw,20px);font-weight:600;line-height:1.7;margin:0 auto;max-width:100%;width:100%;text-align:center;text-wrap:balance}
+
+/* UPDATE 211: align quote introduction width with the form and enlarge typography */
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}.quote-intro .quote-description{font-size:clamp(16px,4.2vw,19px);line-height:1.7;max-width:100%;width:100%;}}
+
+/* UPDATE 212: premium frame for the quotation introduction */
+.quote-intro .quote-description{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  padding:clamp(18px,2.2vw,28px) clamp(18px,2.6vw,32px);
+  border:1px solid rgba(34,211,238,.58);
+  border-radius:20px;
+  background:linear-gradient(145deg,rgba(10,39,62,.72),rgba(4,20,36,.82));
+  box-shadow:0 0 0 1px rgba(34,211,238,.08),0 10px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.05);
+}
+@media(max-width:720px){
+  .quote-intro .quote-description{padding:18px 16px;border-radius:16px;}
+}
+
+/* ORTTRACK UPDATE 213 — premium cyan glow around the quotation form */
+#quoteForm{
+  position:relative;
+  isolation:isolate;
+  border:1px solid rgba(18,217,242,.72);
+  box-shadow:
+    0 0 0 1px rgba(18,217,242,.12),
+    0 0 22px rgba(18,190,242,.22),
+    0 0 48px rgba(8,124,255,.14),
+    0 22px 55px rgba(0,0,0,.34),
+    inset 0 1px 0 rgba(255,255,255,.06);
+  animation:quoteFormGlow 4.2s ease-in-out infinite;
+}
+@keyframes quoteFormGlow{
+  0%,100%{
+    box-shadow:0 0 0 1px rgba(18,217,242,.10),0 0 18px rgba(18,190,242,.18),0 0 38px rgba(8,124,255,.10),0 22px 55px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.06);
+  }
+  50%{
+    box-shadow:0 0 0 1px rgba(18,217,242,.20),0 0 27px rgba(18,190,242,.30),0 0 54px rgba(8,124,255,.17),0 22px 55px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.07);
+  }
+}
+@media(prefers-reduced-motion:reduce){#quoteForm{animation:none;}}
+
+
+/* ORTTRACK UPDATE 221 — place footer logo and tagline side by side on phones only */
+@media (max-width: 720px) {
+  .footer-grid > div:first-child {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+  }
+  .footer-grid > div:first-child .footer-logo {
+    flex: 0 0 42%;
+    width: 42%;
+    max-width: 160px;
+    height: auto;
+    object-fit: contain;
+  }
+  .footer-grid > div:first-child p {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    text-align: start;
+    font-size: 12px;
+    line-height: 1.65;
+  }
+}
+
+
+/* ORTTRACK UPDATE 222 — mobile footer tagline color and logo size */
+@media (max-width: 720px) {
+  .footer-grid > div:first-child .footer-logo {
+    transform: translateY(-12px) scale(1.12);
+    transform-origin: center center;
+  }
+  .footer-grid > div:first-child p {
+    color: #45CBE8 !important;
+  }
+}
+
+/* UPDATE 225 — icons for the two hero contact actions */
+.hero-buttons .hero-contact-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+.hero-buttons .hero-cta-icon{
+  width:23px;
+  height:23px;
+  flex:0 0 23px;
+  display:block;
+}
+.hero-buttons .whatsapp-cta-icon{
+  color:#25D366;
+}
