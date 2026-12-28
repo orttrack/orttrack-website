@@ -247,35 +247,34 @@ quoteForm.addEventListener('submit',async e=>{
     document.addEventListener('keydown',onKeydown);
   }
   submitButton.disabled=true;
+  const controller=new AbortController();
+  const requestTimeout=setTimeout(()=>controller.abort(),30000);
   try{
     const response=await fetch('https://formsubmit.co/ajax/Orttrack@gmail.com',{
       method:'POST',
       body:new FormData(quoteForm),
-      headers:{'Accept':'application/json'}
+      headers:{'Accept':'application/json'},
+      signal:controller.signal
     });
-    // Read as text first: some mobile browsers / intermediary responses can
-    // make response.json() fail even when FormSubmit has accepted the request.
     const responseText=await response.text();
     let result=null;
     try{result=JSON.parse(responseText);}catch(parseError){result=null;}
-    const explicitFailure=result && (result.success===false || String(result.success).toLowerCase()==='false');
-    if(!response.ok || explicitFailure){
-      throw new Error((result && (result.message||result.error)) || ('HTTP '+response.status));
+    const accepted=result && (result.success===true || String(result.success).toLowerCase()==='true');
+    if(!response.ok || !accepted){
+      const detail=(result && (result.message||result.error)) || ('HTTP '+response.status);
+      throw new Error(detail);
     }
-    // FormSubmit may return a successful HTTP response without a consistently
-    // typed success field. An explicit failure is rejected above.
     showFormNotice('success',messages.success);
     quoteForm.reset();
     phoneConfirmInput.setCustomValidity('');
   }catch(error){
-    console.error('ORTTRACK form submission confirmation error:',error);
-    // Some mobile Safari sessions can deliver the FormSubmit email while the
-    // browser fails to read/confirm the cross-origin response. Avoid telling
-    // the customer the request failed when delivery may already have occurred.
-    // Keep the exact same customer-facing confirmation on desktop and mobile.
-    // FormSubmit may deliver the email even when Safari cannot read its response.
-    showFormNotice('success', messages.success);
+    console.error('ORTTRACK form submission failed:',error);
+    const failureMessage=(error && error.name==='AbortError')
+      ? ({ar:'استغرق الإرسال وقتاً طويلاً ولم نتأكد من وصول طلبك. معلوماتك ما زالت في الاستمارة؛ حاول مرة أخرى أو اتصل بنا هاتفياً.',fr:'Le délai d’envoi a expiré et la réception de votre demande n’a pas pu être confirmée. Vos informations sont conservées dans le formulaire ; réessayez ou contactez-nous par téléphone.',en:'The request timed out and receipt could not be confirmed. Your information is still in the form; please try again or contact us by phone.'}[currentLanguage]||messages.error)
+      : messages.error;
+    showFormNotice('error',failureMessage);
   }finally{
+    clearTimeout(requestTimeout);
     submitButton.disabled=false;
     submitButton.textContent=originalLabel;
   }
