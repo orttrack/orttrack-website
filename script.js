@@ -250,16 +250,17 @@ quoteForm.addEventListener('submit',async e=>{
   const controller=new AbortController();
   const requestTimeout=setTimeout(()=>controller.abort(),30000);
   try{
-    const response=await fetch('https://formsubmit.co/ajax/Orttrack@gmail.com',{
+    const formPayload=Object.fromEntries(new FormData(quoteForm).entries());
+    const response=await fetch('/api/quote',{
       method:'POST',
-      body:new FormData(quoteForm),
-      headers:{'Accept':'application/json'},
+      body:JSON.stringify(formPayload),
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
       signal:controller.signal
     });
     const responseText=await response.text();
     let result=null;
     try{result=JSON.parse(responseText);}catch(parseError){result=null;}
-    const accepted=result && (result.success===true || String(result.success).toLowerCase()==='true');
+    const accepted=result && result.success===true;
     if(!response.ok || !accepted){
       const detail=(result && (result.message||result.error)) || ('HTTP '+response.status);
       throw new Error(detail);

@@ -1,0 +1,6 @@
+.git
+.github
+worker.js
+wrangler.jsonc
+.dev.vars
+README_RESEND_SETUP.txt
